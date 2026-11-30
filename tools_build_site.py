@@ -2335,15 +2335,15 @@ _upd('epr-europe',('epr-europe','EPR Registration in Other EU Countries','Produc
  ['Análisis de qué flujos EPR le aplican en cada país','Inscripción de productor en el registro o ante la autoridad nacional','Representante autorizado cuando el país lo exige o lo permite para productores no establecidos','Adhesión a un sistema colectivo o entidad de responsabilidad ampliada (SCRAP/PRO)','Declaraciones periódicas de cantidades puestas en el mercado','Un único juego de datos de producto para todos los países']))
 
 _upd('eu-compliant-label-design',('eu-compliant-label-design','EU Compliant Label Design','Having an EU Responsible Person doesn\'t make your product compliant — the label is what most sellers overlook. We prepare EU-compliant labels, delivered in 2 working days.',
- ['Having an EU Responsible Person does not by itself make the product compliant; the label is what most sellers overlook','Label information is what the law requires to be written on the product, so anyone who has the product can check it','For electrical products and children\'s products, one label template per product category — not a separate design for each SKU','Cosmetics are priced per product: €30 for a straightforward label, €45 for a complex one, not more than €60','Delivered in 2 working days, with specific advice for different products in the same category','Request a quote or write to contact@ibertrust.info'],
+ ['Having an EU Responsible Person does not by itself make the product compliant; the label is what most sellers overlook','Label information is what the law requires to be written on the product, so anyone who has the product can check it','For electrical products and children\'s products, one generic label per category: from €30 per category, €45 if complex, not more than €60','Cosmetics are priced per product: €30 for a straightforward label, €45 for a complex one, not more than €60','Delivered in 2 working days, with specific advice for different products in the same category','Request a quote or write to contact@ibertrust.info'],
  'Diseño de etiquetas conformes en la UE','Tener una Persona Responsable en la UE no hace que su producto sea conforme: la etiqueta es lo que la mayoría de vendedores pasa por alto. Preparamos etiquetas conformes a las normas de la UE, con entrega en 2 días laborables.',
- ['Tener una Persona Responsable en la UE no hace por sí solo que el producto sea conforme; la etiqueta es lo que la mayoría de vendedores pasa por alto','La información de la etiqueta es la que la normativa exige que figure en el propio producto, donde cualquiera que lo tenga puede comprobarla','En productos eléctricos y artículos para niños, una plantilla de etiqueta por categoría, no un diseño distinto para cada SKU','La cosmética se tarifa por producto: 30 € si es sencilla, 45 € si es compleja, sin superar 60 €','Entrega en 2 días laborables, con recomendaciones específicas para los distintos productos de la misma categoría','Solicite presupuesto o escriba a contact@ibertrust.info']))
+ ['Tener una Persona Responsable en la UE no hace por sí solo que el producto sea conforme; la etiqueta es lo que la mayoría de vendedores pasa por alto','La información de la etiqueta es la que la normativa exige que figure en el propio producto, donde cualquiera que lo tenga puede comprobarla','En productos eléctricos y artículos para niños, una etiqueta genérica por categoría: desde 30 € por categoría, 45 € si es compleja, sin superar 60 €','La cosmética se tarifa por producto: 30 € si es sencilla, 45 € si es compleja, sin superar 60 €','Entrega en 2 días laborables, con recomendaciones específicas para los distintos productos de la misma categoría','Solicite presupuesto o escriba a contact@ibertrust.info']))
 
 _ORDER=['spain-nif-vat','eu-compliant-label-design','gpsr-eu-responsible-person','mdr-eu-authorised-representative','reach-only-representative','uk-responsible-person','turkey-authorised-representative','epr-packaging-spain','weee','batteries','epr-europe','cpnp-cosmetics','cpsr-cosmetic-safety-report','eprel-energy-label','eudr','eudr-traceability-report']
 S.sort(key=lambda s:_ORDER.index(s[0]))
 ZH_S.update({
 'eu-compliant-label-design':('合規標籤設計','有歐盟負責人，並不等于產品已經合規。最常被忽略的是標籤。我們按適用的歐盟規則準備合規標籤，2 個工作日交付。',
- ['有歐盟負責人，並不因此就等于產品已經合規；最常被忽略的是標籤','標籤信息是法規要求寫在產品上、任何人拿到產品就能核對的部分','電器和兒童用品按產品類別出一版標籤模板，不是每個 SKU 單獨設計','化妝品按產品計價：簡單每個產品 30 歐，複雜 45 歐，最高不超過 60 歐','2 個工作日交付，並就同一類別的不同產品給專門建議','可用詢價表或電郵 contact@ibertrust.info']),
+ ['有歐盟負責人，並不因此就等于產品已經合規；最常被忽略的是標籤','標籤信息是法規要求寫在產品上、任何人拿到產品就能核對的部分','電器和兒童用品按品類做一版通用標籤：每個品類從 30 歐起，複雜的 45 歐，最高不超過 60 歐','化妝品按產品計價：簡單每個產品 30 歐，複雜 45 歐，最高不超過 60 歐','2 個工作日交付，並就同一類別的不同產品給專門建議','可用詢價表或電郵 contact@ibertrust.info']),
 'cpnp-cosmetics':('化妝品歐盟負責人與 CPNP 通報','依據化妝品法規（EC）1223/2009，提供 CPNP 通報和化妝品歐盟負責人服務。',
  ['擔任化妝品歐盟負責人（第 4 條）','為每個產品準備並提交 CPNP 通報（第 13 條）','標籤、配方或其他已通報信息變化時更新通報','收集、審核並保管產品信息檔案（PIF）','按標籤強制信息要求（第 19 條）審核標籤','作為主管機構的對接聯絡人']),
 'cpsr-cosmetic-safety-report':('化妝品安全評估報告（CPSR）','依據化妝品法規（EC）1223/2009 第 10 條和附件 I，由具備資質的安全評估員對化妝品進行安全評估。',
@@ -2385,9 +2385,9 @@ DET.update({
  'zh':('適用於把帶包裝的產品、電子電氣設備或電池直接賣給歐盟國家消費者、但在當地沒有設立實體的品牌和賣家。在一個國家註冊不能覆蓋其他國家。根據 WEEE 指令 2012/19/EU，向未設立實體的成員國遠程銷售的生產者，必須在該國指定授權代表。我們目前覆蓋西班牙、德國、愛爾蘭、法國、意大利、奧地利、比利時、瑞典、捷克、羅馬尼亞和匈牙利；荷蘭、波蘭可查詢報價。',['公司註冊文件和聯絡人','按類別（包裝、電子電氣設備、電池）和品牌列出的產品清單','按材質分列的包裝重量；設備和電池的單件重量','各國實際或預計銷量','各國銷售平台和渠道'],['平台要求提供新國家的 EPR 註冊號','只在一個國家註冊，以為其他國家也覆蓋了','各國申報週期和格式不同','內置電池或配件包裝是否需要申報不清楚'])},
 })
 WHAT={ # slug: lang: "what it is" paragraph
-'eu-compliant-label-design':{'en':'Having an EU Responsible Person doesn\'t make your product compliant — the label is what most sellers overlook. Label information is what the law requires to be written on the product, so anyone who has the product can check it. We prepare one EU-compliant label template per product category for electrical products and children\'s products, and we price cosmetics per product. The work is checked against the labelling rules that apply and is delivered in 2 working days. For cosmetics, a straightforward label is €30 per product and a complex one is €45, not more than €60; we confirm the band in writing before we start. Labelling is a common reason for non-compliance in official market-surveillance checks.',
- 'es':'Tener una Persona Responsable en la UE no hace que su producto sea conforme: la etiqueta es lo que la mayoría de vendedores pasa por alto. La información de la etiqueta es la que la normativa exige que figure en el propio producto, donde cualquiera que lo tenga puede comprobarla. Para productos eléctricos y artículos para niños preparamos una plantilla de etiqueta por categoría; la cosmética se tarifa por producto. El trabajo se contrasta con las normas de etiquetado aplicables y se entrega en 2 días laborables. En cosmética, una etiqueta sencilla son 30 € por producto y una compleja 45 €, sin superar 60 €; confirmamos el tramo por escrito antes de empezar. El etiquetado es un motivo habitual de incumplimiento en los controles oficiales de vigilancia del mercado.',
- 'zh':'有歐盟負責人，並不等于產品已經合規。最常被忽略的是標籤。標籤信息是法規要求寫在產品上、任何人拿到產品就能核對的部分。電器和兒童用品按產品類別出一版標籤模板，化妝品按產品計價。內容對照適用的標籤規則審核，2 個工作日交付。化妝品簡單的每個產品 30 歐，複雜的 45 歐，最高不超過 60 歐；檔位在開工前書面確認。標籤是官方市場監督檢查中常見的不合規原因。'},
+'eu-compliant-label-design':{'en':'Having an EU Responsible Person doesn\'t make your product compliant — the label is what most sellers overlook. Label information is what the law requires to be written on the product, so anyone who has the product can check it. For electrical products and children\'s products we prepare one generic EU-compliant label per category — from €30 per category, €45 if complex, not more than €60. Cosmetics are priced per product: €30 for a straightforward label, €45 for a complex one, not more than €60. The work is checked against the labelling rules that apply and is delivered in 2 working days. We confirm the band in writing before we start. Labelling is a common reason for non-compliance in official market-surveillance checks.',
+ 'es':'Tener una Persona Responsable en la UE no hace que su producto sea conforme: la etiqueta es lo que la mayoría de vendedores pasa por alto. La información de la etiqueta es la que la normativa exige que figure en el propio producto, donde cualquiera que lo tenga puede comprobarla. Para productos eléctricos y artículos para niños preparamos una etiqueta genérica por categoría: desde 30 € por categoría, 45 € si es compleja, sin superar 60 €. La cosmética se tarifa por producto: 30 € si es sencilla, 45 € si es compleja, sin superar 60 €. El trabajo se contrasta con las normas de etiquetado aplicables y se entrega en 2 días laborables. Confirmamos el tramo por escrito antes de empezar. El etiquetado es un motivo habitual de incumplimiento en los controles oficiales de vigilancia del mercado.',
+ 'zh':'有歐盟負責人，並不等于產品已經合規。最常被忽略的是標籤。標籤信息是法規要求寫在產品上、任何人拿到產品就能核對的部分。電器和兒童用品按品類做一版通用標籤：每個品類從 30 歐起，複雜的 45 歐，最高不超過 60 歐。化妝品按產品計價：簡單的每個產品 30 歐，複雜的 45 歐，最高不超過 60 歐。內容對照適用的標籤規則審核，2 個工作日交付。檔位在開工前書面確認。標籤是官方市場監督檢查中常見的不合規原因。'},
 'mdr-eu-authorised-representative':{'en':'Under Regulation (EU) 2017/745 (MDR), manufacturers established outside the EU must designate an authorised representative established in the Union. The representative is registered in EUDAMED, acts as contact point for competent authorities and keeps the technical documentation available. IberTrust already holds an EUDAMED SRN as authorised representative.',
  'es':'Según el Reglamento (UE) 2017/745 (MDR), los fabricantes establecidos fuera de la UE deben designar un representante autorizado establecido en la Unión. El representante se registra en EUDAMED, actúa como punto de contacto de las autoridades y mantiene disponible la documentación técnica. IberTrust ya dispone de un SRN en EUDAMED como representante autorizado.',
  'zh':'根據法規 (EU) 2017/745（MDR），設立在歐盟以外的製造商須指定歐盟境內授權代表。授權代表在 EUDAMED 登記，作為主管當局聯絡人，並保管技術文件供調閲。IberTrust 已作為授權代表取得 EUDAMED SRN。'},
@@ -2483,11 +2483,11 @@ LABEL_EXTRA={
 <p><b>Having an EU Responsible Person doesn\'t make your product compliant — the label is what most sellers overlook.</b> Label information is what the law requires to be written on the product, so anyone who has the product can check it.</p>
 <div class="lb-band">
 <div><b>2 working days</b> delivery</div>
+<div><b>From €30</b> per category for electrical, children\'s and other general categories; €45 if complex, not more than €60</div>
 <div><b>Cosmetics:</b> €30 straightforward, €45 complex, not more than €60 per product</div>
-<div>Electrical and children\'s products: <b>request a quote</b></div>
 </div>
 <h2>How it is priced</h2>
-<p>Cosmetics are priced per product: €30 for a straightforward label, €45 for a complex one, and not more than €60. We confirm the band in writing before we start. For electrical products and children\'s products we prepare one label template per product category — not a separate design for each SKU — and give specific advice for different products in the same category. Ask for a quote for those categories.</p>
+<p>For electrical products, children\'s products and other general categories we prepare one generic label per category — not a separate design for each SKU: from €30 per category, €45 if complex, and not more than €60. Cosmetics are priced per product: €30 for a straightforward label, €45 for a complex one, and not more than €60. We confirm the band in writing before we start.</p>
 <h2>What the label must include, by category</h2>
 <p>Only particulars required by the legal texts cited below are listed. Other product rules may also apply; we check the category you send us.</p>
 <div class="lb-cats">
@@ -2562,11 +2562,11 @@ LABEL_EXTRA={
 <p><b>Tener una Persona Responsable en la UE no hace que su producto sea conforme: la etiqueta es lo que la mayoría de vendedores pasa por alto.</b> La información de la etiqueta es la que la normativa exige que figure en el propio producto, donde cualquiera que lo tenga puede comprobarla.</p>
 <div class="lb-band">
 <div><b>2 días laborables</b> de plazo de entrega</div>
+<div><b>Desde 30 €</b> por categoría en productos eléctricos, artículos para niños y demás categorías generales; 45 € si es compleja, sin superar 60 €</div>
 <div><b>Cosmética:</b> 30 € si es sencilla, 45 € si es compleja, sin superar 60 € por producto</div>
-<div>Productos eléctricos y artículos para niños: <b>solicite presupuesto</b></div>
 </div>
 <h2>Cómo se calcula el precio</h2>
-<p>La cosmética se tarifa por producto: 30 € si la etiqueta es sencilla, 45 € si es compleja, y no más de 60 €. Confirmamos el tramo por escrito antes de empezar. En productos eléctricos y artículos para niños preparamos una plantilla de etiqueta por categoría de producto — no un diseño distinto para cada SKU — y damos recomendaciones específicas para los distintos productos de la misma categoría. Solicite presupuesto para esas categorías.</p>
+<p>En productos eléctricos, artículos para niños y demás categorías generales preparamos una etiqueta genérica por categoría — no un diseño distinto para cada SKU: desde 30 € por categoría, 45 € si es compleja, y no más de 60 €. La cosmética se tarifa por producto: 30 € si la etiqueta es sencilla, 45 € si es compleja, y no más de 60 €. Confirmamos el tramo por escrito antes de empezar.</p>
 <h2>Qué debe incluir la etiqueta, por categoría</h2>
 <p>Solo se enumeran las menciones exigidas por los textos legales citados. Pueden aplicarse otras normas de producto; revisamos la categoría que nos envíe.</p>
 <div class="lb-cats">
@@ -2641,11 +2641,11 @@ LABEL_EXTRA={
 <p><b>有歐盟負責人，並不等于產品已經合規。最常被忽略的是標籤。</b>標籤信息是法規要求寫在產品上、任何人拿到產品就能核對的部分。</p>
 <div class="lb-band">
 <div><b>2 個工作日</b>交付</div>
+<div><b>每個品類從 30 歐起</b>（電器、兒童用品及其他一般品類）；複雜的 45 歐，最高不超過 60 歐</div>
 <div><b>化妝品：</b>簡單每個產品 30 歐，複雜 45 歐，最高不超過 60 歐</div>
-<div>電器和兒童用品：<b>請先詢價</b></div>
 </div>
 <h2>如何計價</h2>
-<p>化妝品按產品計價：簡單的每個產品 30 歐，複雜的 45 歐，最高不超過 60 歐。檔位在開工前書面確認。電器和兒童用品按產品類別出一版標籤模板，不是為每個 SKU 單獨設計，並就同一類別的不同產品給專門建議。這兩類請先詢價。</p>
+<p>電器、兒童用品及其他一般品類按品類做一版通用標籤，不是為每個 SKU 單獨設計：每個品類從 30 歐起，複雜的 45 歐，最高不超過 60 歐。化妝品按產品計價：簡單的每個產品 30 歐，複雜的 45 歐，最高不超過 60 歐。檔位在開工前書面確認。</p>
 <h2>各類別標籤須包含的內容</h2>
 <p>以下只列有法規依據的項目，並註明條款。其他產品規則也可能適用，我們會按您送來的類別核對。</p>
 <div class="lb-cats">
