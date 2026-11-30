@@ -2503,18 +2503,23 @@ LABEL_EXTRA={
 <li>List of ingredients, including fragrance allergens where required (Art. 19(1)(g))</li>
 <li>Country of origin for products imported into the EU (Art. 19(1))</li>
 <li>Language required by the Member State of marketing; in Spain, certain particulars must appear at least in Spanish (Art. 19(2); Royal Decree 85/2018, Art. 6)</li>
+<li>The required information must be indelible, easily legible and visible (Art. 19(5))</li>
 </ul>
 </article>
 <article>
 <h3>Electrical products</h3>
 <p>CE marking under the applicable Union harmonisation legislation (for example Directive 2014/35/EU on low voltage and Directive 2014/30/EU on electromagnetic compatibility) and Article 30 of Regulation (EC) No 765/2008; WEEE and GPSR:</p>
 <ul>
-<li>CE marking, as required by the applicable directive and Art. 30 of Regulation (EC) No 765/2008</li>
+<li>CE marking only where applicable Union harmonisation legislation requires it, in the form set out in Art. 30 of Regulation (EC) No 765/2008 (and, for example, Directive 2014/35/EU or Directive 2014/53/EU). Products subject only to the GPSR must not bear CE marking</li>
 <li>Crossed-out wheeled bin symbol (Directive 2012/19/EU, Art. 14(4) and Annex IX)</li>
-<li>Manufacturer name, registered trade name or trademark, and postal and electronic address (Regulation (EU) 2023/988, Art. 9(6))</li>
+<li>Manufacturer name, registered trade name or trademark, and a postal address; an electronic address as well where the GPSR applies (GPSR Art. 9(6); and the corresponding provisions of the applicable directive, for example LVD Art. 6(6) or RED Art. 10(7))</li>
+<li>Where the manufacturer is not established in the EU, the importer's name and address (GPSR Art. 11, and the corresponding provisions of the applicable directive)</li>
+<li>Name and contact details of the EU responsible person, where Art. 4 of Regulation (EU) 2019/1020 or GPSR Art. 16 applies</li>
 <li>Type, batch, serial or other identifier (GPSR Art. 9(5))</li>
 <li>Instructions and safety information in a language easily understood, as determined by the Member State (GPSR Art. 9(7))</li>
 <li>For distance sales, the listing must also clearly show manufacturer (and EU responsible person under Art. 16) identification, product identification and warnings (GPSR Art. 19)</li>
+<li>If the product contains or is a battery, the markings required by Regulation (EU) 2023/1542</li>
+<li>If the model falls under an energy-labelling regulation, the EU energy label and EPREL registration (Regulation (EU) 2017/1369)</li>
 </ul>
 </article>
 <article>
@@ -2571,18 +2576,23 @@ LABEL_EXTRA={
 <li>Lista de ingredientes, incluidos los alérgenos de perfume cuando proceda (art. 19, apartado 1, letra g)</li>
 <li>País de origen en los productos importados a la UE (art. 19, apartado 1)</li>
 <li>Idioma exigido por el Estado miembro de comercialización; en España, determinadas menciones deben figurar al menos en español (art. 19, apartado 2; Real Decreto 85/2018, art. 6)</li>
+<li>La información obligatoria debe ser indeleble, fácilmente legible y visible (art. 19, apartado 5)</li>
 </ul>
 </article>
 <article>
 <h3>Productos eléctricos</h3>
 <p>Marcado CE conforme a la legislación de armonización de la Unión aplicable (por ejemplo, la Directiva 2014/35/UE de baja tensión y la Directiva 2014/30/UE de compatibilidad electromagnética) y el artículo 30 del Reglamento (CE) n.º 765/2008; RAEE y GPSR:</p>
 <ul>
-<li>Marcado CE, según la directiva aplicable y el art. 30 del Reglamento (CE) n.º 765/2008</li>
+<li>Marcado CE solo cuando la legislación de armonización de la Unión aplicable lo exija, conforme al art. 30 del Reglamento (CE) n.º 765/2008 (y, por ejemplo, la Directiva 2014/35/UE o la Directiva 2014/53/UE). Los productos sujetos únicamente al GPSR no deben llevar el marcado CE</li>
 <li>Símbolo del contenedor de basura tachado (Directiva 2012/19/UE, art. 14, apartado 4, y anexo IX)</li>
-<li>Nombre, nombre comercial registrado o marca, y dirección postal y electrónica del fabricante (Reglamento (UE) 2023/988, art. 9, apartado 6)</li>
+<li>Nombre, nombre comercial registrado o marca, y dirección postal del fabricante; también una dirección electrónica cuando se aplique el GPSR (GPSR, art. 9, apartado 6; y las disposiciones correspondientes de la directiva aplicable, por ejemplo LVD art. 6, apartado 6, o RED art. 10, apartado 7)</li>
+<li>Si el fabricante no está establecido en la UE, el nombre y la dirección del importador (GPSR, art. 11, y las disposiciones correspondientes de la directiva aplicable)</li>
+<li>Nombre y datos de contacto de la Persona Responsable en la UE, cuando se aplique el art. 4 del Reglamento (UE) 2019/1020 o el art. 16 del GPSR</li>
 <li>Tipo, lote, número de serie u otro identificador (GPSR, art. 9, apartado 5)</li>
 <li>Instrucciones e información de seguridad en una lengua fácilmente comprensible, según determine el Estado miembro (GPSR, art. 9, apartado 7)</li>
 <li>En la venta a distancia, el anuncio debe mostrar con claridad la identificación del fabricante (y de la Persona Responsable en la UE del art. 16), la identificación del producto y las advertencias (GPSR, art. 19)</li>
+<li>Si el producto contiene una pila o es una pila, las marcas exigidas por el Reglamento (UE) 2023/1542</li>
+<li>Si el modelo está cubierto por un reglamento de etiquetado energético, la etiqueta energética de la UE y el registro EPREL (Reglamento (UE) 2017/1369)</li>
 </ul>
 </article>
 <article>
@@ -2639,18 +2649,23 @@ LABEL_EXTRA={
 <li>成分表，包括依法須標出的香料過敏原（第 19 條第 1 款 g 項）</li>
 <li>進口到歐盟的產品須標明原產國（第 19 條第 1 款）</li>
 <li>銷售成員國所要求的語言；在西班牙，部分事項至少須以西班牙語標示（第 19 條第 2 款；皇家法令 85/2018 第 6 條）</li>
+<li>必標信息須不可擦除、易於辨認、清晰可見（第 19 條第 5 款）</li>
 </ul>
 </article>
 <article>
 <h3>電器</h3>
 <p>適用的歐盟協調立法下的 CE 標誌（例如低電壓指令 2014/35/EU、電磁兼容指令 2014/30/EU）以及法規 (EC) 765/2008 第 30 條；另見 WEEE 和 GPSR：</p>
 <ul>
-<li>CE 標誌，依據適用指令及法規 (EC) 765/2008 第 30 條</li>
+<li>僅在適用的歐盟協調立法要求加貼時，才加貼 CE 標誌，形式見法規 (EC) 765/2008 第 30 條（例如指令 2014/35/EU 或 2014/53/EU）。只受 GPSR 約束、沒有 CE 義務的產品，不得加貼 CE</li>
 <li>帶叉垃圾桶標誌（指令 2012/19/EU 第 14 條第 4 款及附件 IX）</li>
-<li>製造商名稱、註冊商號或商標，以及郵寄和電子地址（法規 (EU) 2023/988 第 9 條第 6 款）</li>
+<li>製造商名稱、註冊商號或商標，以及郵寄地址；在適用 GPSR 時還須有電子地址（GPSR 第 9 條第 6 款；以及適用指令的相應條款，例如 LVD 第 6 條第 6 款或 RED 第 10 條第 7 款）</li>
+<li>製造商不在歐盟境內時，進口商的名稱和地址（GPSR 第 11 條，以及適用指令的相應條款）</li>
+<li>在適用法規 (EU) 2019/1020 第 4 條或 GPSR 第 16 條時，標明歐盟負責人的名稱和聯絡方式</li>
 <li>型號、批次、序列號或其他識別要素（GPSR 第 9 條第 5 款）</li>
 <li>以成員國確定的、易於理解的語言提供說明書和安全信息（GPSR 第 9 條第 7 款）</li>
 <li>遠程銷售時，商品頁還須清楚標示製造商（及第 16 條下的歐盟負責人）識別信息、產品識別信息和警示（GPSR 第 19 條）</li>
+<li>產品含電池或本身是電池時，按法規 (EU) 2023/1542 加貼所需標記</li>
+<li>型號屬於能效標籤法規範圍時，須有歐盟能效標籤並完成 EPREL 登記（法規 (EU) 2017/1369）</li>
 </ul>
 </article>
 <article>
