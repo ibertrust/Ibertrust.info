@@ -98,6 +98,10 @@ PROC={'en':['Send us your products, target countries and sales channels (quote f
 'zh':['通過表單或郵件告訴我們產品、目標國家和銷售渠道','我們確認服務範圍，並發出書面方案','簽署委託書 / 服務協議','您按上面的清單提供資料，我們審核並指出缺漏','完成註冊或指定，並告訴您標籤和 listing 上應填寫的信息','後續：按要求定期申報、對接主管機構、同步法規變化']}
 H={'en':('Scope','Documents we usually ask for','How it works','Common problems we help with'),'es':('Alcance','Documentación habitual','Cómo trabajamos','Problemas frecuentes'),'zh':('適用範圍','通常需要的資料','辦理流程','常見問題')}
 DET={ # slug: lang: (scope, docs, problems)
+'eu-compliant-label-design':{
+ 'en':('Sellers and manufacturers placing cosmetics, electrical products or children\'s products on the EU market who need a compliant label template for a product category.',['Current label or artwork, or clear photos of the packaging','Product list in the same category (for product-specific advice)','Ingredient list, model identifiers or warnings already in use, where relevant','Target countries, languages and sales channels (including online listings)','Name and address of the manufacturer or EU responsible person, if already appointed'],['The label is missing mandatory particulars for the product category','The same artwork is used for products that need different warnings or ingredients','Online listings do not show the identification or warning information required for distance sales','A previous official or marketplace check flagged the label']),
+ 'es':('Vendedores y fabricantes que comercializan cosmética, productos eléctricos o artículos para niños en la UE y necesitan una plantilla de etiqueta conforme para una categoría de producto.',['Etiqueta o arte actual, o fotos claras del envase','Lista de productos de la misma categoría (para las recomendaciones específicas)','Lista de ingredientes, identificadores de modelo o advertencias ya usadas, si las hay','Países, idiomas y canales de venta (incluidos los anuncios online)','Nombre y dirección del fabricante o de la Persona Responsable en la UE, si ya está designada'],['Faltan menciones obligatorias de la categoría de producto','Se usa el mismo arte para productos que requieren advertencias o ingredientes distintos','Los anuncios online no muestran la identificación o las advertencias exigidas en la venta a distancia','Un control oficial o del marketplace ya señaló la etiqueta']),
+ 'zh':('向歐盟投放化妝品、電器或兒童用品，需要為一個產品類別準備合規標籤模板的賣家和製造商。',['現有標籤或設計稿，或包裝的清晰照片','同一類別的產品清單（用於專門建議）','已有的成分表、型號標識或警示語（如適用）','目標國家、語言和銷售渠道（包括網上商品頁）','製造商或已委任的歐盟負責人名稱和地址'],['標籤缺少該類別的強制標示項目','不同產品共用一版設計，但警示語或成分並不相同','網上商品頁沒有遠程銷售所需的識別信息或警示','此前官方或平台檢查已指出標籤問題'])},
 'mdr-eu-authorised-representative':{
  'en':('Non-EU manufacturers of medical devices placing products on the EU market under MDR 2017/745 who need an EU-established authorised representative. IberTrust is registered in EUDAMED with an SRN.',['Company details and written AR mandate','Device list with class and Basic UDI-DI / UDI where available','EU declaration of conformity and technical documentation','Label / IFU showing the authorised representative'],['Missing EUDAMED actor or mandate link','Authorities requesting technical documentation at short notice','Unclear device classification before appointment']),
  'es':('Fabricantes de fuera de la UE que comercializan productos sanitarios bajo el MDR 2017/745 y necesitan un representante autorizado establecido en la UE. IberTrust está registrado en EUDAMED con SRN.',['Datos de la empresa y mandato escrito de RA','Lista de productos con clase y Basic UDI-DI / UDI si existe','Declaración UE de conformidad y documentación técnica','Etiqueta / IFU con el representante autorizado'],['Falta el vínculo de actor o mandato en EUDAMED','Autoridades que piden la documentación técnica con poco plazo','Clasificación poco clara antes del nombramiento']),
@@ -273,6 +277,21 @@ CSS+="""
 .xnote{margin:14px 0 0;font-size:16px;font-weight:600;color:#0b2545}.about-xcards{margin:8px 0 28px}.about-visual{margin:28px 0}.about-visual img,.post-visual img{width:100%;aspect-ratio:16/9;height:auto;object-fit:cover;object-position:center 35%;border-radius:14px;display:block;background:#e8eef4}.post-visual{margin:0 0 24px}.entry img{aspect-ratio:3/2;height:auto}.entry-ico{display:inline-flex;width:44px;height:44px;border-radius:12px;background:#e8f1fa;color:#0b5cad;align-items:center;justify-content:center;margin:0 0 10px}.pillar-visual{aspect-ratio:21/9;height:auto;object-position:center 35%}
 @media(max-width:900px){.xcards{grid-template-columns:1fr 1fr}}
 @media(max-width:760px){.hero-split .wrap{grid-template-columns:1fr;gap:26px}.hero-photo img{aspect-ratio:16/10}.xcards{grid-template-columns:1fr;gap:12px}.xcard{flex-direction:row;flex-wrap:wrap;align-items:center;column-gap:14px;row-gap:2px;padding:16px}.xcard .xi{margin:0;flex:0 0 44px}.xcard b{font-size:30px;flex:1 1 0;min-width:0}.xcard .xt{flex:0 0 100%}.expband{padding:32px 0}.entry img{aspect-ratio:16/10;height:auto}.pillar-visual{aspect-ratio:16/10;height:auto}.about-visual img,.post-visual img{aspect-ratio:16/10}.nav{height:62px}.nav img{height:32px}.navbtn{padding:6px 8px;margin-right:6px}.nav .btn{padding:7px 9px;font-size:12px}.nav>span{gap:6px}.nav .lang a{margin-left:2px;font-size:12px}.wrap{padding:0 16px}.navt:checked~ul{top:62px}}
+.lb-band{display:flex;flex-wrap:wrap;gap:12px;margin:8px 0 20px}
+.lb-band div{flex:1 1 200px;background:#e8f1fa;border:1px solid #cfe2f5;border-radius:12px;padding:14px 16px}
+.lb-band b{display:block;font-size:20px;color:#0b2545;margin-bottom:4px}
+.lb-cats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:8px 0 20px}
+.lb-cats article{background:#fff;border:1px solid #e5e9f0;border-radius:12px;padding:16px 18px}
+.lb-cats h3{margin:0 0 8px;font-size:18px}
+.lb-cats p{margin:0 0 8px;color:#445}
+.lb-cats ul{margin:8px 0 0;padding-left:18px}
+.lb-flow{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:8px 0 20px;padding:0;counter-reset:step}
+.lb-flow li{list-style:none;background:#f6f8fb;border-radius:12px;padding:14px 16px}
+.lb-flow li:before{counter-increment:step;content:counter(step);display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:#0b5cad;color:#fff;font-weight:700;font-size:13px;margin:0 8px 8px 0}
+.lb-deliv{margin:8px 0 16px}
+@media(max-width:900px){.lb-cats,.lb-flow{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.lb-cats,.lb-flow{grid-template-columns:1fr}}
+
 """
 
 T={'en':dict(home='Home',services='Services',about='About',faq='FAQ',blog='Insights',contact='Contact',quote='Get a quote',all='All services',
@@ -281,10 +300,10 @@ T={'en':dict(home='Home',services='Services',about='About',faq='FAQ',blog='Insig
  tax_cta='Spanish NIF &amp; VAT registration for foreign companies →',
  tax_block='Tax compliance',prod_block='Product compliance',
  tax_blurb='Spanish NIF, VAT registration and filing, OSS, EORI and fiscal representation for companies not established in Spain.',
- prod_blurb='EU, UK and Turkey Responsible Person services, EPR for packaging, WEEE and batteries, cosmetics CPNP, EPREL, EUDR and related product formalities.',
+ prod_blurb='EU compliant label design, EU, UK and Turkey Responsible Person services, EPR for packaging, WEEE and batteries, cosmetics CPNP, EPREL, EUDR and related product formalities.',
  how='How it works',
  home_title='IberTrust Global | Tax and Product Compliance for Selling in Europe',
- home_desc='Tax compliance in Spain (NIF, VAT, OSS, EORI, fiscal representative) and product compliance (GPSR, EPR, CPNP, EPREL, EUDR) for companies selling in Europe.',
+ home_desc='Tax compliance in Spain (NIF, VAT, OSS, EORI, fiscal representative) and product compliance (EU compliant label design, GPSR, EPR, CPNP, EPREL, EUDR) for companies selling in Europe.',
  about_title='About IberTrust | EU Compliance for Cross-Border E-commerce Sellers',
  about_desc='Spanish compliance firm in Castellón. Our team, with members from Spain and China, has worked in cross-border import-export, online e-commerce trade and product compliance since 2011, and helps sellers with Spanish NIF, VAT, fiscal representation and EU product compliance.',
  trust=['Spanish NIF / VAT / OSS','EORI','GPSR','MDR','REACH','EPR · WEEE · Batteries','CPNP','EN · ES · 中文'],
@@ -295,10 +314,10 @@ T={'en':dict(home='Home',services='Services',about='About',faq='FAQ',blog='Insig
  tax_cta='NIF e IVA en España para empresas extranjeras →',
  tax_block='Cumplimiento fiscal',prod_block='Cumplimiento de producto',
  tax_blurb='NIF español, alta y declaraciones de IVA, OSS, EORI y representación fiscal para empresas no establecidas en España.',
- prod_blurb='Persona Responsable en la UE, Reino Unido y Turquía, EPR de envases, RAEE y pilas, CPNP de cosmética, EPREL, EUDR y demás trámites de producto.',
+ prod_blurb='Diseño de etiquetas conformes en la UE, Persona Responsable en la UE, Reino Unido y Turquía, EPR de envases, RAEE y pilas, CPNP de cosmética, EPREL, EUDR y demás trámites de producto.',
  how='Cómo trabajamos',
  home_title='IberTrust Global | Cumplimiento fiscal y de producto para vender en Europa',
- home_desc='Cumplimiento fiscal en España (NIF, IVA, OSS, EORI, representante fiscal) y cumplimiento de producto (GPSR, EPR, CPNP, EPREL, EUDR) para empresas que venden en Europa.',
+ home_desc='Cumplimiento fiscal en España (NIF, IVA, OSS, EORI, representante fiscal) y cumplimiento de producto (diseño de etiquetas conformes, GPSR, EPR, CPNP, EPREL, EUDR) para empresas que venden en Europa.',
  about_title='Nosotros | Cumplimiento en la UE para el e-commerce transfronterizo',
  about_desc='Firma de cumplimiento en Castellón. Nuestro equipo, con miembros de España y de China, se dedica desde 2011 al comercio transfronterizo de importación y exportación, al e-commerce y al cumplimiento de producto, y ayuda a los vendedores con el NIF, el IVA, la representación fiscal y el cumplimiento en la UE.',
  trust=['NIF / IVA / OSS','EORI','GPSR','MDR','REACH','EPR · RAEE · Pilas','CPNP','EN · ES · 中文'],
@@ -309,10 +328,10 @@ T={'en':dict(home='Home',services='Services',about='About',faq='FAQ',blog='Insig
  tax_cta='海外公司西班牙稅號與增值稅登記 →',
  tax_block='稅務合規',prod_block='產品合規',
  tax_blurb='為未在西班牙設立的海外公司辦理西班牙稅號（NIF）、增值稅登記與申報、OSS、EORI 及財稅代表。',
- prod_blurb='歐盟、英國和土耳其負責人（GPSR）、包裝/WEEE/電池 EPR、化妝品 CPNP、EPREL、EUDR 及其他產品合規手續。',
+ prod_blurb='合規標籤設計，歐盟、英國和土耳其負責人（GPSR）、包裝/WEEE/電池 EPR、化妝品 CPNP、EPREL、EUDR 及其他產品合規手續。',
  how='合作流程',
  home_title='IberTrust Global | 在歐洲銷售所需的稅務合規與產品合規',
- home_desc='西班牙稅務合規（NIF、增值稅、OSS、EORI、財稅代表）與產品合規（GPSR、EPR、CPNP、EPREL、EUDR），服務在歐洲銷售的公司。',
+ home_desc='西班牙稅務合規（NIF、增值稅、OSS、EORI、財稅代表）與產品合規（合規標籤設計、GPSR、EPR、CPNP、EPREL、EUDR），服務在歐洲銷售的公司。',
  about_title='關於我們 | 跨境電商賣家的歐盟合規服務',
  about_desc='設於卡斯特利翁的西班牙合規公司。團隊成員來自西班牙和中國，自 2011 年起從事跨境進出口、線上電商貿易和產品合規，經驗豐富，協助賣家辦理西班牙稅號、增值稅、財稅代表和歐盟產品合規。',
  trust=['西班牙 NIF / VAT / OSS','EORI','GPSR','MDR','REACH','EPR · WEEE · 電池','CPNP','EN · ES · 粵語'],
@@ -2314,9 +2333,17 @@ _upd('epr-europe',('epr-europe','EPR Registration in Other EU Countries','Produc
  ['Check which EPR streams apply to you in each target country','Producer registration with the national register or authority','Authorised representative where the country requires or allows one for producers not established there','Joining a producer responsibility organisation (PRO) or compliance scheme','Periodic declarations of the quantities placed on the market','One set of product data reused across countries'],
  'EPR en otros países de la UE','Registro de productor, representación autorizada y declaraciones periódicas de envases, RAEE y pilas en Alemania, Irlanda, Francia, Italia, Austria, Bélgica, Suecia, Chequia, Rumanía y Hungría, además de España. Países Bajos y Polonia, a consultar.',
  ['Análisis de qué flujos EPR le aplican en cada país','Inscripción de productor en el registro o ante la autoridad nacional','Representante autorizado cuando el país lo exige o lo permite para productores no establecidos','Adhesión a un sistema colectivo o entidad de responsabilidad ampliada (SCRAP/PRO)','Declaraciones periódicas de cantidades puestas en el mercado','Un único juego de datos de producto para todos los países']))
-_ORDER=['spain-nif-vat','gpsr-eu-responsible-person','mdr-eu-authorised-representative','reach-only-representative','uk-responsible-person','turkey-authorised-representative','epr-packaging-spain','weee','batteries','epr-europe','cpnp-cosmetics','cpsr-cosmetic-safety-report','eprel-energy-label','eudr','eudr-traceability-report']
+
+_upd('eu-compliant-label-design',('eu-compliant-label-design','EU Compliant Label Design','One label template per product category, checked against the applicable EU labelling rules and delivered in 2 working days. From €30 per product-category label, including specific advice for up to 5 products in the same category.',
+ ['One label template per product category — not a separate design for each SKU','From €30 per product-category label, delivered in 2 working days','Specific advice for up to 5 products in the same category (differences in ingredients, models and warnings)','€5 for each additional product in that category after the first five','Main categories: cosmetics, electrical products and children\'s products','Request a quote or write to contact@ibertrust.info'],
+ 'Diseño de etiquetas conformes en la UE','Una plantilla de etiqueta por categoría de producto, revisada frente a las normas de etiquetado de la UE aplicables y entregada en 2 días laborables. Desde 30 € por etiqueta de categoría, con recomendaciones específicas para hasta 5 productos de la misma categoría.',
+ ['Una plantilla de etiqueta por categoría de producto, no un diseño distinto para cada SKU','Desde 30 € por etiqueta de categoría, entrega en 2 días laborables','Recomendaciones específicas para hasta 5 productos de la misma categoría (diferencias en ingredientes, modelos y advertencias)','5 € por cada producto adicional de esa categoría a partir del sexto','Categorías principales: cosmética, productos eléctricos y artículos para niños','Solicite presupuesto o escriba a contact@ibertrust.info']))
+
+_ORDER=['spain-nif-vat','eu-compliant-label-design','gpsr-eu-responsible-person','mdr-eu-authorised-representative','reach-only-representative','uk-responsible-person','turkey-authorised-representative','epr-packaging-spain','weee','batteries','epr-europe','cpnp-cosmetics','cpsr-cosmetic-safety-report','eprel-energy-label','eudr','eudr-traceability-report']
 S.sort(key=lambda s:_ORDER.index(s[0]))
 ZH_S.update({
+'eu-compliant-label-design':('合規標籤設計','按產品類別出一版標籤模板，對照適用的歐盟標籤規則審核，2 個工作日交付。每個產品類別標籤從 30 歐起，含同一類別最多 5 個產品的專門建議。',
+ ['同一產品類別出一版標籤模板，不是每個 SKU 單獨設計','每個產品類別標籤從 30 歐起，2 個工作日交付','含同一類別最多 5 個產品的專門建議（逐個看成分、型號、警示語的不同處）','同一類別超過 5 個產品，每多一個加 5 歐','主打化妝品、電器和兒童用品','可用詢價表或電郵 contact@ibertrust.info']),
 'cpnp-cosmetics':('化妝品歐盟負責人與 CPNP 通報','依據化妝品法規（EC）1223/2009，提供 CPNP 通報和化妝品歐盟負責人服務。',
  ['擔任化妝品歐盟負責人（第 4 條）','為每個產品準備並提交 CPNP 通報（第 13 條）','標籤、配方或其他已通報信息變化時更新通報','收集、審核並保管產品信息檔案（PIF）','按標籤強制信息要求（第 19 條）審核標籤','作為主管機構的對接聯絡人']),
 'cpsr-cosmetic-safety-report':('化妝品安全評估報告（CPSR）','依據化妝品法規（EC）1223/2009 第 10 條和附件 I，由具備資質的安全評估員對化妝品進行安全評估。',
@@ -2358,6 +2385,9 @@ DET.update({
  'zh':('適用於把帶包裝的產品、電子電氣設備或電池直接賣給歐盟國家消費者、但在當地沒有設立實體的品牌和賣家。在一個國家註冊不能覆蓋其他國家。根據 WEEE 指令 2012/19/EU，向未設立實體的成員國遠程銷售的生產者，必須在該國指定授權代表。我們目前覆蓋西班牙、德國、愛爾蘭、法國、意大利、奧地利、比利時、瑞典、捷克、羅馬尼亞和匈牙利；荷蘭、波蘭可查詢報價。',['公司註冊文件和聯絡人','按類別（包裝、電子電氣設備、電池）和品牌列出的產品清單','按材質分列的包裝重量；設備和電池的單件重量','各國實際或預計銷量','各國銷售平台和渠道'],['平台要求提供新國家的 EPR 註冊號','只在一個國家註冊，以為其他國家也覆蓋了','各國申報週期和格式不同','內置電池或配件包裝是否需要申報不清楚'])},
 })
 WHAT={ # slug: lang: "what it is" paragraph
+'eu-compliant-label-design':{'en':'We prepare one EU-compliant label template per product category — not a separate design for each SKU. The work is checked against the labelling rules that apply to that category and is delivered in 2 working days. From €30 per product-category label. The fee includes specific advice for up to 5 products in the same category, looking at differences in ingredients, models and warnings. Each additional product in that category is €5. Labelling is a common reason for non-compliance in official market-surveillance checks, and it is usually the first thing customs, authorities and marketplaces look at.',
+ 'es':'Preparamos una plantilla de etiqueta conforme a las normas de la UE por categoría de producto, no un diseño distinto para cada SKU. El trabajo se contrasta con las normas de etiquetado aplicables a esa categoría y se entrega en 2 días laborables. Desde 30 € por etiqueta de categoría. La tarifa incluye recomendaciones específicas para hasta 5 productos de la misma categoría, examinando las diferencias en ingredientes, modelos y advertencias. Cada producto adicional de esa categoría son 5 €. El etiquetado es un motivo habitual de incumplimiento en los controles oficiales de vigilancia del mercado, y suele ser lo primero que revisan aduanas, las autoridades y los marketplaces.',
+ 'zh':'我們按產品類別出一版符合歐盟規則的標籤模板，不是為每個 SKU 單獨設計。內容對照該類別適用的標籤規則審核，2 個工作日交付。每個產品類別標籤從 30 歐起，含同一類別最多 5 個產品的專門建議，逐個看成分、型號和警示語的不同處；同一類別超過 5 個，每多一個加 5 歐。標籤是官方市場監督檢查中常見的不合規原因，也通常是海關、主管機構和平台第一眼會看的內容。'},
 'mdr-eu-authorised-representative':{'en':'Under Regulation (EU) 2017/745 (MDR), manufacturers established outside the EU must designate an authorised representative established in the Union. The representative is registered in EUDAMED, acts as contact point for competent authorities and keeps the technical documentation available. IberTrust already holds an EUDAMED SRN as authorised representative.',
  'es':'Según el Reglamento (UE) 2017/745 (MDR), los fabricantes establecidos fuera de la UE deben designar un representante autorizado establecido en la Unión. El representante se registra en EUDAMED, actúa como punto de contacto de las autoridades y mantiene disponible la documentación técnica. IberTrust ya dispone de un SRN en EUDAMED como representante autorizado.',
  'zh':'根據法規 (EU) 2017/745（MDR），設立在歐盟以外的製造商須指定歐盟境內授權代表。授權代表在 EUDAMED 登記，作為主管當局聯絡人，並保管技術文件供調閲。IberTrust 已作為授權代表取得 EUDAMED SRN。'},
@@ -2387,6 +2417,9 @@ WHAT={ # slug: lang: "what it is" paragraph
  'zh':'我們協助未在西班牙設立的海外公司辦理西班牙稅務手續：公司稅號（NIF，036 表，含代表人 NIF）；增值稅登記（含 ROI/VIES）；增值稅季度申報（303 表，含進口增值稅抵扣）和年度彙總（390 表）；歐盟內交易彙總申報（349 表）；OSS 註冊與申報；以及 EORI。如需財稅代表（representante fiscal），我們先評估，再書面確認。代表人 NIF 與公司 NIF/VAT 一併遞交，通常 3–6 周下達；EORI 和 OSS 隨後 1–2 周辦理。實際時間以西班牙稅務局（AEAT）為準。'},
 }
 SPROC={ # slug: lang: process steps (overrides PROC)
+'eu-compliant-label-design':{'en':['Send the product category, target countries, current label or photos, and the list of products in that category (quote form or email)','We confirm the category and any missing information','We check the label against the applicable EU rules and prepare product-specific advice','We deliver one label template for the category, plus the product-specific advice, within 2 working days'],
+ 'es':['Envíe la categoría de producto, los países de destino, la etiqueta o fotos actuales y la lista de productos de esa categoría (formulario o email)','Confirmamos la categoría y lo que falte','Revisamos la etiqueta frente a las normas de la UE aplicables y preparamos las recomendaciones específicas','Entregamos una plantilla de etiqueta para la categoría, más las recomendaciones, en 2 días laborables'],
+ 'zh':['把產品類別、目標國家、現有標籤或照片，以及該類別的產品清單發給我們（詢價表或電郵）','我們確認類別並指出缺什麼資料','對照適用的歐盟規則審核標籤，並準備各產品的專門建議','在 2 個工作日內交付該類別的一版標籤模板，以及專門建議']},
 'mdr-eu-authorised-representative':{'en':['Send the device list, class and available documentation','We confirm scope and send a written proposal','Sign the authorised representative mandate','We link the mandate in EUDAMED and act as contact point','We hold documentation for authorities and support vigilance correspondence'],
  'es':['Nos envía la lista de productos, la clase y la documentación disponible','Confirmamos el alcance y enviamos una propuesta escrita','Firma del mandato de representante autorizado','Vinculamos el mandato en EUDAMED y actuamos como punto de contacto','Custodiamos la documentación y apoyamos la correspondencia de vigilancia'],
  'zh':['發送產品清單、分類和現有文件','我們確認範圍並發出書面方案','簽署授權代表委託書','我們在 EUDAMED 關聯委託並作為聯絡人','保管文件供當局調閲，並協助監管往來']},
@@ -2413,9 +2446,10 @@ SPROC={ # slug: lang: process steps (overrides PROC)
  'zh':['告訴我們公司情況、在西班牙的業務，以及需要辦理的事項（NIF、增值稅、OSS、EORI、代表）','我們確認範圍，並發出書面方案','簽署服務協議和授權委託書','您按上面的清單提供資料，我們審核並指出缺漏','代表人 NIF 與公司 NIF/VAT 一併向西班牙稅務局（AEAT）遞交（通常 3–6 周下達，實際時間以 AEAT 為準）','獲批後按約定辦理 EORI 和 OSS（通常 1–2 周）','後續：按約定做增值稅季度申報、349 表和 OSS 申報']},
 }
 REL={ # slug: (related services, related blog posts)
+'eu-compliant-label-design':(['cpnp-cosmetics','gpsr-eu-responsible-person','cpsr-cosmetic-safety-report','weee'],['how-to-get-eu-compliance-quote']),
 'mdr-eu-authorised-representative':(['gpsr-eu-responsible-person','uk-responsible-person','eprel-energy-label'],['how-to-get-eu-compliance-quote']),
 'reach-only-representative':(['gpsr-eu-responsible-person','mdr-eu-authorised-representative','cpnp-cosmetics'],['how-to-get-eu-compliance-quote']),
-'gpsr-eu-responsible-person':(['uk-responsible-person','turkey-authorised-representative','cpnp-cosmetics','eprel-energy-label'],['spain-consumer-authority-requirement-eu-responsible-person-listing','eu-3-euro-customs-duty-handling-fee-pre-sold-parcels-pallet-bulk-import','marketplace-doc-request-eu-responsible-person-asin-model-test-report','gpsr-responsible-person-guide','do-i-need-eu-responsible-person-gpsr','gpsr-marketplace-sweep-2026-listing-information','marketplace-representative-confirmation-rejected-entity-mismatch','eu-product-liability-directive-2026-non-eu-sellers-responsible-person','eu-customs-product-identifiers-ecommerce-gpsr-label-listing']),
+'gpsr-eu-responsible-person':(['eu-compliant-label-design','uk-responsible-person','turkey-authorised-representative','cpnp-cosmetics','eprel-energy-label'],['spain-consumer-authority-requirement-eu-responsible-person-listing','eu-3-euro-customs-duty-handling-fee-pre-sold-parcels-pallet-bulk-import','marketplace-doc-request-eu-responsible-person-asin-model-test-report','gpsr-responsible-person-guide','do-i-need-eu-responsible-person-gpsr','gpsr-marketplace-sweep-2026-listing-information','marketplace-representative-confirmation-rejected-entity-mismatch','eu-product-liability-directive-2026-non-eu-sellers-responsible-person','eu-customs-product-identifiers-ecommerce-gpsr-label-listing']),
 'uk-responsible-person':(['gpsr-eu-responsible-person','turkey-authorised-representative'],['marketplace-representative-confirmation-rejected-entity-mismatch']),
 'turkey-authorised-representative':(['gpsr-eu-responsible-person','uk-responsible-person'],['marketplace-representative-confirmation-rejected-entity-mismatch']),
 'epr-packaging-spain':(['weee','batteries','epr-europe','spain-nif-vat'],['spain-packaging-registration-miteco-draft-vs-filed','spain-packaging-declaration-2026-split-year-ppwr','spain-packaging-epr-rea-power-of-attorney-bastanteo','packaging-omnibus-authorised-representative-exemption','ppwr-packaging-label-delay-what-applies-now','gpsr-and-epr-one-provider']),
@@ -2430,17 +2464,224 @@ REL={ # slug: (related services, related blog posts)
 'spain-nif-vat':(['epr-packaging-spain','epr-europe'],['oss-10000-threshold-2027-stock-in-another-eu-country','how-foreign-company-gets-spanish-nif','spanish-nif-vs-vat-eori-oss','spanish-representative-nif-not-always-a-director','spanish-nif-apostille-and-sworn-translation','spain-dgt-written-tax-consultation-non-eu-seller-representation','spanish-nif-without-apostille-online-sellers','spanish-nif-translation-english-french-italian-no-sworn-translator']),
 }
 GROUPS=[('tax',{'en':'Spain tax services for foreign companies','es':'Servicios fiscales en España para empresas extranjeras','zh':'海外公司西班牙稅務'},['spain-nif-vat']),
+('label',{'en':'Compliant label design','es':'Diseño de etiquetas conformes','zh':'合規標籤設計'},['eu-compliant-label-design']),
 ('rep',{'en':'Representatives','es':'Representantes','zh':'代表服務'},['gpsr-eu-responsible-person','mdr-eu-authorised-representative','reach-only-representative','uk-responsible-person','turkey-authorised-representative']),
 ('epr',{'en':'EPR (extended producer responsibility)','es':'EPR (responsabilidad ampliada del productor)','zh':'EPR 生產者延伸責任'},['epr-packaging-spain','weee','batteries','epr-europe']),
 ('reg',{'en':'Product notifications and registrations','es':'Notificaciones y registros de producto','zh':'產品通報與註冊'},['cpnp-cosmetics','cpsr-cosmetic-safety-report','eprel-energy-label']),
 ('eudr',{'en':'EUDR (deforestation)','es':'EUDR (deforestación)','zh':'EUDR 零毀林'},['eudr','eudr-traceability-report'])]
-SVC_DESC={'en':'IberTrust Global services: Spain tax for foreign companies (NIF, VAT, OSS, EORI and fiscal representation), EU, UK and Turkey representatives, medical-device MDR authorised representative, REACH Only Representative, EPR for packaging, WEEE and batteries in Spain and other EU countries, CPNP, CPSR, EPREL and EUDR.',
- 'es':'Servicios de IberTrust Global: fiscalidad en España para empresas extranjeras (NIF, IVA, OSS, EORI y representación fiscal), representantes en la UE, Reino Unido y Turquía, representante autorizado MDR, representante exclusivo REACH, EPR de envases, RAEE y pilas en España y otros países de la UE, CPNP, CPSR, EPREL y EUDR.',
- 'zh':'IberTrust Global 服務：海外公司西班牙稅務（NIF、增值稅、OSS、EORI 及財稅代表），歐盟、英國、土耳其代表，醫療器械 MDR 授權代表，REACH 唯一代表，西班牙及歐盟其他國家的包裝、WEEE、電池 EPR，以及 CPNP、CPSR、EPREL 和 EUDR。'}
+SVC_DESC={'en':'IberTrust Global services: Spain tax for foreign companies (NIF, VAT, OSS, EORI and fiscal representation), EU compliant label design, EU, UK and Turkey representatives, medical-device MDR authorised representative, REACH Only Representative, EPR for packaging, WEEE and batteries in Spain and other EU countries, CPNP, CPSR, EPREL and EUDR.',
+ 'es':'Servicios de IberTrust Global: fiscalidad en España para empresas extranjeras (NIF, IVA, OSS, EORI y representación fiscal), diseño de etiquetas conformes en la UE, representantes en la UE, Reino Unido y Turquía, representante autorizado MDR, representante exclusivo REACH, EPR de envases, RAEE y pilas en España y otros países de la UE, CPNP, CPSR, EPREL y EUDR.',
+ 'zh':'IberTrust Global 服務：海外公司西班牙稅務（NIF、增值稅、OSS、EORI 及財稅代表），合規標籤設計，歐盟、英國、土耳其代表，醫療器械 MDR 授權代表，REACH 唯一代表，西班牙及歐盟其他國家的包裝、WEEE、電池 EPR，以及 CPNP、CPSR、EPREL 和 EUDR。'}
 SL={'en':dict(what='What it is',do='What we do',rel='Related services',art='Related articles',ask='Ask about this service',form='Request a quote for this service',or_='or email',note='We reply by email with a written proposal.'),
  'es':dict(what='Qué es',do='Qué hacemos',rel='Servicios relacionados',art='Artículos relacionados',ask='Consulte por este servicio',form='Solicitar presupuesto de este servicio',or_='o escriba a',note='Le responderemos por email con una propuesta escrita.'),
  'zh':dict(what='這是甚麼',do='我們提供甚麼',rel='相關服務',art='相關文章',ask='查詢這項服務',form='索取這項服務的報價',or_='或發電郵至',note='我們會以電郵回覆書面方案。')}
 
+LABEL_EXTRA={
+'en':"""
+<section class="muted"><div class="wrap">
+<figure class="about-visual">__PH_CHECKING__</figure>
+<div class="lb-band">
+<div><b>From €30</b> per product-category label</div>
+<div><b>2 working days</b> delivery</div>
+<div><b>Up to 5 products</b> included; €5 for each extra product in that category</div>
+</div>
+<h2>How it is priced</h2>
+<p>This is one label template per product category, not a separate design for each SKU. The €30 fee includes specific advice for up to 5 products in the same category, looking at differences in ingredients, models and warnings. Each additional product in that category is €5.</p>
+<h2>What the label must include, by category</h2>
+<p>Only particulars required by the legal texts cited below are listed. Other product rules may also apply; we check the category you send us.</p>
+<div class="lb-cats">
+<article>
+<h3>Cosmetics</h3>
+<p>Regulation (EC) No 1223/2009, Article 19 (and Article 4 for the Responsible Person):</p>
+<ul>
+<li>Name or registered name and address of the Responsible Person (Art. 19(1)(a))</li>
+<li>Nominal content by weight or volume (Art. 19(1)(b))</li>
+<li>Date of minimum durability or period-after-opening (Art. 19(1)(c))</li>
+<li>Particular precautions for use (Art. 19(1)(d))</li>
+<li>Batch number or identifying reference (Art. 19(1)(e))</li>
+<li>Function of the product, unless it is clear from the presentation (Art. 19(1)(f))</li>
+<li>List of ingredients, including fragrance allergens where required (Art. 19(1)(g))</li>
+<li>Country of origin for products imported into the EU (Art. 19(1))</li>
+<li>Language required by the Member State of marketing; in Spain, certain particulars must appear at least in Spanish (Art. 19(2); Royal Decree 85/2018, Art. 6)</li>
+</ul>
+</article>
+<article>
+<h3>Electrical products</h3>
+<p>CE marking under the applicable Union harmonisation legislation (for example Directive 2014/35/EU on low voltage and Directive 2014/30/EU on electromagnetic compatibility) and Article 30 of Regulation (EC) No 765/2008; WEEE and GPSR:</p>
+<ul>
+<li>CE marking, as required by the applicable directive and Art. 30 of Regulation (EC) No 765/2008</li>
+<li>Crossed-out wheeled bin symbol (Directive 2012/19/EU, Art. 14(4) and Annex IX)</li>
+<li>Manufacturer name, registered trade name or trademark, and postal and electronic address (Regulation (EU) 2023/988, Art. 9(6))</li>
+<li>Type, batch, serial or other identifier (GPSR Art. 9(5))</li>
+<li>Instructions and safety information in a language easily understood, as determined by the Member State (GPSR Art. 9(7))</li>
+<li>For distance sales, the listing must also clearly show manufacturer (and EU responsible person under Art. 16) identification, product identification and warnings (GPSR Art. 19)</li>
+</ul>
+</article>
+<article>
+<h3>Children's products</h3>
+<p>Toys are covered by Directive 2009/48/EC and the relevant parts of the harmonised standard EN 71. Other children's products are covered by the GPSR:</p>
+<ul>
+<li>Toys: CE marking, manufacturer identification, and warnings including age warnings such as “Not suitable for children under 36 months”, where required (Directive 2009/48/EC, Art. 11 and Annex V)</li>
+<li>Toys: markings and warnings required by the applicable parts of EN 71, the harmonised standard supporting that Directive</li>
+<li>Other children's products: identification, instructions and warnings, including age-appropriateness where relevant (GPSR Art. 6 and Art. 9)</li>
+<li>For distance sales, identification and warning information must also appear clearly in the listing (GPSR Art. 19)</li>
+</ul>
+</article>
+</div>
+<h2>How the work proceeds</h2>
+<ol class="lb-flow">
+<li>You send the category, countries, current label or photos, and the product list</li>
+<li>We confirm the scope and any missing information</li>
+<li>We check the label against the applicable EU rules and draft product-specific advice</li>
+<li>We deliver the category template and the advice within 2 working days</li>
+</ol>
+<h2>What you receive</h2>
+<ul class="lb-deliv">
+<li>One label template for the product category (text and layout recommendations)</li>
+<li>Specific advice for up to 5 products in that category; €5 for each additional product</li>
+<li>Delivery in 2 working days</li>
+<li>Related services — such as an EU Responsible Person, cosmetics CPNP or WEEE registration — are quoted separately from our price list</li>
+</ul>
+<p>Labelling is a common reason for non-compliance found in official market-surveillance checks. Customs, authorities and marketplaces usually look at the label first.</p>
+</div></section>
+""",
+'es':"""
+<section class="muted"><div class="wrap">
+<figure class="about-visual">__PH_CHECKING__</figure>
+<div class="lb-band">
+<div><b>Desde 30 €</b> por etiqueta de categoría de producto</div>
+<div><b>2 días laborables</b> de plazo de entrega</div>
+<div><b>Hasta 5 productos</b> incluidos; 5 € por cada producto adicional de esa categoría</div>
+</div>
+<h2>Cómo se calcula el precio</h2>
+<p>Se trata de una plantilla de etiqueta por categoría de producto, no de un diseño distinto para cada SKU. Los 30 € incluyen recomendaciones específicas para hasta 5 productos de la misma categoría, examinando las diferencias en ingredientes, modelos y advertencias. Cada producto adicional de esa categoría son 5 €.</p>
+<h2>Qué debe incluir la etiqueta, por categoría</h2>
+<p>Solo se enumeran las menciones exigidas por los textos legales citados. Pueden aplicarse otras normas de producto; revisamos la categoría que nos envíe.</p>
+<div class="lb-cats">
+<article>
+<h3>Cosmética</h3>
+<p>Reglamento (CE) n.º 1223/2009, artículo 19 (y artículo 4 para la Persona Responsable):</p>
+<ul>
+<li>Nombre o razón social y dirección de la Persona Responsable (art. 19, apartado 1, letra a)</li>
+<li>Contenido nominal en peso o en volumen (art. 19, apartado 1, letra b)</li>
+<li>Fecha de duración mínima o período posterior a la apertura (art. 19, apartado 1, letra c)</li>
+<li>Precauciones particulares de empleo (art. 19, apartado 1, letra d)</li>
+<li>Número de lote o referencia de identificación (art. 19, apartado 1, letra e)</li>
+<li>Función del producto, salvo que se desprenda de la presentación (art. 19, apartado 1, letra f)</li>
+<li>Lista de ingredientes, incluidos los alérgenos de perfume cuando proceda (art. 19, apartado 1, letra g)</li>
+<li>País de origen en los productos importados a la UE (art. 19, apartado 1)</li>
+<li>Idioma exigido por el Estado miembro de comercialización; en España, determinadas menciones deben figurar al menos en español (art. 19, apartado 2; Real Decreto 85/2018, art. 6)</li>
+</ul>
+</article>
+<article>
+<h3>Productos eléctricos</h3>
+<p>Marcado CE conforme a la legislación de armonización de la Unión aplicable (por ejemplo, la Directiva 2014/35/UE de baja tensión y la Directiva 2014/30/UE de compatibilidad electromagnética) y el artículo 30 del Reglamento (CE) n.º 765/2008; RAEE y GPSR:</p>
+<ul>
+<li>Marcado CE, según la directiva aplicable y el art. 30 del Reglamento (CE) n.º 765/2008</li>
+<li>Símbolo del contenedor de basura tachado (Directiva 2012/19/UE, art. 14, apartado 4, y anexo IX)</li>
+<li>Nombre, nombre comercial registrado o marca, y dirección postal y electrónica del fabricante (Reglamento (UE) 2023/988, art. 9, apartado 6)</li>
+<li>Tipo, lote, número de serie u otro identificador (GPSR, art. 9, apartado 5)</li>
+<li>Instrucciones e información de seguridad en una lengua fácilmente comprensible, según determine el Estado miembro (GPSR, art. 9, apartado 7)</li>
+<li>En la venta a distancia, el anuncio debe mostrar con claridad la identificación del fabricante (y de la Persona Responsable en la UE del art. 16), la identificación del producto y las advertencias (GPSR, art. 19)</li>
+</ul>
+</article>
+<article>
+<h3>Artículos para niños</h3>
+<p>Los juguetes se rigen por la Directiva 2009/48/CE y las partes aplicables de la norma armonizada EN 71. Los demás artículos para niños se rigen por el GPSR:</p>
+<ul>
+<li>Juguetes: marcado CE, identificación del fabricante y advertencias, incluidas las de edad como «No conveniente para niños menores de 36 meses», cuando proceda (Directiva 2009/48/CE, art. 11 y anexo V)</li>
+<li>Juguetes: marcados y advertencias exigidos por las partes aplicables de la EN 71, norma armonizada que desarrolla esa Directiva</li>
+<li>Otros artículos para niños: identificación, instrucciones y advertencias, incluida la adecuación a la edad cuando proceda (GPSR, art. 6 y art. 9)</li>
+<li>En la venta a distancia, la identificación y las advertencias también deben figurar con claridad en el anuncio (GPSR, art. 19)</li>
+</ul>
+</article>
+</div>
+<h2>Cómo transcurre el trabajo</h2>
+<ol class="lb-flow">
+<li>Usted envía la categoría, los países, la etiqueta o fotos actuales y la lista de productos</li>
+<li>Confirmamos el alcance y lo que falte</li>
+<li>Revisamos la etiqueta frente a las normas de la UE aplicables y preparamos las recomendaciones</li>
+<li>Entregamos la plantilla de la categoría y las recomendaciones en 2 días laborables</li>
+</ol>
+<h2>Qué recibe</h2>
+<ul class="lb-deliv">
+<li>Una plantilla de etiqueta para la categoría de producto (texto y recomendaciones de maquetación)</li>
+<li>Recomendaciones específicas para hasta 5 productos de esa categoría; 5 € por cada producto adicional</li>
+<li>Entrega en 2 días laborables</li>
+<li>Servicios relacionados — Persona Responsable en la UE, notificación CPNP de cosmética o registro RAEE, por ejemplo — se presupuestan por separado según nuestra tarifa</li>
+</ul>
+<p>El etiquetado es un motivo habitual de incumplimiento en los controles oficiales de vigilancia del mercado. Aduanas, las autoridades y los marketplaces suelen mirar primero la etiqueta.</p>
+</div></section>
+""",
+'zh':"""
+<section class="muted"><div class="wrap">
+<figure class="about-visual">__PH_CHECKING__</figure>
+<div class="lb-band">
+<div><b>從 30 歐起</b>每個產品類別標籤</div>
+<div><b>2 個工作日</b>交付</div>
+<div><b>最多 5 個產品</b>已包含；同一類別每多一個加 5 歐</div>
+</div>
+<h2>如何計價</h2>
+<p>這是按產品類別出一版標籤模板，不是為每個 SKU 單獨設計。30 歐已包含同一類別最多 5 個產品的專門建議，逐個看成分、型號和警示語的不同處。同一類別超過 5 個，每多一個加 5 歐。</p>
+<h2>各類別標籤須包含的內容</h2>
+<p>以下只列有法規依據的項目，並註明條款。其他產品規則也可能適用，我們會按您送來的類別核對。</p>
+<div class="lb-cats">
+<article>
+<h3>化妝品</h3>
+<p>法規 (EC) 1223/2009 第 19 條（負責人見第 4 條）：</p>
+<ul>
+<li>負責人的名稱或註冊名稱及地址（第 19 條第 1 款 a 項）</li>
+<li>以重量或體積表示的標稱含量（第 19 條第 1 款 b 項）</li>
+<li>最短保質期或開封後使用期限（第 19 條第 1 款 c 項）</li>
+<li>特別使用注意事項（第 19 條第 1 款 d 項）</li>
+<li>批次號或識別編號（第 19 條第 1 款 e 項）</li>
+<li>產品功能（從外觀已能明顯看出的除外）（第 19 條第 1 款 f 項）</li>
+<li>成分表，包括依法須標出的香料過敏原（第 19 條第 1 款 g 項）</li>
+<li>進口到歐盟的產品須標明原產國（第 19 條第 1 款）</li>
+<li>銷售成員國所要求的語言；在西班牙，部分事項至少須以西班牙語標示（第 19 條第 2 款；皇家法令 85/2018 第 6 條）</li>
+</ul>
+</article>
+<article>
+<h3>電器</h3>
+<p>適用的歐盟協調立法下的 CE 標誌（例如低電壓指令 2014/35/EU、電磁兼容指令 2014/30/EU）以及法規 (EC) 765/2008 第 30 條；另見 WEEE 和 GPSR：</p>
+<ul>
+<li>CE 標誌，依據適用指令及法規 (EC) 765/2008 第 30 條</li>
+<li>帶叉垃圾桶標誌（指令 2012/19/EU 第 14 條第 4 款及附件 IX）</li>
+<li>製造商名稱、註冊商號或商標，以及郵寄和電子地址（法規 (EU) 2023/988 第 9 條第 6 款）</li>
+<li>型號、批次、序列號或其他識別要素（GPSR 第 9 條第 5 款）</li>
+<li>以成員國確定的、易於理解的語言提供說明書和安全信息（GPSR 第 9 條第 7 款）</li>
+<li>遠程銷售時，商品頁還須清楚標示製造商（及第 16 條下的歐盟負責人）識別信息、產品識別信息和警示（GPSR 第 19 條）</li>
+</ul>
+</article>
+<article>
+<h3>兒童用品</h3>
+<p>玩具適用指令 2009/48/EC 以及作為其協調標準的 EN 71 相關部分。其他兒童用品適用 GPSR：</p>
+<ul>
+<li>玩具：CE 標誌、製造商識別信息，以及依法須標出的警示，包括如「不適合 36 個月以下兒童」等年齡警示（指令 2009/48/EC 第 11 條及附件 V）</li>
+<li>玩具：EN 71 適用部分所要求的標記和警示（該指令的協調標準）</li>
+<li>其他兒童用品：識別信息、說明書和警示，包括在相關情形下的適齡說明（GPSR 第 6 條和第 9 條）</li>
+<li>遠程銷售時，識別信息和警示也須在商品頁上清楚展示（GPSR 第 19 條）</li>
+</ul>
+</article>
+</div>
+<h2>辦理流程</h2>
+<ol class="lb-flow">
+<li>您送來類別、國家、現有標籤或照片，以及產品清單</li>
+<li>我們確認範圍並指出缺什麼資料</li>
+<li>對照適用的歐盟規則審核標籤，並起草各產品的專門建議</li>
+<li>在 2 個工作日內交付該類別的模板和建議</li>
+</ol>
+<h2>您會收到甚麼</h2>
+<ul class="lb-deliv">
+<li>該產品類別的一版標籤模板（文案和排版建議）</li>
+<li>同一類別最多 5 個產品的專門建議；每多一個加 5 歐</li>
+<li>2 個工作日交付</li>
+<li>相關服務——例如歐盟負責人、化妝品 CPNP 或 WEEE 登記——按價目表另行報價</li>
+</ul>
+<p>標籤是官方市場監督檢查中常見的不合規原因。海關、主管機構和平台通常會先看標籤。</p>
+</div></section>
+"""
+}
 
 def _svg(d):
   return '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">'+d+'</svg>'
@@ -2452,6 +2693,7 @@ ICONS={
 'oss':_svg('<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>'),
 'eori':_svg('<path d="M3 7h13l5 5v8H3V7z"/><path d="M16 7v5h5"/>'),
 'fiscal':_svg('<path d="M12 12a4 4 0 1 0-4-4 4 4 0 0 0 4 4z"/><path d="M4 21a8 8 0 0 1 16 0"/>'),
+'eu-compliant-label-design':_svg('<rect x="3" y="5" width="14" height="16" rx="2"/><path d="M17 8l4 3v10H8"/><path d="M7 10h6M7 14h4"/>'),
 'gpsr-eu-responsible-person':_svg('<path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/>'),
 'uk-responsible-person':_svg('<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 9h8M8 13h5"/>'),
 'turkey-authorised-representative':_svg('<circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8"/>'),
@@ -2529,7 +2771,7 @@ PH={ # file -> (en, es, zh) alt text; stock photographs, described as scenes (ne
 'project-table':('Colleagues gathered around a table with papers and a laptop (stock photo)', 'Compañeros reunidos alrededor de una mesa con papeles y un portátil (foto de archivo)', '同事圍坐桌旁，桌上有文件和手提電腦（圖庫照片）'),
 'warehouse-two':('Two warehouse workers checking a clipboard among parcels (stock photo)', 'Dos operarios de almacén revisando una carpeta entre paquetes (foto de archivo)', '兩名倉庫員工在包裹堆中核對清單（圖庫照片）'),
 }
-SVC_PH={'spain-nif-vat':'tax-documents','gpsr-eu-responsible-person':'meeting-table','mdr-eu-authorised-representative':'handshake-colleagues','reach-only-representative':'review-documents','uk-responsible-person':'team-laptop','turkey-authorised-representative':'planning-office','epr-packaging-spain':'packing-orders','weee':'warehouse-computer','batteries':'warehouse-checking','epr-europe':'team-meeting','cpnp-cosmetics':'parcel-documents','cpsr-cosmetic-safety-report':'accounting-office','eprel-energy-label':'laptops-documents','eudr':'planning-office','eudr-traceability-report':'review-documents'}
+SVC_PH={'spain-nif-vat':'tax-documents','eu-compliant-label-design':'desk-review','gpsr-eu-responsible-person':'meeting-table','mdr-eu-authorised-representative':'handshake-colleagues','reach-only-representative':'review-documents','uk-responsible-person':'team-laptop','turkey-authorised-representative':'planning-office','epr-packaging-spain':'packing-orders','weee':'warehouse-computer','batteries':'warehouse-checking','epr-europe':'team-meeting','cpnp-cosmetics':'parcel-documents','cpsr-cosmetic-safety-report':'accounting-office','eprel-energy-label':'laptops-documents','eudr':'planning-office','eudr-traceability-report':'review-documents'}
 POST_PH={'oss-10000-threshold-2027-stock-in-another-eu-country':'review-documents','spanish-nif-vs-vat-eori-oss':'accounting-office','how-foreign-company-gets-spanish-nif':'planning-office','spanish-nif-apostille-and-sworn-translation':'tax-documents','spanish-representative-nif-not-always-a-director':'handshake-colleagues','spain-consumer-authority-requirement-eu-responsible-person-listing':'laptops-documents','eu-3-euro-customs-duty-handling-fee-pre-sold-parcels-pallet-bulk-import':'packing-orders','spain-dgt-written-tax-consultation-non-eu-seller-representation':'meeting-table','marketplace-doc-request-eu-responsible-person-asin-model-test-report':'team-laptop','spain-packaging-registration-miteco-draft-vs-filed':'parcel-documents','battery-epr-built-in-batteries-spain':'clipboard-aisle','compliance-support-in-chinese-english-spanish':'talking-colleagues','do-i-need-eu-responsible-person-gpsr':'team-smiling','eu-customs-product-identifiers-ecommerce-gpsr-label-listing':'carton-clipboard','eu-product-liability-directive-2026-non-eu-sellers-responsible-person':'desk-review','eudr-dds-who-files-one-statement-many-shipments':'warehouse-pallets','gpsr-and-epr-one-provider':'conference-room','gpsr-marketplace-sweep-2026-listing-information':'laptop-files','gpsr-responsible-person-guide':'presenting-office','how-to-get-eu-compliance-quote':'colleagues-table','marketplace-representative-confirmation-rejected-entity-mismatch':'checking-forms','packaging-omnibus-authorised-representative-exemption':'desk-handshake','ppwr-packaging-label-delay-what-applies-now':'parcel-manager','spain-cosmetics-importer-declaration-aemps-cosmet2':'paperwork-desk','spain-packaging-declaration-2026-split-year-ppwr':'colleagues-desk','spain-packaging-epr-rea-power-of-attorney-bastanteo':'office-handshake','spanish-nif-translation-english-french-italian-no-sworn-translator':'files-together','spanish-nif-without-apostille-online-sellers':'project-table','weee-spain-authorised-representative-rii-aee':'warehouse-two'}
 def ph_alt(name,lang): return PH[name][{'en':0,'es':1,'zh':2}[lang]]
 def ph_img(name,lang,cls='',eager=False):
@@ -2614,6 +2856,8 @@ for lang in ['en','es','zh']:
     sc,docs,probs=DET[s[0]][lang]; h=H[lang]
     sl=SL[lang]; pr=SPROC.get(s[0],{}).get(lang,PROC[lang])
     what=f'<section><div class="wrap"><h2>{sl["what"]}</h2><p>{WHAT[s[0]][lang]}</p></div></section>' if s[0] in WHAT else ''
+    if s[0]=='eu-compliant-label-design':
+      what+=LABEL_EXTRA[lang].replace('__PH_CHECKING__', ph_img('checking-forms',lang))
     extra_sld=[]
     if s[0]=='spain-nif-vat':
       what+=f'<section class="muted"><div class="wrap">{NIF_EASE[lang].format(p=p)}<h2>{t["faq"]}</h2>'+''.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q,a in NIF_FAQ[lang])+'</div></section>'
