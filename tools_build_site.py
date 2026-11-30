@@ -99,9 +99,9 @@ PROC={'en':['Send us your products, target countries and sales channels (quote f
 H={'en':('Scope','Documents we usually ask for','How it works','Common problems we help with'),'es':('Alcance','Documentación habitual','Cómo trabajamos','Problemas frecuentes'),'zh':('適用範圍','通常需要的資料','辦理流程','常見問題')}
 DET={ # slug: lang: (scope, docs, problems)
 'eu-compliant-label-design':{
- 'en':('Sellers and manufacturers placing cosmetics, electrical products or children\'s products on the EU market who need a compliant label template for a product category.',['Current label or artwork, or clear photos of the packaging','Product list in the same category (for product-specific advice)','Ingredient list, model identifiers or warnings already in use, where relevant','Target countries, languages and sales channels (including online listings)','Name and address of the manufacturer or EU responsible person, if already appointed'],['The label is missing mandatory particulars for the product category','The same artwork is used for products that need different warnings or ingredients','Online listings do not show the identification or warning information required for distance sales','A previous official or marketplace check flagged the label']),
- 'es':('Vendedores y fabricantes que comercializan cosmética, productos eléctricos o artículos para niños en la UE y necesitan una plantilla de etiqueta conforme para una categoría de producto.',['Etiqueta o arte actual, o fotos claras del envase','Lista de productos de la misma categoría (para las recomendaciones específicas)','Lista de ingredientes, identificadores de modelo o advertencias ya usadas, si las hay','Países, idiomas y canales de venta (incluidos los anuncios online)','Nombre y dirección del fabricante o de la Persona Responsable en la UE, si ya está designada'],['Faltan menciones obligatorias de la categoría de producto','Se usa el mismo arte para productos que requieren advertencias o ingredientes distintos','Los anuncios online no muestran la identificación o las advertencias exigidas en la venta a distancia','Un control oficial o del marketplace ya señaló la etiqueta']),
- 'zh':('向歐盟投放化妝品、電器或兒童用品，需要為一個產品類別準備合規標籤模板的賣家和製造商。',['現有標籤或設計稿，或包裝的清晰照片','同一類別的產品清單（用於專門建議）','已有的成分表、型號標識或警示語（如適用）','目標國家、語言和銷售渠道（包括網上商品頁）','製造商或已委任的歐盟負責人名稱和地址'],['標籤缺少該類別的強制標示項目','不同產品共用一版設計，但警示語或成分並不相同','網上商品頁沒有遠程銷售所需的識別信息或警示','此前官方或平台檢查已指出標籤問題'])},
+ 'en':('Sellers and manufacturers placing cosmetics, electrical products or children\'s products on the EU market who need a compliant EU label — per product for cosmetics, or one template per category for electrical and children\'s products.',['Current label or artwork, or clear photos of the packaging','Product list in the same category (for product-specific advice)','Ingredient list, model identifiers or warnings already in use, where relevant','Target countries, languages and sales channels (including online listings)','Name and address of the manufacturer or EU responsible person, if already appointed'],['The label is missing mandatory particulars for the product category','The same artwork is used for products that need different warnings or ingredients','Online listings do not show the identification or warning information required for distance sales','A previous official or marketplace check flagged the label']),
+ 'es':('Vendedores y fabricantes que comercializan cosmética, productos eléctricos o artículos para niños en la UE y necesitan una etiqueta conforme: por producto en cosmética, o una plantilla por categoría en productos eléctricos y artículos para niños.',['Etiqueta o arte actual, o fotos claras del envase','Lista de productos de la misma categoría (para las recomendaciones específicas)','Lista de ingredientes, identificadores de modelo o advertencias ya usadas, si las hay','Países, idiomas y canales de venta (incluidos los anuncios online)','Nombre y dirección del fabricante o de la Persona Responsable en la UE, si ya está designada'],['Faltan menciones obligatorias de la categoría de producto','Se usa el mismo arte para productos que requieren advertencias o ingredientes distintos','Los anuncios online no muestran la identificación o las advertencias exigidas en la venta a distancia','Un control oficial o del marketplace ya señaló la etiqueta']),
+ 'zh':('向歐盟投放化妝品、電器或兒童用品，需要準備合規標籤的賣家和製造商：化妝品按產品，電器和兒童用品按類別出一版模板。',['現有標籤或設計稿，或包裝的清晰照片','同一類別的產品清單（用於專門建議）','已有的成分表、型號標識或警示語（如適用）','目標國家、語言和銷售渠道（包括網上商品頁）','製造商或已委任的歐盟負責人名稱和地址'],['標籤缺少該類別的強制標示項目','不同產品共用一版設計，但警示語或成分並不相同','網上商品頁沒有遠程銷售所需的識別信息或警示','此前官方或平台檢查已指出標籤問題'])},
 'mdr-eu-authorised-representative':{
  'en':('Non-EU manufacturers of medical devices placing products on the EU market under MDR 2017/745 who need an EU-established authorised representative. IberTrust is registered in EUDAMED with an SRN.',['Company details and written AR mandate','Device list with class and Basic UDI-DI / UDI where available','EU declaration of conformity and technical documentation','Label / IFU showing the authorised representative'],['Missing EUDAMED actor or mandate link','Authorities requesting technical documentation at short notice','Unclear device classification before appointment']),
  'es':('Fabricantes de fuera de la UE que comercializan productos sanitarios bajo el MDR 2017/745 y necesitan un representante autorizado establecido en la UE. IberTrust está registrado en EUDAMED con SRN.',['Datos de la empresa y mandato escrito de RA','Lista de productos con clase y Basic UDI-DI / UDI si existe','Declaración UE de conformidad y documentación técnica','Etiqueta / IFU con el representante autorizado'],['Falta el vínculo de actor o mandato en EUDAMED','Autoridades que piden la documentación técnica con poco plazo','Clasificación poco clara antes del nombramiento']),
@@ -2334,16 +2334,16 @@ _upd('epr-europe',('epr-europe','EPR Registration in Other EU Countries','Produc
  'EPR en otros países de la UE','Registro de productor, representación autorizada y declaraciones periódicas de envases, RAEE y pilas en Alemania, Irlanda, Francia, Italia, Austria, Bélgica, Suecia, Chequia, Rumanía y Hungría, además de España. Países Bajos y Polonia, a consultar.',
  ['Análisis de qué flujos EPR le aplican en cada país','Inscripción de productor en el registro o ante la autoridad nacional','Representante autorizado cuando el país lo exige o lo permite para productores no establecidos','Adhesión a un sistema colectivo o entidad de responsabilidad ampliada (SCRAP/PRO)','Declaraciones periódicas de cantidades puestas en el mercado','Un único juego de datos de producto para todos los países']))
 
-_upd('eu-compliant-label-design',('eu-compliant-label-design','EU Compliant Label Design','One label template per product category, checked against the applicable EU labelling rules and delivered in 2 working days. From €30 per product-category label, including specific advice for up to 5 products in the same category.',
- ['One label template per product category — not a separate design for each SKU','From €30 per product-category label, delivered in 2 working days','Specific advice for up to 5 products in the same category (differences in ingredients, models and warnings)','€5 for each additional product in that category after the first five','Main categories: cosmetics, electrical products and children\'s products','Request a quote or write to contact@ibertrust.info'],
- 'Diseño de etiquetas conformes en la UE','Una plantilla de etiqueta por categoría de producto, revisada frente a las normas de etiquetado de la UE aplicables y entregada en 2 días laborables. Desde 30 € por etiqueta de categoría, con recomendaciones específicas para hasta 5 productos de la misma categoría.',
- ['Una plantilla de etiqueta por categoría de producto, no un diseño distinto para cada SKU','Desde 30 € por etiqueta de categoría, entrega en 2 días laborables','Recomendaciones específicas para hasta 5 productos de la misma categoría (diferencias en ingredientes, modelos y advertencias)','5 € por cada producto adicional de esa categoría a partir del sexto','Categorías principales: cosmética, productos eléctricos y artículos para niños','Solicite presupuesto o escriba a contact@ibertrust.info']))
+_upd('eu-compliant-label-design',('eu-compliant-label-design','EU Compliant Label Design','Having an EU Responsible Person doesn\'t make your product compliant — the label is what most sellers overlook. We prepare EU-compliant labels, delivered in 2 working days.',
+ ['Having an EU Responsible Person does not by itself make the product compliant; the label is what most sellers overlook','Label information is what the law requires to be written on the product, so anyone who has the product can check it','For electrical products and children\'s products, one label template per product category — not a separate design for each SKU','Cosmetics are priced per product: €30 for a straightforward label, €45 for a complex one, not more than €60','Delivered in 2 working days, with specific advice for different products in the same category','Request a quote or write to contact@ibertrust.info'],
+ 'Diseño de etiquetas conformes en la UE','Tener una Persona Responsable en la UE no hace que su producto sea conforme: la etiqueta es lo que la mayoría de vendedores pasa por alto. Preparamos etiquetas conformes a las normas de la UE, con entrega en 2 días laborables.',
+ ['Tener una Persona Responsable en la UE no hace por sí solo que el producto sea conforme; la etiqueta es lo que la mayoría de vendedores pasa por alto','La información de la etiqueta es la que la normativa exige que figure en el propio producto, donde cualquiera que lo tenga puede comprobarla','En productos eléctricos y artículos para niños, una plantilla de etiqueta por categoría, no un diseño distinto para cada SKU','La cosmética se tarifa por producto: 30 € si es sencilla, 45 € si es compleja, sin superar 60 €','Entrega en 2 días laborables, con recomendaciones específicas para los distintos productos de la misma categoría','Solicite presupuesto o escriba a contact@ibertrust.info']))
 
 _ORDER=['spain-nif-vat','eu-compliant-label-design','gpsr-eu-responsible-person','mdr-eu-authorised-representative','reach-only-representative','uk-responsible-person','turkey-authorised-representative','epr-packaging-spain','weee','batteries','epr-europe','cpnp-cosmetics','cpsr-cosmetic-safety-report','eprel-energy-label','eudr','eudr-traceability-report']
 S.sort(key=lambda s:_ORDER.index(s[0]))
 ZH_S.update({
-'eu-compliant-label-design':('合規標籤設計','按產品類別出一版標籤模板，對照適用的歐盟標籤規則審核，2 個工作日交付。每個產品類別標籤從 30 歐起，含同一類別最多 5 個產品的專門建議。',
- ['同一產品類別出一版標籤模板，不是每個 SKU 單獨設計','每個產品類別標籤從 30 歐起，2 個工作日交付','含同一類別最多 5 個產品的專門建議（逐個看成分、型號、警示語的不同處）','同一類別超過 5 個產品，每多一個加 5 歐','主打化妝品、電器和兒童用品','可用詢價表或電郵 contact@ibertrust.info']),
+'eu-compliant-label-design':('合規標籤設計','有歐盟負責人，並不等于產品已經合規。最常被忽略的是標籤。我們按適用的歐盟規則準備合規標籤，2 個工作日交付。',
+ ['有歐盟負責人，並不因此就等于產品已經合規；最常被忽略的是標籤','標籤信息是法規要求寫在產品上、任何人拿到產品就能核對的部分','電器和兒童用品按產品類別出一版標籤模板，不是每個 SKU 單獨設計','化妝品按產品計價：簡單每個產品 30 歐，複雜 45 歐，最高不超過 60 歐','2 個工作日交付，並就同一類別的不同產品給專門建議','可用詢價表或電郵 contact@ibertrust.info']),
 'cpnp-cosmetics':('化妝品歐盟負責人與 CPNP 通報','依據化妝品法規（EC）1223/2009，提供 CPNP 通報和化妝品歐盟負責人服務。',
  ['擔任化妝品歐盟負責人（第 4 條）','為每個產品準備並提交 CPNP 通報（第 13 條）','標籤、配方或其他已通報信息變化時更新通報','收集、審核並保管產品信息檔案（PIF）','按標籤強制信息要求（第 19 條）審核標籤','作為主管機構的對接聯絡人']),
 'cpsr-cosmetic-safety-report':('化妝品安全評估報告（CPSR）','依據化妝品法規（EC）1223/2009 第 10 條和附件 I，由具備資質的安全評估員對化妝品進行安全評估。',
@@ -2385,9 +2385,9 @@ DET.update({
  'zh':('適用於把帶包裝的產品、電子電氣設備或電池直接賣給歐盟國家消費者、但在當地沒有設立實體的品牌和賣家。在一個國家註冊不能覆蓋其他國家。根據 WEEE 指令 2012/19/EU，向未設立實體的成員國遠程銷售的生產者，必須在該國指定授權代表。我們目前覆蓋西班牙、德國、愛爾蘭、法國、意大利、奧地利、比利時、瑞典、捷克、羅馬尼亞和匈牙利；荷蘭、波蘭可查詢報價。',['公司註冊文件和聯絡人','按類別（包裝、電子電氣設備、電池）和品牌列出的產品清單','按材質分列的包裝重量；設備和電池的單件重量','各國實際或預計銷量','各國銷售平台和渠道'],['平台要求提供新國家的 EPR 註冊號','只在一個國家註冊，以為其他國家也覆蓋了','各國申報週期和格式不同','內置電池或配件包裝是否需要申報不清楚'])},
 })
 WHAT={ # slug: lang: "what it is" paragraph
-'eu-compliant-label-design':{'en':'We prepare one EU-compliant label template per product category — not a separate design for each SKU. The work is checked against the labelling rules that apply to that category and is delivered in 2 working days. From €30 per product-category label. The fee includes specific advice for up to 5 products in the same category, looking at differences in ingredients, models and warnings. Each additional product in that category is €5. Labelling is a common reason for non-compliance in official market-surveillance checks, and it is usually the first thing customs, authorities and marketplaces look at.',
- 'es':'Preparamos una plantilla de etiqueta conforme a las normas de la UE por categoría de producto, no un diseño distinto para cada SKU. El trabajo se contrasta con las normas de etiquetado aplicables a esa categoría y se entrega en 2 días laborables. Desde 30 € por etiqueta de categoría. La tarifa incluye recomendaciones específicas para hasta 5 productos de la misma categoría, examinando las diferencias en ingredientes, modelos y advertencias. Cada producto adicional de esa categoría son 5 €. El etiquetado es un motivo habitual de incumplimiento en los controles oficiales de vigilancia del mercado, y suele ser lo primero que revisan aduanas, las autoridades y los marketplaces.',
- 'zh':'我們按產品類別出一版符合歐盟規則的標籤模板，不是為每個 SKU 單獨設計。內容對照該類別適用的標籤規則審核，2 個工作日交付。每個產品類別標籤從 30 歐起，含同一類別最多 5 個產品的專門建議，逐個看成分、型號和警示語的不同處；同一類別超過 5 個，每多一個加 5 歐。標籤是官方市場監督檢查中常見的不合規原因，也通常是海關、主管機構和平台第一眼會看的內容。'},
+'eu-compliant-label-design':{'en':'Having an EU Responsible Person doesn\'t make your product compliant — the label is what most sellers overlook. Label information is what the law requires to be written on the product, so anyone who has the product can check it. We prepare one EU-compliant label template per product category for electrical products and children\'s products, and we price cosmetics per product. The work is checked against the labelling rules that apply and is delivered in 2 working days. For cosmetics, a straightforward label is €30 per product and a complex one is €45, not more than €60; we confirm the band in writing before we start. Labelling is a common reason for non-compliance in official market-surveillance checks.',
+ 'es':'Tener una Persona Responsable en la UE no hace que su producto sea conforme: la etiqueta es lo que la mayoría de vendedores pasa por alto. La información de la etiqueta es la que la normativa exige que figure en el propio producto, donde cualquiera que lo tenga puede comprobarla. Para productos eléctricos y artículos para niños preparamos una plantilla de etiqueta por categoría; la cosmética se tarifa por producto. El trabajo se contrasta con las normas de etiquetado aplicables y se entrega en 2 días laborables. En cosmética, una etiqueta sencilla son 30 € por producto y una compleja 45 €, sin superar 60 €; confirmamos el tramo por escrito antes de empezar. El etiquetado es un motivo habitual de incumplimiento en los controles oficiales de vigilancia del mercado.',
+ 'zh':'有歐盟負責人，並不等于產品已經合規。最常被忽略的是標籤。標籤信息是法規要求寫在產品上、任何人拿到產品就能核對的部分。電器和兒童用品按產品類別出一版標籤模板，化妝品按產品計價。內容對照適用的標籤規則審核，2 個工作日交付。化妝品簡單的每個產品 30 歐，複雜的 45 歐，最高不超過 60 歐；檔位在開工前書面確認。標籤是官方市場監督檢查中常見的不合規原因。'},
 'mdr-eu-authorised-representative':{'en':'Under Regulation (EU) 2017/745 (MDR), manufacturers established outside the EU must designate an authorised representative established in the Union. The representative is registered in EUDAMED, acts as contact point for competent authorities and keeps the technical documentation available. IberTrust already holds an EUDAMED SRN as authorised representative.',
  'es':'Según el Reglamento (UE) 2017/745 (MDR), los fabricantes establecidos fuera de la UE deben designar un representante autorizado establecido en la Unión. El representante se registra en EUDAMED, actúa como punto de contacto de las autoridades y mantiene disponible la documentación técnica. IberTrust ya dispone de un SRN en EUDAMED como representante autorizado.',
  'zh':'根據法規 (EU) 2017/745（MDR），設立在歐盟以外的製造商須指定歐盟境內授權代表。授權代表在 EUDAMED 登記，作為主管當局聯絡人，並保管技術文件供調閲。IberTrust 已作為授權代表取得 EUDAMED SRN。'},
@@ -2417,9 +2417,9 @@ WHAT={ # slug: lang: "what it is" paragraph
  'zh':'我們協助未在西班牙設立的海外公司辦理西班牙稅務手續：公司稅號（NIF，036 表，含代表人 NIF）；增值稅登記（含 ROI/VIES）；增值稅季度申報（303 表，含進口增值稅抵扣）和年度彙總（390 表）；歐盟內交易彙總申報（349 表）；OSS 註冊與申報；以及 EORI。如需財稅代表（representante fiscal），我們先評估，再書面確認。代表人 NIF 與公司 NIF/VAT 一併遞交，通常 3–6 周下達；EORI 和 OSS 隨後 1–2 周辦理。實際時間以西班牙稅務局（AEAT）為準。'},
 }
 SPROC={ # slug: lang: process steps (overrides PROC)
-'eu-compliant-label-design':{'en':['Send the product category, target countries, current label or photos, and the list of products in that category (quote form or email)','We confirm the category and any missing information','We check the label against the applicable EU rules and prepare product-specific advice','We deliver one label template for the category, plus the product-specific advice, within 2 working days'],
- 'es':['Envíe la categoría de producto, los países de destino, la etiqueta o fotos actuales y la lista de productos de esa categoría (formulario o email)','Confirmamos la categoría y lo que falte','Revisamos la etiqueta frente a las normas de la UE aplicables y preparamos las recomendaciones específicas','Entregamos una plantilla de etiqueta para la categoría, más las recomendaciones, en 2 días laborables'],
- 'zh':['把產品類別、目標國家、現有標籤或照片，以及該類別的產品清單發給我們（詢價表或電郵）','我們確認類別並指出缺什麼資料','對照適用的歐盟規則審核標籤，並準備各產品的專門建議','在 2 個工作日內交付該類別的一版標籤模板，以及專門建議']},
+'eu-compliant-label-design':{'en':['Send the product category, target countries, current label or photos, and the list of products in that category (quote form or email)','We confirm the category and any missing information','We check the label against the applicable EU rules and prepare product-specific advice','We deliver the work within 2 working days: a label for each cosmetics product quoted, or one category template plus product-specific advice for electrical and children\'s products'],
+ 'es':['Envíe la categoría de producto, los países de destino, la etiqueta o fotos actuales y la lista de productos de esa categoría (formulario o email)','Confirmamos la categoría y lo que falte','Revisamos la etiqueta frente a las normas de la UE aplicables y preparamos las recomendaciones específicas','Entregamos el trabajo en 2 días laborables: una etiqueta por cada producto de cosmética presupuestado, o una plantilla de categoría más las recomendaciones específicas en productos eléctricos y artículos para niños'],
+ 'zh':['把產品類別、目標國家、現有標籤或照片，以及該類別的產品清單發給我們（詢價表或電郵）','我們確認類別並指出缺什麼資料','對照適用的歐盟規則審核標籤，並準備各產品的專門建議','在 2 個工作日內交付：化妝品按所報的每個產品出標籤；電器和兒童用品出該類別的一版模板及專門建議']},
 'mdr-eu-authorised-representative':{'en':['Send the device list, class and available documentation','We confirm scope and send a written proposal','Sign the authorised representative mandate','We link the mandate in EUDAMED and act as contact point','We hold documentation for authorities and support vigilance correspondence'],
  'es':['Nos envía la lista de productos, la clase y la documentación disponible','Confirmamos el alcance y enviamos una propuesta escrita','Firma del mandato de representante autorizado','Vinculamos el mandato en EUDAMED y actuamos como punto de contacto','Custodiamos la documentación y apoyamos la correspondencia de vigilancia'],
  'zh':['發送產品清單、分類和現有文件','我們確認範圍並發出書面方案','簽署授權代表委託書','我們在 EUDAMED 關聯委託並作為聯絡人','保管文件供當局調閲，並協助監管往來']},
@@ -2480,13 +2480,14 @@ LABEL_EXTRA={
 'en':"""
 <section class="muted"><div class="wrap">
 <figure class="about-visual">__PH_CHECKING__</figure>
+<p><b>Having an EU Responsible Person doesn\'t make your product compliant — the label is what most sellers overlook.</b> Label information is what the law requires to be written on the product, so anyone who has the product can check it.</p>
 <div class="lb-band">
-<div><b>From €30</b> per product-category label</div>
 <div><b>2 working days</b> delivery</div>
-<div><b>Up to 5 products</b> included; €5 for each extra product in that category</div>
+<div><b>Cosmetics:</b> €30 straightforward, €45 complex, not more than €60 per product</div>
+<div>Electrical and children\'s products: <b>request a quote</b></div>
 </div>
 <h2>How it is priced</h2>
-<p>This is one label template per product category, not a separate design for each SKU. The €30 fee includes specific advice for up to 5 products in the same category, looking at differences in ingredients, models and warnings. Each additional product in that category is €5.</p>
+<p>Cosmetics are priced per product: €30 for a straightforward label, €45 for a complex one, and not more than €60. We confirm the band in writing before we start. For electrical products and children\'s products we prepare one label template per product category — not a separate design for each SKU — and give specific advice for different products in the same category. Ask for a quote for those categories.</p>
 <h2>What the label must include, by category</h2>
 <p>Only particulars required by the legal texts cited below are listed. Other product rules may also apply; we check the category you send us.</p>
 <div class="lb-cats">
@@ -2524,13 +2525,18 @@ LABEL_EXTRA={
 </article>
 <article>
 <h3>Children's products</h3>
-<p>Toys are covered by Directive 2009/48/EC and the relevant parts of the harmonised standard EN 71. Other children's products are covered by the GPSR:</p>
+<p>First confirm whether the product is a toy or a non-toy childcare article. The rules are not the same, and CE marking for toys must not be applied to a product that is not a toy.</p>
+<p>Toys, until 1 August 2030, are assessed under Directive 2009/48/EC and, in Spain, Royal Decree 1205/2011:</p>
 <ul>
-<li>Toys: CE marking, manufacturer identification, and warnings including age warnings such as “Not suitable for children under 36 months”, where required (Directive 2009/48/EC, Art. 11 and Annex V)</li>
-<li>Toys: markings and warnings required by the applicable parts of EN 71, the harmonised standard supporting that Directive</li>
-<li>Other children's products: identification, instructions and warnings, including age-appropriateness where relevant (GPSR Art. 6 and Art. 9)</li>
-<li>For distance sales, identification and warning information must also appear clearly in the listing (GPSR Art. 19)</li>
+<li>CE marking (Arts. 16 and 17 of the Directive; Art. 30 of Regulation (EC) No 765/2008). The mark must be visible, legible and indelible, at least 5 mm high, and keep the proportions in Annex II of that Regulation, unless other legislation says otherwise. On small toys it may appear on a label or in the accompanying documents.</li>
+<li>Manufacturer identification and, where applicable, importer identification, and a type, batch, serial number or other element that identifies the product (Arts. 4 and 6 of the Directive)</li>
+<li>Name and contact details, including a postal address, of the economic operator established in the Union where Art. 4 of Regulation (EU) 2019/1020 applies (toys are among the product areas listed in Art. 4(5))</li>
+<li>Warnings, including age warnings, as required by Art. 11 and Annex V of the Directive, visible on the product, the label or the packaging and, where they affect the decision to buy, visible before the purchase, including for online sales. In Spain they must appear at least in Spanish, introduced by “Advertencia” or “Advertencias” (Royal Decree 1205/2011)</li>
+<li>A toy intended for children under 36 months must not carry a “not suitable for children under 36 months” warning as a way of avoiding the safety requirements that apply to that age group</li>
+<li>Where a harmonised standard such as the relevant parts of EN 71 is used to claim a presumption of conformity (Art. 13 of the Directive), the marking and warning provisions of that standard should also be met. The standard text is not reproduced here.</li>
 </ul>
+<p>Labelling requirements in Regulation (EU) 2025/2509 apply from 1 August 2030. Until then, toy labels are assessed under Directive 2009/48/EC.</p>
+<p>Non-toy childcare articles (for example soothers, bottles, prams, high chairs or cots, where they are not toys) fall under the General Product Safety Regulation (EU) 2023/988, Arts. 5, 9, 11 and 16. They do not require CE marking merely because they are for children, unless other harmonisation legislation applies. The label should include manufacturer identification, a type or batch identifier, the importer where applicable, the EU responsible person, and instructions and safety information. In Spain, mandatory label and safety information must appear at least in Spanish (TRLGDCU Art. 18(3)). If the article is a food-contact material, Regulation (EC) No 1935/2004 may also apply. For distance sales, identification and safety information must also appear clearly in the offer (GPSR Art. 19).</p>
 </article>
 </div>
 <h2>How the work proceeds</h2>
@@ -2542,24 +2548,25 @@ LABEL_EXTRA={
 </ol>
 <h2>What you receive</h2>
 <ul class="lb-deliv">
-<li>One label template for the product category (text and layout recommendations)</li>
-<li>Specific advice for up to 5 products in that category; €5 for each additional product</li>
+<li>For cosmetics, a label for each product quoted, with the price band confirmed in writing before we start</li>
+<li>For electrical products and children's products, one label template for the category (text and layout recommendations), plus specific advice for different products in that category</li>
 <li>Delivery in 2 working days</li>
 <li>Related services — such as an EU Responsible Person, cosmetics CPNP or WEEE registration — are quoted separately from our price list</li>
 </ul>
-<p>Labelling is a common reason for non-compliance found in official market-surveillance checks. Customs, authorities and marketplaces usually look at the label first.</p>
+<p>Having an EU Responsible Person doesn't make your product compliant — the label is what most sellers overlook. Label information is what the law requires to be written on the product, so anyone who has the product can check it. Labelling is a common reason for non-compliance found in official market-surveillance checks.</p>
 </div></section>
 """,
 'es':"""
 <section class="muted"><div class="wrap">
 <figure class="about-visual">__PH_CHECKING__</figure>
+<p><b>Tener una Persona Responsable en la UE no hace que su producto sea conforme: la etiqueta es lo que la mayoría de vendedores pasa por alto.</b> La información de la etiqueta es la que la normativa exige que figure en el propio producto, donde cualquiera que lo tenga puede comprobarla.</p>
 <div class="lb-band">
-<div><b>Desde 30 €</b> por etiqueta de categoría de producto</div>
 <div><b>2 días laborables</b> de plazo de entrega</div>
-<div><b>Hasta 5 productos</b> incluidos; 5 € por cada producto adicional de esa categoría</div>
+<div><b>Cosmética:</b> 30 € si es sencilla, 45 € si es compleja, sin superar 60 € por producto</div>
+<div>Productos eléctricos y artículos para niños: <b>solicite presupuesto</b></div>
 </div>
 <h2>Cómo se calcula el precio</h2>
-<p>Se trata de una plantilla de etiqueta por categoría de producto, no de un diseño distinto para cada SKU. Los 30 € incluyen recomendaciones específicas para hasta 5 productos de la misma categoría, examinando las diferencias en ingredientes, modelos y advertencias. Cada producto adicional de esa categoría son 5 €.</p>
+<p>La cosmética se tarifa por producto: 30 € si la etiqueta es sencilla, 45 € si es compleja, y no más de 60 €. Confirmamos el tramo por escrito antes de empezar. En productos eléctricos y artículos para niños preparamos una plantilla de etiqueta por categoría de producto — no un diseño distinto para cada SKU — y damos recomendaciones específicas para los distintos productos de la misma categoría. Solicite presupuesto para esas categorías.</p>
 <h2>Qué debe incluir la etiqueta, por categoría</h2>
 <p>Solo se enumeran las menciones exigidas por los textos legales citados. Pueden aplicarse otras normas de producto; revisamos la categoría que nos envíe.</p>
 <div class="lb-cats">
@@ -2597,13 +2604,18 @@ LABEL_EXTRA={
 </article>
 <article>
 <h3>Artículos para niños</h3>
-<p>Los juguetes se rigen por la Directiva 2009/48/CE y las partes aplicables de la norma armonizada EN 71. Los demás artículos para niños se rigen por el GPSR:</p>
+<p>Primero hay que confirmar si el producto es un juguete o un artículo de puericultura que no es un juguete. Las normas no son las mismas, y el marcado CE de los juguetes no debe aplicarse a un producto que no lo es.</p>
+<p>Los juguetes, hasta el 1 de agosto de 2030, se valoran conforme a la Directiva 2009/48/CE y, en España, al Real Decreto 1205/2011:</p>
 <ul>
-<li>Juguetes: marcado CE, identificación del fabricante y advertencias, incluidas las de edad como «No conveniente para niños menores de 36 meses», cuando proceda (Directiva 2009/48/CE, art. 11 y anexo V)</li>
-<li>Juguetes: marcados y advertencias exigidos por las partes aplicables de la EN 71, norma armonizada que desarrolla esa Directiva</li>
-<li>Otros artículos para niños: identificación, instrucciones y advertencias, incluida la adecuación a la edad cuando proceda (GPSR, art. 6 y art. 9)</li>
-<li>En la venta a distancia, la identificación y las advertencias también deben figurar con claridad en el anuncio (GPSR, art. 19)</li>
+<li>Marcado CE (arts. 16 y 17 de la Directiva; art. 30 del Reglamento (CE) n.º 765/2008). El marcado debe ser visible, legible e indeleble, de al menos 5 mm de altura, y respetar las proporciones del anexo II de ese Reglamento, salvo que otra legislación disponga otra cosa. En juguetes pequeños puede figurar en una etiqueta o en los documentos que los acompañan.</li>
+<li>Identificación del fabricante y, cuando proceda, del importador, y un tipo, lote, número de serie u otro elemento que identifique el producto (arts. 4 y 6 de la Directiva)</li>
+<li>Nombre y datos de contacto, incluido un domicilio postal, del operador económico establecido en la Unión cuando se aplique el art. 4 del Reglamento (UE) 2019/1020 (los juguetes figuran entre los ámbitos del art. 4, apartado 5)</li>
+<li>Advertencias, incluidas las de edad, según el art. 11 y el anexo V de la Directiva, visibles en el producto, la etiqueta o el envase y, cuando influyan en la decisión de compra, visibles antes de la compra, también en la venta en línea. En España deben figurar al menos en español, precedidas de «Advertencia» o «Advertencias» (Real Decreto 1205/2011)</li>
+<li>Un juguete destinado a niños menores de 36 meses no debe llevar la advertencia «no conveniente para niños menores de 36 meses» para eludir los requisitos de seguridad de ese grupo de edad</li>
+<li>Si se invoca una norma armonizada, como las partes aplicables de la EN 71, para presumir la conformidad (art. 13 de la Directiva), también deben respetarse las disposiciones de marcado y advertencia de esa norma. Aquí no se reproduce el texto de la norma.</li>
 </ul>
+<p>Los requisitos de etiquetado del Reglamento (UE) 2025/2509 se aplican a partir del 1 de agosto de 2030. Hasta entonces, las etiquetas de los juguetes se valoran conforme a la Directiva 2009/48/CE.</p>
+<p>Los artículos de puericultura que no son juguetes (por ejemplo chupetes, biberones, cochecitos, tronas o cunas, cuando no son juguetes) se rigen por el Reglamento general de seguridad de los productos (UE) 2023/988, arts. 5, 9, 11 y 16. No exigen el marcado CE por el solo hecho de destinarse a niños, salvo que otra legislación de armonización lo imponga. La etiqueta debe incluir la identificación del fabricante, un identificador de tipo o lote, el importador cuando proceda, la Persona Responsable en la UE, e instrucciones e información de seguridad. En España, la información obligatoria de la etiqueta y de seguridad debe figurar al menos en español (TRLGDCU, art. 18.3). Si el artículo es un material en contacto con alimentos, también puede aplicarse el Reglamento (CE) n.º 1935/2004. En la venta a distancia, la identificación y la información de seguridad también deben figurar con claridad en la oferta (GPSR, art. 19).</p>
 </article>
 </div>
 <h2>Cómo transcurre el trabajo</h2>
@@ -2615,24 +2627,25 @@ LABEL_EXTRA={
 </ol>
 <h2>Qué recibe</h2>
 <ul class="lb-deliv">
-<li>Una plantilla de etiqueta para la categoría de producto (texto y recomendaciones de maquetación)</li>
-<li>Recomendaciones específicas para hasta 5 productos de esa categoría; 5 € por cada producto adicional</li>
+<li>En cosmética, una etiqueta por cada producto presupuestado; el tramo de precio se confirma por escrito antes de empezar</li>
+<li>En productos eléctricos y artículos para niños, una plantilla de etiqueta para la categoría (texto y recomendaciones de maquetación), más recomendaciones específicas para los distintos productos de esa categoría</li>
 <li>Entrega en 2 días laborables</li>
 <li>Servicios relacionados — Persona Responsable en la UE, notificación CPNP de cosmética o registro RAEE, por ejemplo — se presupuestan por separado según nuestra tarifa</li>
 </ul>
-<p>El etiquetado es un motivo habitual de incumplimiento en los controles oficiales de vigilancia del mercado. Aduanas, las autoridades y los marketplaces suelen mirar primero la etiqueta.</p>
+<p>Tener una Persona Responsable en la UE no hace que su producto sea conforme: la etiqueta es lo que la mayoría de vendedores pasa por alto. La información de la etiqueta es la que la normativa exige que figure en el propio producto, donde cualquiera que lo tenga puede comprobarla. El etiquetado es un motivo habitual de incumplimiento en los controles oficiales de vigilancia del mercado.</p>
 </div></section>
 """,
 'zh':"""
 <section class="muted"><div class="wrap">
 <figure class="about-visual">__PH_CHECKING__</figure>
+<p><b>有歐盟負責人，並不等于產品已經合規。最常被忽略的是標籤。</b>標籤信息是法規要求寫在產品上、任何人拿到產品就能核對的部分。</p>
 <div class="lb-band">
-<div><b>從 30 歐起</b>每個產品類別標籤</div>
 <div><b>2 個工作日</b>交付</div>
-<div><b>最多 5 個產品</b>已包含；同一類別每多一個加 5 歐</div>
+<div><b>化妝品：</b>簡單每個產品 30 歐，複雜 45 歐，最高不超過 60 歐</div>
+<div>電器和兒童用品：<b>請先詢價</b></div>
 </div>
 <h2>如何計價</h2>
-<p>這是按產品類別出一版標籤模板，不是為每個 SKU 單獨設計。30 歐已包含同一類別最多 5 個產品的專門建議，逐個看成分、型號和警示語的不同處。同一類別超過 5 個，每多一個加 5 歐。</p>
+<p>化妝品按產品計價：簡單的每個產品 30 歐，複雜的 45 歐，最高不超過 60 歐。檔位在開工前書面確認。電器和兒童用品按產品類別出一版標籤模板，不是為每個 SKU 單獨設計，並就同一類別的不同產品給專門建議。這兩類請先詢價。</p>
 <h2>各類別標籤須包含的內容</h2>
 <p>以下只列有法規依據的項目，並註明條款。其他產品規則也可能適用，我們會按您送來的類別核對。</p>
 <div class="lb-cats">
@@ -2670,13 +2683,18 @@ LABEL_EXTRA={
 </article>
 <article>
 <h3>兒童用品</h3>
-<p>玩具適用指令 2009/48/EC 以及作為其協調標準的 EN 71 相關部分。其他兒童用品適用 GPSR：</p>
+<p>先確認產品是玩具，還是非玩具的兒童護理用品。兩類規則不同，不得把玩具的 CE 標誌套到不是玩具的產品上。</p>
+<p>在 2030 年 8 月 1 日之前，玩具仍按指令 2009/48/EC 審核，在西班牙並適用皇家法令 1205/2011：</p>
 <ul>
-<li>玩具：CE 標誌、製造商識別信息，以及依法須標出的警示，包括如「不適合 36 個月以下兒童」等年齡警示（指令 2009/48/EC 第 11 條及附件 V）</li>
-<li>玩具：EN 71 適用部分所要求的標記和警示（該指令的協調標準）</li>
-<li>其他兒童用品：識別信息、說明書和警示，包括在相關情形下的適齡說明（GPSR 第 6 條和第 9 條）</li>
-<li>遠程銷售時，識別信息和警示也須在商品頁上清楚展示（GPSR 第 19 條）</li>
+<li>CE 標誌（指令第 16、17 條；條例 (EC) No 765/2008 第 30 條）。標誌須清晰、可見且不易去除，高度至少 5 毫米，並保持該條例附件 II 的比例，除非其他立法另有規定。小型玩具可改標在標籤或隨附文件上。</li>
+<li>製造商識別信息，以及在適用情形下的進口商識別信息，並標明可識別產品的型號、批次、序列號或其他要素（指令第 4、6 條）</li>
+<li>在條例 (EU) 2019/1020 第 4 條適用時，標明在歐盟設立的責任經營者的名稱及包括郵政地址在內的聯繫方式（玩具屬該條第 5 款所列產品範圍）</li>
+<li>按指令第 11 條及附件 V 標出警示，包括年齡警示，須在產品、標籤或包裝上可見；若影響購買決定，還須在購買前可見，包括網上銷售。在西班牙，至少須以西班牙語標示，並以「Advertencia」或「Advertencias」引出（皇家法令 1205/2011）</li>
+<li>預定供 36 個月以下兒童使用的玩具，不得用「不適合 36 個月以下兒童」的警示來迴避該年齡組的安全要求</li>
+<li>如借助協調標準（例如 EN 71 的相關部分）主張符合推定（指令第 13 條），也應滿足該標準中關於標記和警示的規定。此處不摘錄標準原文。</li>
 </ul>
+<p>條例 (EU) 2025/2509 的標籤要求自 2030 年 8 月 1 日起適用。在此之前，玩具標籤仍按指令 2009/48/EC 審核。</p>
+<p>非玩具的兒童護理用品（例如安撫奶嘴、奶瓶、推車、餐椅或嬰兒床，在不屬玩具的前提下）適用一般產品安全條例 (EU) 2023/988 第 5、9、11 和 16 條。不得僅因供兒童使用就加貼 CE 標誌，除非另有協調立法要求。標籤應包括製造商識別信息、型號或批次標識、適用情形下的進口商、歐盟負責人，以及說明和安全信息。在西班牙，強制標示和安全信息至少須以西班牙語標出（TRLGDCU 第 18 條第 3 款）。若屬食品接觸材料，還可能適用條例 (EC) No 1935/2004。遠程銷售時，識別信息和安全信息也須在商品頁上清楚展示（GPSR 第 19 條）。</p>
 </article>
 </div>
 <h2>辦理流程</h2>
@@ -2688,12 +2706,12 @@ LABEL_EXTRA={
 </ol>
 <h2>您會收到甚麼</h2>
 <ul class="lb-deliv">
-<li>該產品類別的一版標籤模板（文案和排版建議）</li>
-<li>同一類別最多 5 個產品的專門建議；每多一個加 5 歐</li>
+<li>化妝品：按所報的每個產品出標籤，檔位在開工前書面確認</li>
+<li>電器和兒童用品：該類別的一版標籤模板（文案和排版建議），並就同一類別的不同產品給專門建議</li>
 <li>2 個工作日交付</li>
 <li>相關服務——例如歐盟負責人、化妝品 CPNP 或 WEEE 登記——按價目表另行報價</li>
 </ul>
-<p>標籤是官方市場監督檢查中常見的不合規原因。海關、主管機構和平台通常會先看標籤。</p>
+<p>有歐盟負責人，並不等于產品已經合規。最常被忽略的是標籤。標籤信息是法規要求寫在產品上、任何人拿到產品就能核對的部分。標籤是官方市場監督檢查中常見的不合規原因。</p>
 </div></section>
 """
 }
