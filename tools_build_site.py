@@ -2304,6 +2304,173 @@ POSTS.insert(0,('oss-10000-threshold-2027-stock-in-another-eu-country',{'date':'
   'zh':'由 2027 年 1 月 1 日起（ViDA），只有從設立國發出的銷售計入 OSS 10,000 歐元門檻，登記 OSS 即鎖定目的地徵稅兩年。對西班牙庫存的影響及五步自查。'},
  'faq':{'en':_faq2(OSS27_EN,'<h2>FAQ</h2>'),'es':_faq2(OSS27_ES,'<h2>Preguntas frecuentes</h2>'),'zh':_faq2(OSS27_ZH,'<h2>常見問題</h2>')}}))
 
+# ---- Post 2026-12-01: Spain's 2026 GPSR sweep of childcare articles and gym equipment sold online ----
+_BI={'factory':_oico('<path d="M3 21V10l6 3V10l6 3V6l6-3v18H3z"/><path d="M7 17h2M12 17h2M17 17h1"/>'),
+ 'tag':_oico('<path d="M3 12V4h8l10 10-8 8L3 12z"/><circle cx="7.5" cy="7.5" r="1.5"/>'),
+ 'person':_oico('<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/>'),
+ 'box':_oico('<path d="M3 7l9-4 9 4v10l-9 4-9-4V7z"/><path d="M3 7l9 4 9-4M12 11v10"/>')}
+def _bcards(items):
+  return '<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">'+''.join('<div class="card">'+_BI[k]+'<h3>'+h+'</h3><p>'+t+'</p></div>' for k,h,t in items)+'</div>'
+_BSRC_URLS=dict(
+ rep='https://www.dsca.gob.es/sites/default/files/consumo_masinfo/Informe_Final_barrido_RSGP_2026.pdf',
+ sg='https://ec.europa.eu/safety-gate/#/screen/pages/SafetyProductsOnlineSweeps',
+ gpsr='https://eur-lex.europa.eu/eli/reg/2023/988/oj',
+ rd='https://www.boe.es/buscar/act.php?id=BOE-A-1988-28089')
+def _bsrc(lab,names,tail):
+  u=_BSRC_URLS
+  return '<p><small>'+lab+' '+'; '.join('<a href="'+u[k]+'">'+n+'</a>' for k,n in names)+'. '+tail+'</small></p>\n'
+_BSLUG='spain-gpsr-sweep-2026-childcare-gym-equipment-label-listing'
+
+B26_EN=('<p>Spain has published its results from the 2026 EU sweep of baby products and sports equipment sold online, and the headline is blunt: <strong>56% of the offers checked in Spain were missing information that the General Product Safety Regulation (GPSR) requires</strong>. Gym equipment did worse than baby products. And when authorities wrote to the EU responsible persons named on those offers, most of them could not show that their details were on the physical product.</p>\n'
+'<p><em>A typical scenario</em></p>\n'
+'<p>A seller lists adjustable dumbbells on a large marketplace. The product page shows the brand, a photo and a short title. The box carries the brand logo and a QR code. There is no postal address, no email, no model number, and the safety instructions are in English only. In the Spanish sweep, that kind of offer was the norm in the gym category, not the exception.</p>\n'
+'<h2>What Spain checked</h2>\n'
+'<p>The sweep was the second one coordinated by the European Commission under Article 32 GPSR. Across the EU, authorities screened 1,681 offers (1,071 childcare articles and 610 sports items) on 35 online marketplaces; AliExpress, Amazon, Shein, Temu and Zalando accounted for 78% of them.</p>\n'
+'<p>In Spain, the Directorate-General for Consumer Affairs coordinated seven regional authorities (Catalonia, Castile and León, Madrid, Valencia, Extremadura, the Balearic Islands and La Rioja). They checked <strong>67 offers</strong> on eight marketplaces (AliExpress, Amazon, Carrefour, Shein, Temu, Zalando, Market Correos and Decathlon Marketplace): <strong>28 childcare articles</strong> (dummies, pushchairs, baby walkers, high chairs, safety gates, feeding bottles) and <strong>39 sports items</strong> (dumbbells, skipping ropes, rackets, bicycles, TRX trainers).</p>\n'
++_ostats([('56%','of the 67 offers checked in Spain had at least one gap in the required product information'),('64%','of gym-equipment offers were non-compliant, against 39% of childcare offers'),('19%','of the responsible persons checked confirmed their details appeared on the physical product')])+'\n'
+'<h2>Where the offers failed</h2>\n'
++_bcards([('factory','Manufacturer details','Only 66% of offers showed all manufacturer data. The postal address was missing in 27% and the email address in 31%; the name was missing in 6%.'),
+ ('tag','Product identification','Every offer had a picture and the product type. But 36% showed no other identifier: no model, batch or reference number.'),
+ ('person','EU responsible person','31% of offers showed none of the required responsible-person data (name, postal and email address). In 31% it was unclear who the responsible person was.'),
+ ('box','The physical product','Of the responsible persons checked, 33% replied within the 10-day deadline, 22% confirmed the role, 19% confirmed their details were on the product and 15% sent evidence of periodic checks.')])+'\n'
+'<p>The brand name is rarely the issue. The address and email behind it are: a name alone lets nobody reach you.</p>\n'
+'<h2>Why gym equipment did worse</h2>\n'
+'<p>The report gives no reasons, though it notes that childcare articles were already covered by the previous GPSR sweep. A pattern we often see with sports goods fits the numbers: dumbbells, skipping ropes and resistance bands are often sourced as generic items, relabelled with a brand, and listed without anyone deciding which company is the manufacturer and which is the responsible person.</p>\n'
+'<h2>What happened next</h2>\n'
+'<ul><li><strong>Orders to marketplaces.</strong> Authorities sent 27 orders over missing or non-compliant information, covering 40% of the offers checked. Under Article 22(4) GPSR, marketplaces must act within two working days. Five orders were answered in time and five offers were taken down within the deadline; one more was removed later.</li>\n'
+'<li><strong>Responsible persons.</strong> Authorities have taken or plan measures on at least 18 offers following the responsible-person checks. The report does not rule out sanction proceedings for failing to answer requests.</li></ul>\n'
+'<p>If you are named as responsible person on a listing and receive one of these requests, our article on <a href="/blog/spain-consumer-authority-requirement-eu-responsible-person-listing.html">the 10-day clock and the evidence Spanish authorities ask for</a> walks through the reply.</p>\n'
+'<h2>What the law asks, on the product and on the listing</h2>\n'
+'<p>Most listing data should come from the label, so fix both together.</p>\n'
+'<div style="overflow-x:auto"><table>\n'
+'<tr><th>Item</th><th>On the product, packaging or accompanying document</th><th>On the online offer (Article 19 GPSR)</th></tr>\n'
+'<tr><td>Manufacturer</td><td>Name, registered trade name or trademark, postal and email address (Article 9(6))</td><td>The same name and contact details (Article 19(a))</td></tr>\n'
+'<tr><td>Importer</td><td>Name, trade name or trademark, postal and email address; a new label must not hide the manufacturer\'s data (Article 11(3))</td><td>—</td></tr>\n'
+'<tr><td>EU responsible person</td><td>Name and contact details, including postal and email address, on the product, its packaging, the parcel or an accompanying document (Article 16(3))</td><td>Name, postal and email address when the manufacturer is not established in the EU (Article 19(b))</td></tr>\n'
+'<tr><td>Product identification</td><td>A type, batch or serial number or other identifier, visible and legible (Article 9(5))</td><td>A picture, the type and any other identifier (Article 19(c))</td></tr>\n'
+'<tr><td>Warnings and instructions</td><td>Clear instructions and safety information in a language set by the country of sale (Articles 9(7) and 11(4)); in Spain, mandatory label particulars must appear at least in Spanish (Royal Decree 1468/1988, Article 8.1)</td><td>Any warning or safety information that must be on the product or packaging (Article 19(d))</td></tr>\n'
+'</table></div>\n'
+'<p>For baby products, labelling counts twice. Article 6(1) GPSR counts labelling, including age suitability, warnings and instructions, among the factors that decide whether a product is safe, with particular attention to children.</p>\n'
+'<h2>A six-step self-check for your listings and labels</h2>\n'
++_osteps([('Start with risky categories','Export active offers and check childcare and sports items first: they were the 2026 sweep targets.'),
+ ('Complete the manufacturer block','Name plus postal address plus email. The address and the email were the two items most often missing.'),
+ ('Name one responsible person everywhere','The same company, address and email on the label, the parcel insert and the listing, so nobody has to guess.'),
+ ('Add a real identifier','A model or batch number that matches the label, the test report and the listing. A photo alone is not enough.'),
+ ('Put warnings in Spanish','On the product or packaging and repeated in the offer, for example age limits, maximum load or assembly warnings.'),
+ ('Keep proof of the physical label','Photos of the label and packaging, plus a dated record of your periodic checks, ready for a 10-day request.')])+'\n'
+'<h2>FAQ</h2>\n'
+'<h3>Does the marketplace fill in this information for me?</h3><p>No. Marketplaces must design their interface so sellers can display it (Article 22(9) GPSR) and must act on authority orders within two working days (Article 22(4)). The information comes from the seller (Article 19).</p>\n'
+'<h3>Do warnings have to be in Spanish?</h3><p>The GPSR leaves the language to the country of sale. In Spain, Royal Decree 1468/1988 requires mandatory label particulars of industrial products sold to consumers to appear at least in Spanish. Product-specific rules can add their own language duties.</p>\n'
+'<h3>Our manufacturer is in the EU. Do we also need to show a responsible person?</h3><p>Article 19(b) asks for responsible-person details on the offer only when the manufacturer is not established in the EU. The manufacturer\'s own name, postal and email address are still required.</p>\n'
+'<h2>Fix the label first</h2>\n'
+'<p>Having an EU responsible person does not make a product compliant. The Spanish results show that the label is what most sellers overlook. Our <a href="/services/eu-compliant-label-design.html">EU compliant label design</a> service checks your label against the rules that apply to the category and delivers a compliant label in 2 working days, with notes for each product in the category. For the representation side, see our <a href="/services/gpsr-eu-responsible-person.html">EU Responsible Person (GPSR) service</a>.</p>\n'
+'<p>IberTrust Global S.L. works in two blocks: <strong>tax compliance</strong> (Spanish NIF, VAT, OSS, EORI and fiscal representation) and <strong>product compliance</strong> (GPSR, compliant labels, packaging EPR, WEEE and batteries, CPNP, EPREL, EUDR). Our team members have worked in cross-border import and export, online retail and product compliance since 2011, and we have supported more than 400 cross-border e-commerce sellers.</p>\n'
+'<p><strong><a href="/quote.html?service=eu-compliant-label-design">Send us your label and listing for a check →</a></strong><br>Or email <a href="mailto:contact@ibertrust.info">contact@ibertrust.info</a> with the product category, the countries you sell in and photos of the current label.</p>\n'
++_bsrc('Sources:',[('rep','Dirección General de Consumo, “Resultados del barrido 2026 sobre control de artículos de puericultura y equipamiento deportivo vendidos online”'),('sg','European Commission, Safety Gate: product safety online sweeps'),('gpsr','Regulation (EU) 2023/988 (GPSR), Articles 6, 9, 11, 16, 19, 22 and 32'),('rd','Royal Decree 1468/1988, Article 8.1 (BOE)')],'The scenario is illustrative. Percentages are those published for the 67 offers checked in Spain. General information, not legal advice.'))
+
+B26_ES=('<p>España ha publicado sus resultados del barrido europeo de 2026 sobre artículos de puericultura y equipamiento deportivo vendidos online, y la conclusión es clara: <strong>al 56% de las ofertas revisadas en España le faltaba información que exige el Reglamento relativo a la seguridad general de los productos (RSGP o GPSR)</strong>. El equipamiento de gimnasio salió peor parado que la puericultura. Y cuando las autoridades escribieron a las personas responsables en la UE que figuraban en esas ofertas, la mayoría no pudo demostrar que sus datos aparecían en el producto físico.</p>\n'
+'<p><em>Un escenario típico</em></p>\n'
+'<p>Un vendedor publica mancuernas ajustables en un gran marketplace. La ficha muestra la marca, una foto y un título corto. La caja lleva el logotipo y un código QR. No hay dirección postal, ni correo electrónico, ni número de modelo, y las instrucciones de seguridad solo están en inglés. En el barrido español, ese tipo de oferta era la norma en la categoría de gimnasio, no la excepción.</p>\n'
+'<h2>Qué se revisó en España</h2>\n'
+'<p>Fue el segundo barrido coordinado por la Comisión Europea conforme al artículo 32 del RSGP. En toda la UE, las autoridades analizaron 1.681 ofertas (1.071 de puericultura y 610 de equipamiento deportivo) en 35 mercados en línea; AliExpress, Amazon, Shein, Temu y Zalando concentraron el 78%.</p>\n'
+'<p>En España, la Dirección General de Consumo coordinó a siete autoridades autonómicas (Cataluña, Castilla y León, Comunidad de Madrid, Comunidad Valenciana, Extremadura, Islas Baleares y La Rioja). Revisaron <strong>67 ofertas</strong> en ocho mercados en línea (AliExpress, Amazon, Carrefour, Shein, Temu, Zalando, Market Correos y Decathlon Marketplace): <strong>28 artículos de puericultura</strong> (chupetes, cochecitos, andadores, tronas, barreras de seguridad, biberones) y <strong>39 de equipamiento deportivo</strong> (mancuernas, combas, raquetas, bicicletas, equipos TRX).</p>\n'
++_ostats([('56%','de las 67 ofertas revisadas en España tenía al menos un fallo en la información obligatoria'),('64%','de las ofertas de equipamiento de gimnasio incumplía, frente al 39% en puericultura'),('19%','de las personas responsables verificadas confirmó que sus datos figuraban en el producto físico')])+'\n'
+'<h2>Dónde fallaron las ofertas</h2>\n'
++_bcards([('factory','Datos del fabricante','Solo el 66% de las ofertas mostraba todos los datos del fabricante. Faltaba la dirección postal en el 27% y la dirección electrónica en el 31%; el nombre, en el 6%.'),
+ ('tag','Identificación del producto','Todas las ofertas tenían imagen y tipo de producto. Pero el 36% no indicaba ningún otro identificador: ni modelo, ni lote, ni referencia.'),
+ ('person','Persona responsable en la UE','El 31% de las ofertas no contenía ningún dato exigido de la persona responsable (nombre, dirección postal y electrónica). En el 31% no quedaba claro quién era.'),
+ ('box','El producto físico','De las personas responsables verificadas, el 33% respondió en el plazo de 10 días, el 22% confirmó serlo, el 19% confirmó que sus datos estaban en el producto y el 15% aportó pruebas de los controles periódicos.')])+'\n'
+'<p>El nombre de la marca rara vez es el problema. Lo son la dirección y el correo que deberían acompañarlo: con un nombre solo, nadie puede localizarle.</p>\n'
+'<h2>Por qué el equipamiento de gimnasio salió peor</h2>\n'
+'<p>El informe no da explicaciones, aunque recuerda que la puericultura ya se estudió en el barrido anterior del RSGP. Un patrón que vemos a menudo en artículos deportivos encaja con las cifras: mancuernas, combas o bandas elásticas se compran como producto genérico, se les pone una marca y se publican sin que nadie decida qué empresa es el fabricante y cuál la persona responsable.</p>\n'
+'<h2>Qué pasó después</h2>\n'
+'<ul><li><strong>Órdenes a los marketplaces.</strong> Las autoridades enviaron 27 órdenes por información ausente o no conforme, el 40% de las ofertas revisadas. Según el artículo 22(4) del RSGP, los mercados en línea deben actuar en dos días hábiles. Se respondieron en plazo 5 órdenes y 5 ofertas se retiraron dentro del plazo; otra se retiró más tarde.</li>\n'
+'<li><strong>Personas responsables.</strong> Tras la verificación, las autoridades han adoptado o prevén adoptar medidas en al menos 18 ofertas. El informe no descarta expedientes sancionadores por no atender los requerimientos.</li></ul>\n'
+'<p>Si figura como persona responsable en una oferta y recibe uno de estos requerimientos, nuestro artículo sobre <a href="/es/blog/spain-consumer-authority-requirement-eu-responsible-person-listing.html">el plazo de 10 días y las pruebas que piden las autoridades españolas</a> explica cómo responder.</p>\n'
+'<h2>Qué exige la norma, en el producto y en la oferta</h2>\n'
+'<p>Casi todos los datos de la ficha deberían salir de la etiqueta, así que conviene corregir ambas a la vez.</p>\n'
+'<div style="overflow-x:auto"><table>\n'
+'<tr><th>Dato</th><th>En el producto, el envase o un documento de acompañamiento</th><th>En la oferta online (artículo 19 RSGP)</th></tr>\n'
+'<tr><td>Fabricante</td><td>Nombre, nombre comercial registrado o marca registrada, dirección postal y de correo electrónico (artículo 9(6))</td><td>El mismo nombre y datos de contacto (artículo 19(a))</td></tr>\n'
+'<tr><td>Importador</td><td>Nombre, nombre comercial o marca, dirección postal y electrónica; una nueva etiqueta no debe ocultar los datos del fabricante (artículo 11(3))</td><td>—</td></tr>\n'
+'<tr><td>Persona responsable en la UE</td><td>Nombre y datos de contacto, incluida dirección postal y electrónica, en el producto, su envase, el paquete o un documento de acompañamiento (artículo 16(3))</td><td>Nombre, dirección postal y electrónica si el fabricante no está establecido en la UE (artículo 19(b))</td></tr>\n'
+'<tr><td>Identificación del producto</td><td>Número de modelo, lote o serie u otro identificador, visible y legible (artículo 9(5))</td><td>Una imagen, el tipo y cualquier otro identificador (artículo 19(c))</td></tr>\n'
+'<tr><td>Advertencias e instrucciones</td><td>Instrucciones e información de seguridad claras en la lengua que determine el país de venta (artículos 9(7) y 11(4)); en España, los datos obligatorios del etiquetado deben figurar al menos en castellano (Real Decreto 1468/1988, artículo 8.1)</td><td>Toda advertencia o información de seguridad que deba ir en el producto o su envase (artículo 19(d))</td></tr>\n'
+'</table></div>\n'
+'<p>En puericultura, el etiquetado cuenta doble. El artículo 6(1) del RSGP cuenta el etiquetado, con la idoneidad por edad, las advertencias y las instrucciones, entre los elementos que deciden si un producto es seguro, con especial atención a los niños.</p>\n'
+'<h2>Autocontrol en seis pasos para fichas y etiquetas</h2>\n'
++_osteps([('Empiece por las categorías de riesgo','Exporte sus ofertas activas y revise primero puericultura y deporte: fueron el objetivo del barrido de 2026.'),
+ ('Complete los datos del fabricante','Nombre más dirección postal más correo electrónico. La dirección y el correo fueron los datos que más faltaron.'),
+ ('Una sola persona responsable en todas partes','La misma empresa, dirección y correo en la etiqueta, el folleto del paquete y la ficha, para que nadie tenga que adivinar.'),
+ ('Añada un identificador real','Un número de modelo o lote que coincida en la etiqueta, el informe de ensayo y la ficha. Una foto no basta.'),
+ ('Advertencias en castellano','En el producto o el envase y repetidas en la oferta: límites de edad, carga máxima o advertencias de montaje, por ejemplo.'),
+ ('Guarde pruebas de la etiqueta física','Fotos de la etiqueta y el envase, y un registro fechado de los controles periódicos, listos para un requerimiento de 10 días.')])+'\n'
+'<h2>Preguntas frecuentes</h2>\n'
+'<h3>¿El marketplace rellena estos datos por mí?</h3><p>No. Los mercados en línea deben diseñar su interfaz para que el vendedor pueda mostrarlos (artículo 22(9) del RSGP) y atender las órdenes de las autoridades en dos días hábiles (artículo 22(4)). La información la aporta el vendedor (artículo 19).</p>\n'
+'<h3>¿Las advertencias tienen que estar en castellano?</h3><p>El RSGP deja la lengua al país de venta. En España, el Real Decreto 1468/1988 exige que los datos obligatorios del etiquetado de los productos industriales destinados a consumidores figuren al menos en castellano. Las normas específicas de cada producto pueden añadir sus propias exigencias lingüísticas.</p>\n'
+'<h3>Nuestro fabricante está en la UE. ¿También hay que indicar una persona responsable?</h3><p>El artículo 19(b) solo exige los datos de la persona responsable en la oferta cuando el fabricante no está establecido en la UE. El nombre, la dirección postal y la electrónica del propio fabricante siguen siendo obligatorios.</p>\n'
+'<h2>Empiece por la etiqueta</h2>\n'
+'<p>Tener una persona responsable en la UE no hace que un producto cumpla. Los resultados españoles muestran que la etiqueta es lo que más pasan por alto los vendedores. Nuestro servicio de <a href="/es/services/eu-compliant-label-design.html">diseño de etiquetas conformes con la UE</a> revisa su etiqueta frente a las normas aplicables a la categoría y entrega una etiqueta conforme en 2 días hábiles, con indicaciones para cada producto de la categoría. Para la parte de representación, consulte nuestro <a href="/es/services/gpsr-eu-responsible-person.html">servicio de Persona Responsable en la UE (GPSR)</a>.</p>\n'
+'<p>IberTrust Global S.L. trabaja en dos bloques: <strong>cumplimiento fiscal</strong> (NIF español, IVA, OSS, EORI y representación fiscal) y <strong>cumplimiento de producto</strong> (GPSR, etiquetas conformes, RAP de envases, RAEE y pilas, CPNP, EPREL, EUDR). Los miembros de nuestro equipo trabajan desde 2011 en importación y exportación transfronteriza, comercio electrónico y cumplimiento de producto, y hemos dado servicio a más de 400 vendedores de e-commerce transfronterizo.</p>\n'
+'<p><strong><a href="/es/quote.html?service=eu-compliant-label-design">Envíenos su etiqueta y su ficha para revisarlas →</a></strong><br>O escriba a <a href="mailto:contact@ibertrust.info">contact@ibertrust.info</a> con la categoría de producto, los países donde vende y fotos de la etiqueta actual.</p>\n'
++_bsrc('Fuentes:',[('rep','Dirección General de Consumo, «Resultados del barrido 2026 sobre control de artículos de puericultura y equipamiento deportivo vendidos online»'),('sg','Comisión Europea, Safety Gate: barridos de seguridad de productos online'),('gpsr','Reglamento (UE) 2023/988 (RSGP), artículos 6, 9, 11, 16, 19, 22 y 32'),('rd','Real Decreto 1468/1988, artículo 8.1 (BOE)')],'El escenario es ilustrativo. Los porcentajes son los publicados para las 67 ofertas revisadas en España. Información general, no asesoramiento jurídico.'))
+
+B26_ZH=('<p>西班牙公佈了 2026 年歐盟網售嬰童用品及運動器材抽查（sweep）的本國結果，結論很直接：<strong>在西班牙抽查的網上商品頁中，56% 缺少《通用產品安全法規》（GPSR）規定的資料</strong>。健身器材的表現比嬰童用品更差。當局再去信商品頁上列明的歐盟負責人時，大部分都無法證明自己的資料印在實物產品上。</p>\n'
+'<p><em>一個典型場景</em></p>\n'
+'<p>一個賣家在大型平台上架可調式啞鈴。商品頁有品牌、一張相片和簡短標題；包裝盒上有品牌標誌和一個二維碼。沒有郵寄地址、沒有電郵、沒有型號，安全說明只有英文。在西班牙這次抽查中，這類商品頁在健身器材類別裏是常態，不是例外。</p>\n'
+'<h2>西班牙查了甚麼</h2>\n'
+'<p>這是歐盟委員會按 GPSR 第 32 條統籌的第二次抽查。全歐盟當局共審查 35 個網上平台的 1,681 個商品頁（嬰童用品 1,071 個、運動器材 610 個），其中 AliExpress、Amazon、Shein、Temu 和 Zalando 佔 78%。</p>\n'
+'<p>在西班牙，消費事務總局統籌七個自治區的市場監管機關（加泰隆尼亞、卡斯蒂利亞-萊昂、馬德里、瓦倫西亞、埃斯特雷馬杜拉、巴利阿里群島和拉里奧哈），在八個平台（AliExpress、Amazon、Carrefour、Shein、Temu、Zalando、Market Correos 和 Decathlon Marketplace）上審查了 <strong>67 個商品頁</strong>：<strong>28 個嬰童用品</strong>（奶嘴、嬰兒車、學行車、高腳餐椅、安全閘、奶樽）和 <strong>39 個運動器材</strong>（啞鈴、跳繩、球拍、單車、TRX 懸吊訓練帶）。</p>\n'
++_ostats([('56%','西班牙抽查的 67 個商品頁中，至少缺一項法定產品資料的比例'),('64%','健身器材商品頁不合規的比例；嬰童用品為 39%'),('19%','受查歐盟負責人中，確認自己的資料印在實物產品上的比例')])+'\n'
+'<h2>商品頁缺在哪裏</h2>\n'
++_bcards([('factory','製造商資料','只有 66% 的商品頁列齊製造商資料。缺郵寄地址的佔 27%，缺電郵的佔 31%；缺名稱的佔 6%。'),
+ ('tag','產品識別','所有商品頁都有相片和產品類型，但 36% 沒有任何其他識別資料：沒有型號、批號或參考編號。'),
+ ('person','歐盟負責人','31% 的商品頁完全沒有負責人的法定資料（名稱、郵寄地址、電郵）。另有 31% 看不清誰是負責人。'),
+ ('box','實物產品','受查負責人中，33% 在 10 日期限內回覆，22% 確認自己是負責人，19% 確認資料印在產品上，15% 提供了定期檢查的書面證明。')])+'\n'
+'<p>問題很少出在品牌名稱，而是名稱背後應有的地址和電郵：只有名稱，誰也聯絡不到您。</p>\n'
+'<h2>為甚麼健身器材更差</h2>\n'
+'<p>報告沒有解釋原因，只提到嬰童用品在上一次 GPSR 抽查中已經查過。我們在運動用品上常見的情況與數字吻合：啞鈴、跳繩、彈力帶多數以通用貨採購，貼上品牌就上架，卻沒有人決定哪間公司是製造商、哪間是負責人。</p>\n'
+'<h2>之後發生了甚麼</h2>\n'
+'<ul><li><strong>向平台發出指令。</strong>當局就資料缺漏或不合規發出 27 份指令，涉及 40% 的受查商品頁。按 GPSR 第 22(4) 條，平台須在兩個工作日內處理。結果 5 份指令在期限內獲回覆，5 個商品頁在期限內下架，另有 1 個逾期後才下架。</li>\n'
+'<li><strong>負責人。</strong>核查負責人後，當局已就至少 18 個商品頁採取或準備採取措施，報告亦不排除對不回應要求者啟動處罰程序。</li></ul>\n'
+'<p>如果您是商品頁上列明的負責人並收到這類要求，可參考我們的文章：<a href="/zh/blog/spain-consumer-authority-requirement-eu-responsible-person-listing.html">西班牙當局的 10 日期限及所要證據</a>。</p>\n'
+'<h2>法規要求：產品上與商品頁上</h2>\n'
+'<p>商品頁上的資料大多應該來自標籤，所以兩者要一起改。</p>\n'
+'<div style="overflow-x:auto"><table>\n'
+'<tr><th>項目</th><th>產品、包裝或隨附文件上</th><th>網上商品頁上（GPSR 第 19 條）</th></tr>\n'
+'<tr><td>製造商</td><td>名稱、註冊商號或註冊商標、郵寄地址及電郵（第 9(6) 條）</td><td>同樣的名稱及聯絡資料（第 19(a) 條）</td></tr>\n'
+'<tr><td>進口商</td><td>名稱、商號或商標、郵寄地址及電郵；新貼標籤不得遮蓋製造商資料（第 11(3) 條）</td><td>—</td></tr>\n'
+'<tr><td>歐盟負責人</td><td>名稱及聯絡資料（包括郵寄地址及電郵），印在產品、包裝、包裹或隨附文件上（第 16(3) 條）</td><td>製造商不在歐盟設立時，列明負責人名稱、郵寄地址及電郵（第 19(b) 條）</td></tr>\n'
+'<tr><td>產品識別</td><td>型號、批號、序號或其他識別資料，清晰可見（第 9(5) 條）</td><td>相片、類型及任何其他識別資料（第 19(c) 條）</td></tr>\n'
+'<tr><td>警告及說明</td><td>清晰的使用說明及安全資料，語言由銷售國決定（第 9(7) 及 11(4) 條）；在西班牙，標籤的法定資料至少須有西班牙文（第 1468/1988 號皇家法令第 8.1 條）</td><td>須印在產品或包裝上的任何警告或安全資料（第 19(d) 條）</td></tr>\n'
+'</table></div>\n'
+'<p>對嬰童用品來說，標籤的分量更重。GPSR 第 6(1) 條把標籤（包括適用年齡）、警告和使用說明列為判斷產品是否安全的因素，並特別關注兒童。</p>\n'
+'<h2>商品頁和標籤六步自查</h2>\n'
++_osteps([('先查高風險類別','匯出在售商品，先查嬰童用品和運動器材：它們正是 2026 年抽查的目標。'),
+ ('補齊製造商資料','名稱 + 郵寄地址 + 電郵。地址和電郵是最常缺的兩項。'),
+ ('全程只用一個負責人','標籤、包裹內附頁和商品頁上用同一間公司、同一個地址和電郵，不讓人猜。'),
+ ('加上真正的識別資料','型號或批號要與標籤、測試報告和商品頁一致。只有相片不夠。'),
+ ('警告要有西班牙文','印在產品或包裝上，並在商品頁重複，例如年齡限制、最大承重或安裝警告。'),
+ ('保存實物標籤證據','標籤和包裝相片，加上有日期的定期檢查紀錄，以便應付 10 日內的查詢。')])+'\n'
+'<h2>常見問題</h2>\n'
+'<h3>平台會替我填這些資料嗎？</h3><p>不會。平台須把介面設計成讓賣家可以展示這些資料（GPSR 第 22(9) 條），並須在兩個工作日內處理當局指令（第 22(4) 條）。資料由賣家提供（第 19 條）。</p>\n'
+'<h3>警告一定要用西班牙文嗎？</h3><p>GPSR 把語言交由銷售國決定。在西班牙，第 1468/1988 號皇家法令規定，賣給消費者的工業產品，標籤法定資料至少須有西班牙文（卡斯蒂利亞語）。個別產品法規亦可能另有語言要求。</p>\n'
+'<h3>我們的製造商在歐盟，還要列負責人嗎？</h3><p>第 19(b) 條只在製造商不在歐盟設立時，才要求商品頁列出負責人資料。製造商本身的名稱、郵寄地址和電郵仍然必須列明。</p>\n'
+'<h2>先把標籤做好</h2>\n'
+'<p>有歐盟負責人，不等於產品已經合規。西班牙的結果顯示，標籤是賣家最常忽略的一環。我們的<a href="/zh/services/eu-compliant-label-design.html">合規標籤設計</a>服務會按該類別適用的規則檢查標籤，2 個工作日交付合規標籤，並就同類別每個產品給出具體建議。代表服務方面，可查看我們的<a href="/zh/services/gpsr-eu-responsible-person.html">歐盟負責人（GPSR）服務</a>。</p>\n'
+'<p>IberTrust Global S.L. 的服務分兩大塊：<strong>稅務合規</strong>（西班牙稅號 NIF、增值稅、OSS、EORI、財稅代表）和<strong>產品合規</strong>（GPSR、合規標籤、包裝 EPR、WEEE 及電池、CPNP、EPREL、EUDR）。團隊成員來自西班牙和中國，自 2011 年起從事跨境進出口、線上電商貿易和產品合規，曾服務 400 多個跨境電商賣家。</p>\n'
+'<p><strong><a href="/zh/quote.html?service=eu-compliant-label-design">把標籤和商品頁發給我們檢查 →</a></strong><br>或發電郵至 <a href="mailto:contact@ibertrust.info">contact@ibertrust.info</a>，附上產品類別、銷售國家和現有標籤相片。</p>\n'
++_bsrc('來源：',[('rep','西班牙消費事務總局（Dirección General de Consumo）《2026 年網售嬰童用品及運動器材抽查結果》'),('sg','歐盟委員會 Safety Gate：網上產品安全抽查'),('gpsr','《通用產品安全法規》(EU) 2023/988，第 6、9、11、16、19、22 及 32 條'),('rd','西班牙第 1468/1988 號皇家法令第 8.1 條（BOE）')],'場景僅作說明。百分比為西班牙 67 個受查商品頁的公佈數字。一般資訊，不構成法律意見。'))
+
+POSTS.insert(0,(_BSLUG,{'date':'2026-12-01',
+ 'en':("Spain's 2026 GPSR sweep of baby and gym products online: 56% of offers missed required information — what your label and listing must show",B26_EN),
+ 'es':('Barrido 2026 del RSGP en España sobre puericultura y gimnasio online: al 56% de las ofertas le faltaba información obligatoria — qué deben mostrar su etiqueta y su ficha',B26_ES),
+ 'zh':('西班牙 2026 年 GPSR 網售嬰童及健身用品抽查：56% 商品頁缺法定資料——標籤和商品頁必須列明甚麼',B26_ZH),
+ 'desc':{'en':"Spain checked 67 online offers of childcare articles and gym equipment in the 2026 EU GPSR sweep: 56% had gaps, gym 64% vs childcare 39%. The GPSR articles behind each item and a 6-step label and listing check.",
+  'es':'España revisó 67 ofertas online de puericultura y gimnasio en el barrido RSGP 2026: el 56% tenía fallos (gimnasio 64%, puericultura 39%). Los artículos del RSGP de cada dato y un autocontrol en 6 pasos de etiqueta y ficha.',
+  'zh':'西班牙在 2026 年歐盟 GPSR 抽查中審查 67 個網售嬰童及健身用品商品頁：56% 有缺漏（健身 64%、嬰童 39%）。逐項列出 GPSR 條文，並附標籤與商品頁六步自查。'},
+ 'faq':{'en':_faq2(B26_EN,'<h2>FAQ</h2>'),'es':_faq2(B26_ES,'<h2>Preguntas frecuentes</h2>'),'zh':_faq2(B26_ZH,'<h2>常見問題</h2>')}}))
+
 # ---- Service pages: extra services, "what it is", per-service process, related links, overview groups (2026-11-02) ----
 def _upd(slug,tup):
   for i,s in enumerate(S):
@@ -2446,10 +2613,10 @@ SPROC={ # slug: lang: process steps (overrides PROC)
  'zh':['告訴我們公司情況、在西班牙的業務，以及需要辦理的事項（NIF、增值稅、OSS、EORI、代表）','我們確認範圍，並發出書面方案','簽署服務協議和授權委託書','您按上面的清單提供資料，我們審核並指出缺漏','代表人 NIF 與公司 NIF/VAT 一併向西班牙稅務局（AEAT）遞交（通常 3–6 周下達，實際時間以 AEAT 為準）','獲批後按約定辦理 EORI 和 OSS（通常 1–2 周）','後續：按約定做增值稅季度申報、349 表和 OSS 申報']},
 }
 REL={ # slug: (related services, related blog posts)
-'eu-compliant-label-design':(['cpnp-cosmetics','gpsr-eu-responsible-person','cpsr-cosmetic-safety-report','weee'],['how-to-get-eu-compliance-quote']),
+'eu-compliant-label-design':(['cpnp-cosmetics','gpsr-eu-responsible-person','cpsr-cosmetic-safety-report','weee'],['spain-gpsr-sweep-2026-childcare-gym-equipment-label-listing','how-to-get-eu-compliance-quote']),
 'mdr-eu-authorised-representative':(['gpsr-eu-responsible-person','uk-responsible-person','eprel-energy-label'],['how-to-get-eu-compliance-quote']),
 'reach-only-representative':(['gpsr-eu-responsible-person','mdr-eu-authorised-representative','cpnp-cosmetics'],['how-to-get-eu-compliance-quote']),
-'gpsr-eu-responsible-person':(['eu-compliant-label-design','uk-responsible-person','turkey-authorised-representative','cpnp-cosmetics','eprel-energy-label'],['spain-consumer-authority-requirement-eu-responsible-person-listing','eu-3-euro-customs-duty-handling-fee-pre-sold-parcels-pallet-bulk-import','marketplace-doc-request-eu-responsible-person-asin-model-test-report','gpsr-responsible-person-guide','do-i-need-eu-responsible-person-gpsr','gpsr-marketplace-sweep-2026-listing-information','marketplace-representative-confirmation-rejected-entity-mismatch','eu-product-liability-directive-2026-non-eu-sellers-responsible-person','eu-customs-product-identifiers-ecommerce-gpsr-label-listing']),
+'gpsr-eu-responsible-person':(['eu-compliant-label-design','uk-responsible-person','turkey-authorised-representative','cpnp-cosmetics','eprel-energy-label'],['spain-gpsr-sweep-2026-childcare-gym-equipment-label-listing','spain-consumer-authority-requirement-eu-responsible-person-listing','eu-3-euro-customs-duty-handling-fee-pre-sold-parcels-pallet-bulk-import','marketplace-doc-request-eu-responsible-person-asin-model-test-report','gpsr-responsible-person-guide','do-i-need-eu-responsible-person-gpsr','gpsr-marketplace-sweep-2026-listing-information','marketplace-representative-confirmation-rejected-entity-mismatch','eu-product-liability-directive-2026-non-eu-sellers-responsible-person','eu-customs-product-identifiers-ecommerce-gpsr-label-listing']),
 'uk-responsible-person':(['gpsr-eu-responsible-person','turkey-authorised-representative'],['marketplace-representative-confirmation-rejected-entity-mismatch']),
 'turkey-authorised-representative':(['gpsr-eu-responsible-person','uk-responsible-person'],['marketplace-representative-confirmation-rejected-entity-mismatch']),
 'epr-packaging-spain':(['weee','batteries','epr-europe','spain-nif-vat'],['spain-packaging-registration-miteco-draft-vs-filed','spain-packaging-declaration-2026-split-year-ppwr','spain-packaging-epr-rea-power-of-attorney-bastanteo','packaging-omnibus-authorised-representative-exemption','ppwr-packaging-label-delay-what-applies-now','gpsr-and-epr-one-provider']),
@@ -2803,9 +2970,10 @@ PH={ # file -> (en, es, zh) alt text; stock photographs, described as scenes (ne
 'files-together':('Two colleagues looking at files together in an office (stock photo)', 'Dos colegas mirando juntos unos expedientes en una oficina (foto de archivo)', '兩位同事在辦公室一起查看文件（圖庫照片）'),
 'project-table':('Colleagues gathered around a table with papers and a laptop (stock photo)', 'Compañeros reunidos alrededor de una mesa con papeles y un portátil (foto de archivo)', '同事圍坐桌旁，桌上有文件和手提電腦（圖庫照片）'),
 'warehouse-two':('Two warehouse workers checking a clipboard among parcels (stock photo)', 'Dos operarios de almacén revisando una carpeta entre paquetes (foto de archivo)', '兩名倉庫員工在包裹堆中核對清單（圖庫照片）'),
+'parent-laptop-baby':('Woman holding a baby while using a laptop at home (stock photo)', 'Mujer con un bebé en brazos usando un portátil en casa (foto de archivo)', '女士抱着嬰兒在家用手提電腦（圖庫照片）'),
 }
 SVC_PH={'spain-nif-vat':'tax-documents','eu-compliant-label-design':'desk-review','gpsr-eu-responsible-person':'meeting-table','mdr-eu-authorised-representative':'handshake-colleagues','reach-only-representative':'review-documents','uk-responsible-person':'team-laptop','turkey-authorised-representative':'planning-office','epr-packaging-spain':'packing-orders','weee':'warehouse-computer','batteries':'warehouse-checking','epr-europe':'team-meeting','cpnp-cosmetics':'parcel-documents','cpsr-cosmetic-safety-report':'accounting-office','eprel-energy-label':'laptops-documents','eudr':'planning-office','eudr-traceability-report':'review-documents'}
-POST_PH={'oss-10000-threshold-2027-stock-in-another-eu-country':'review-documents','spanish-nif-vs-vat-eori-oss':'accounting-office','how-foreign-company-gets-spanish-nif':'planning-office','spanish-nif-apostille-and-sworn-translation':'tax-documents','spanish-representative-nif-not-always-a-director':'handshake-colleagues','spain-consumer-authority-requirement-eu-responsible-person-listing':'laptops-documents','eu-3-euro-customs-duty-handling-fee-pre-sold-parcels-pallet-bulk-import':'packing-orders','spain-dgt-written-tax-consultation-non-eu-seller-representation':'meeting-table','marketplace-doc-request-eu-responsible-person-asin-model-test-report':'team-laptop','spain-packaging-registration-miteco-draft-vs-filed':'parcel-documents','battery-epr-built-in-batteries-spain':'clipboard-aisle','compliance-support-in-chinese-english-spanish':'talking-colleagues','do-i-need-eu-responsible-person-gpsr':'team-smiling','eu-customs-product-identifiers-ecommerce-gpsr-label-listing':'carton-clipboard','eu-product-liability-directive-2026-non-eu-sellers-responsible-person':'desk-review','eudr-dds-who-files-one-statement-many-shipments':'warehouse-pallets','gpsr-and-epr-one-provider':'conference-room','gpsr-marketplace-sweep-2026-listing-information':'laptop-files','gpsr-responsible-person-guide':'presenting-office','how-to-get-eu-compliance-quote':'colleagues-table','marketplace-representative-confirmation-rejected-entity-mismatch':'checking-forms','packaging-omnibus-authorised-representative-exemption':'desk-handshake','ppwr-packaging-label-delay-what-applies-now':'parcel-manager','spain-cosmetics-importer-declaration-aemps-cosmet2':'paperwork-desk','spain-packaging-declaration-2026-split-year-ppwr':'colleagues-desk','spain-packaging-epr-rea-power-of-attorney-bastanteo':'office-handshake','spanish-nif-translation-english-french-italian-no-sworn-translator':'files-together','spanish-nif-without-apostille-online-sellers':'project-table','weee-spain-authorised-representative-rii-aee':'warehouse-two'}
+POST_PH={'spain-gpsr-sweep-2026-childcare-gym-equipment-label-listing':'parent-laptop-baby','oss-10000-threshold-2027-stock-in-another-eu-country':'review-documents','spanish-nif-vs-vat-eori-oss':'accounting-office','how-foreign-company-gets-spanish-nif':'planning-office','spanish-nif-apostille-and-sworn-translation':'tax-documents','spanish-representative-nif-not-always-a-director':'handshake-colleagues','spain-consumer-authority-requirement-eu-responsible-person-listing':'laptops-documents','eu-3-euro-customs-duty-handling-fee-pre-sold-parcels-pallet-bulk-import':'packing-orders','spain-dgt-written-tax-consultation-non-eu-seller-representation':'meeting-table','marketplace-doc-request-eu-responsible-person-asin-model-test-report':'team-laptop','spain-packaging-registration-miteco-draft-vs-filed':'parcel-documents','battery-epr-built-in-batteries-spain':'clipboard-aisle','compliance-support-in-chinese-english-spanish':'talking-colleagues','do-i-need-eu-responsible-person-gpsr':'team-smiling','eu-customs-product-identifiers-ecommerce-gpsr-label-listing':'carton-clipboard','eu-product-liability-directive-2026-non-eu-sellers-responsible-person':'desk-review','eudr-dds-who-files-one-statement-many-shipments':'warehouse-pallets','gpsr-and-epr-one-provider':'conference-room','gpsr-marketplace-sweep-2026-listing-information':'laptop-files','gpsr-responsible-person-guide':'presenting-office','how-to-get-eu-compliance-quote':'colleagues-table','marketplace-representative-confirmation-rejected-entity-mismatch':'checking-forms','packaging-omnibus-authorised-representative-exemption':'desk-handshake','ppwr-packaging-label-delay-what-applies-now':'parcel-manager','spain-cosmetics-importer-declaration-aemps-cosmet2':'paperwork-desk','spain-packaging-declaration-2026-split-year-ppwr':'colleagues-desk','spain-packaging-epr-rea-power-of-attorney-bastanteo':'office-handshake','spanish-nif-translation-english-french-italian-no-sworn-translator':'files-together','spanish-nif-without-apostille-online-sellers':'project-table','weee-spain-authorised-representative-rii-aee':'warehouse-two'}
 def ph_alt(name,lang): return PH[name][{'en':0,'es':1,'zh':2}[lang]]
 def ph_img(name,lang,cls='',eager=False):
   ld='' if eager else ' loading="lazy"'

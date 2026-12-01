@@ -39,5 +39,6 @@ All files are stored as WebP (1200 × 800, 90 KB or smaller) in `assets/photos/`
 | `files-together.webp` | 8101498 | Mikhail Nilov | https://www.pexels.com/photo/8101498/ |
 | `project-table.webp` | 7688169 | Kindel Media | https://www.pexels.com/photo/7688169/ |
 | `warehouse-two.webp` | 6169644 | Tima Miroshnichenko | https://www.pexels.com/photo/6169644/ |
+| `parent-laptop-baby.webp` | 7282818 | Sarah Chai | https://www.pexels.com/photo/7282818/ |
 
 Images carry no on-page captions. Alt text describes the scene (for example colleagues at a meeting table, or a warehouse worker checking parcels) and marks it as a stock photo; it never presents the picture as IberTrust staff, premises or clients. Photos were cropped to 3:2 and compressed.
