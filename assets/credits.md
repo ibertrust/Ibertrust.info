@@ -41,5 +41,6 @@ All files are stored as WebP (1200 × 800, 90 KB or smaller) in `assets/photos/`
 | `warehouse-two.webp` | 6169644 | Tima Miroshnichenko | https://www.pexels.com/photo/6169644/ |
 | `parent-laptop-baby.webp` | 7282818 | Sarah Chai | https://www.pexels.com/photo/7282818/ |
 | `parent-child-wooden-toys.webp` | 6288104 | Antoni Shkraba | https://www.pexels.com/photo/6288104/ |
+| `seller-laptop-boxes.webp` | 7857526 | Kampus Production | https://www.pexels.com/photo/7857526/ |
 
 Images carry no on-page captions. Alt text describes the scene (for example colleagues at a meeting table, or a warehouse worker checking parcels) and marks it as a stock photo; it never presents the picture as IberTrust staff, premises or clients. Photos were cropped to 3:2 and compressed.

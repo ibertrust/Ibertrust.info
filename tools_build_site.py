@@ -2644,6 +2644,185 @@ POSTS.insert(0,(_TSLUG,{'date':'2026-12-03',
   'zh':'愛爾蘭 CCPC 攔下逾 4 萬件缺 CE、安全資料和製造商資料的捏捏玩具。為何玩具標籤要按《玩具安全指令》而非 GPSR 模板，逐項列出條文，附六步自查。'},
  'faq':{'en':_faq2(T03_EN,'<h2>FAQ</h2>'),'es':_faq2(T03_ES,'<h2>Preguntas frecuentes</h2>'),'zh':_faq2(T03_ZH,'<h2>常見問題</h2>')}}))
 
+# ---- Post 2026-12-08: Spain's packaging register (RPP) at 72,909 entries, 71% of 2026 sign-ups foreign; new-producer deadline 31 Jan 2027 ----
+_BI.update({'cart':_oico('<path d="M3 4h2l2.5 11h11L21 8H7"/><circle cx="10" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/>'),
+ 'truck':_oico('<path d="M3 7h11v9H3V7z"/><path d="M14 10h4l3 3v3h-7v-6z"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/>')})
+_RSRC_URLS=dict(
+ pc='https://packconforme.com/registro-productores-envases/',
+ mit='https://www.miteco.gob.es/es/calidad-y-evaluacion-ambiental/temas/prevencion-y-gestion-residuos/registro-productores-producto/registro-productores-producto-seccion-envases.html',
+ ppwr='https://eur-lex.europa.eu/eli/reg/2025/40/oj',
+ rd='https://www.boe.es/buscar/act.php?id=BOE-A-2022-22690',
+ ley='https://www.boe.es/eli/es/l/2022/04/08/7/con',
+ envi='https://the-gazette.eu/article/parliament-environment-committee-endorses-packaging-red-tape-freeze-and-carbon-b-fcir')
+def _rsrc(lab,names,tail):
+  u=_RSRC_URLS
+  return '<p><small>'+lab+' '+'; '.join('<a href="'+u[k]+'">'+n+'</a>' for k,n in names)+'. '+tail+'</small></p>\n'
+def _rchart(title,lab26,foreign,cap,sep=','):
+  # active RPP packaging entries by registration year (PackConforme, MITECO list at 30 Nov 2026)
+  d=[('2023',22888,0),('2024',8975,0),('2025',11368,0),(lab26,29678,20993)]
+  base=200;H=150;mx=29678;s=''
+  for i,(y,v,f) in enumerate(d):
+    x=40+i*90;h=v/mx*H
+    if f:
+      hf=f/mx*H
+      s+='<rect x="%d" y="%.1f" width="60" height="%.1f" rx="3" fill="#9cc3ea"/>'%(x,base-h,h-hf)
+      s+='<rect x="%d" y="%.1f" width="60" height="%.1f" fill="#0b5cad"/>'%(x,base-hf,hf)
+    else:
+      s+='<rect x="%d" y="%.1f" width="60" height="%.1f" rx="3" fill="#9cc3ea"/>'%(x,base-h,h)
+    s+='<text x="%d" y="%.1f" text-anchor="middle" font-size="15" font-weight="700" fill="#0b2545">%s</text>'%(x+30,base-h-8,format(v,',').replace(',',sep))
+    s+='<text x="%d" y="222" text-anchor="middle" font-size="14" fill="#44515f">%s</text>'%(x+30,y)
+  s+='<rect x="40" y="234" width="12" height="12" fill="#0b5cad"/><text x="58" y="245" font-size="13" fill="#44515f">%s</text>'%foreign
+  return ('<figure style="margin:24px 0"><svg viewBox="0 0 400 252" width="100%" style="max-width:560px;display:block" role="img" aria-label="'+title+'">'
+   +'<line x1="30" y1="200" x2="390" y2="200" stroke="#cfd6df"/>'+s+'</svg><figcaption><small>'+cap+'</small></figcaption></figure>')
+def _rtime(items):
+  return ('<ol style="list-style:none;margin:20px 0;padding:0 0 0 22px;border-left:3px solid #0b5cad">'
+   +''.join('<li style="position:relative;margin:0 0 16px;padding-left:8px"><span style="position:absolute;left:-31px;top:5px;width:14px;height:14px;border-radius:50%;background:'+('#0b5cad' if k else '#fff')+';border:3px solid #0b5cad;box-sizing:border-box"></span><strong>'+a+'</strong><br><span style="color:#44515f">'+b+'</span></li>' for a,b,k in items)+'</ol>')
+_RSLUG='spain-packaging-register-rpp-2026-foreign-sellers-deadlines-2027'
+
+R08_EN=('<p><em>Data: MITECO\u2019s public list of the packaging section of the Producer Register (RPP), updated to 30 November 2026, as counted by PackConforme on 7 December 2026 \u00b7 dates checked on MITECO\u2019s register page</em></p>\n'
+'<p>Spain\u2019s register of packaging producers has never grown as fast as it did in 2026. PackConforme counted the public list that the Ministry for the Ecological Transition (MITECO) publishes for the packaging section of the <em>Registro de Productores de Producto</em> (RPP). On 30 November 2026 it held <strong>72,909 active entries</strong>. Of these, 29,678 were registered in 2026, already 2.6 times the 2025 figure with December still to come. And 20,993 of the 2026 entries, <strong>71%</strong>, belong to entities from outside Spain.</p>\n'
++_ostats([('72,909','entries in Spain\u2019s packaging register on 30 November 2026'),('29,678','of them registered in 2026 (to 30 November)'),('71%','of 2026 registrations are foreign entities (20,993)')])+'\n'
++_rchart('Active entries in Spain\u2019s packaging register by year of registration','2026*','Foreign entities (2026)','Active entries on 30 November 2026 by year in the registration number. *2026 to 30 November; 2023 includes 9 from 2022. Source: MITECO public list, count by PackConforme.')+'\n'
+'<p>Spanish companies are not driving this: PackConforme counts 5,942 Spanish entities registered in 2026, close to the 5,447 of 2025. The list does not show each company\u2019s country and cannot prove the cause. But the timing fits one change: since 12 August 2026, online marketplaces must check that a seller offering products to consumers in Spain is in the register before letting it sell.</p>\n'
+'<h2>Why the jump: marketplaces now check the register</h2>\n'
+'<p><em>A typical scenario</em></p>\n'
+'<p>A company outside Spain sells home goods to Spanish customers through a marketplace and its own web shop. Nobody there has ever thought of the company as a \u201cpackaging producer\u201d. In the autumn the marketplace asks for a Spanish packaging registration number and a self-certification. Until it can answer, its offers to Spain are on hold, in peak season.</p>\n'
+'<p>MITECO\u2019s register page sets out what platforms must now do under Article 45(4) and (6) of the Packaging and Packaging Waste Regulation (EU) 2025/40 (PPWR). Before a producer may use the platform, the platform must obtain:</p>\n'
+'<ul><li>the producer\u2019s registration in Spain\u2019s RPP, and</li><li>a self-certification that the producer has joined an extended producer responsibility scheme and, if it is established outside Spain and supplies end users in Spain directly, has appointed an authorised representative.</li></ul>\n'
+'<p>The platform compares the NIF, company name and registration number with MITECO\u2019s public list. That list is now the gate to the Spanish market online.</p>\n'
+'<h2>Who counts as a \u201cproducer\u201d since 12 August 2026</h2>\n'
+'<p>The PPWR has applied since 12 August 2026, and its definition of \u201cproducer\u201d prevails over the one in Royal Decree 1055/2022. MITECO lists the changes that matter most to sellers:</p>\n'
++_bcards([('truck','Transport and service packaging','Whoever first places transport, service or primary-production packaging on the Spanish market is a producer, in every category: household, commercial and industrial.'),
+ ('tag','Own brand and private label','The producer is whoever orders the design or manufacture under its own brand. Only if that business is a micro-enterprise is the manufacturer the producer, and only if the manufacturer is in Spain.'),
+ ('globe','Sellers outside Spain','Operators abroad that sell packaged products directly to end users in Spain are producers and must appoint an authorised representative in Spain, unless they have a Spanish subsidiary.'),
+ ('cart','Marketplaces','Platforms no longer act as subsidiary producers for their sellers\u2019 packaging. Instead they must check the seller\u2019s registration and self-certification.')])+'\n'
+'<h2>The dates that now apply</h2>\n'
+'<p>For anyone who became a producer only because of the new definition, MITECO has extended the time to register until <strong>31 January 2027</strong>. The extension is for new producers. A seller that was already a producer under Royal Decree 1055/2022 and never registered gets no extra time.</p>\n'
++_rtime([('12 August 2026','Regulation (EU) 2025/40 applies; the new definition of producer takes effect.',1),
+ ('1 October \u2013 31 December 2026','Ordinary window, open every year, to change packaging categories and EPR schemes in an existing registration.',0),
+ ('2 January 2027','The declaration of 2026 packaging opens.',1),
+ ('31 January 2027','Registration deadline for those who became producers under the new definition.',1),
+ ('31 March 2027','The 2026 declaration closes (inclusive). Not declaring on time is an administrative infringement under Article 108 of Law 7/2022.',1)])+'\n'
+'<p>The 2026 declaration is a split year. Producers under both the old and the new rules declare the whole of 2026. Those who stopped being producers on 12 August declare 1 January to 11 August. Those who became producers only under the new definition declare 12 August to 31 December. Our article on <a href="/blog/spain-packaging-declaration-2026-split-year-ppwr.html">the split-year declaration</a> explains how to cut the data. Producers placing less than 15 tonnes of packaging a year on the market use the simplified declaration (Article 16.1 of Royal Decree 1055/2022).</p>\n'
+'<h2>What a foreign seller should do now: six steps</h2>\n'
++_osteps([('Decide if you are a producer','Own brand? Shipping from abroad straight to Spanish customers? Your own shipping boxes? Test it against MITECO\u2019s list of changes, not last year\u2019s answer.'),
+ ('Search the public list','Look up your NIF, company name and ENV number in MITECO\u2019s list, exactly as a marketplace will.'),
+ ('Put the basics in place','A Spanish NIF, an authorised representative in Spain if you supply end users from abroad, and an electronic certificate for whoever files.'),
+ ('Join a SCRAP per category','Each packaging category needs an authorised scheme. Upload the one-page membership certificate within one month of joining.'),
+ ('Register or correct','New producers by 31 January 2027. Already registered? Category and scheme changes go through the 1 October\u201331 December window.'),
+ ('Prepare the 2026 data','Quantities placed on the market for the right period, ready for 2 January\u201331 March 2027. Show the ENV number on your invoices.')])+'\n'
+'<p>Step two matters more than it looks: a number on an unsigned draft is not a registration, and the platform checks the published list, not your screenshot. See our article on <a href="/blog/spain-packaging-registration-miteco-draft-vs-filed.html">draft versus filed MITECO applications</a>.</p>\n'
+'<h2>What about the pause on authorised representatives?</h2>\n'
+'<p>An EU proposal to suspend, for some small producers, the duty to appoint a packaging authorised representative in other Member States was endorsed by the European Parliament\u2019s environment committee on 7 December 2026. Plenary and Council adoption are still pending; it would apply three days after publication in the Official Journal. Until then the current rules apply, and MITECO still requires a representative for foreign producers supplying end users in Spain directly. Our article on <a href="/blog/packaging-omnibus-authorised-representative-exemption.html">the packaging omnibus</a> explains who the proposal covers.</p>\n'
+'<h2>FAQ</h2>\n'
+'<h3>I only sell through marketplaces. Do I still need my own registration?</h3><p>If you are the producer under the new definition, yes. Marketplaces are no longer subsidiary producers for sellers\u2019 packaging; they check your registration and self-certification instead.</p>\n'
+'<h3>Does the 31 January 2027 deadline apply to everyone?</h3><p>No. MITECO extended it for those who became producers only under the new definition in Regulation (EU) 2025/40. If you were already a producer under Royal Decree 1055/2022, the duty to register already applied.</p>\n'
+'<h3>When do I declare my 2026 packaging?</h3><p>Between 2 January and 31 March 2027, inclusive, for the period that matches your status: the whole year, 1 January to 11 August, or 12 August to 31 December.</p>\n'
+'<h2>Get your Spanish packaging registration in order</h2>\n'
+'<p>If your entry is missing, sits in the wrong categories or names the wrong scheme, the marketplace will notice before you do. Our <a href="/services/epr-packaging-spain.html">Spain packaging EPR service</a> covers the producer check, authorised representation, SCRAP membership, RPP registration or correction and the annual declaration. If you still need a Spanish NIF, see our <a href="/services/spain-nif-vat.html">Spanish NIF and VAT service</a>.</p>\n'
+'<p>IberTrust Global S.L. works in two blocks: <strong>tax compliance</strong> (Spanish NIF, VAT, OSS, EORI and fiscal representation) and <strong>product compliance</strong> (GPSR, compliant labels, EPR registration for packaging, WEEE and batteries, CPNP, EPREL, EUDR). Our team members come from Spain and China and have worked in cross-border import and export, online retail and product compliance since 2011. We have supported more than 400 cross-border e-commerce sellers. For registrations, our service fee is invoiced once the registration is completed or in progress.</p>\n'
+'<p><strong><a href="/quote.html?service=epr-packaging-spain">Ask us to check your Spanish packaging registration \u2192</a></strong><br>Or email <a href="mailto:contact@ibertrust.info">contact@ibertrust.info</a> with your company name and country, how you sell into Spain, the brands you sell and, if you have one, your ENV number.</p>\n'
++_rsrc('Sources:',[('pc','PackConforme, \u201cRegistro de productores de envases: quién se ha inscrito en 2026\u201d (7 December 2026; MITECO list at 30 November 2026)'),('mit','MITECO, Registro de Productores de Producto, sección envases (sections 2, 3 and 4)'),('ppwr','Regulation (EU) 2025/40 (PPWR), Articles 44 and 45'),('rd','Royal Decree 1055/2022, Articles 15 and 16'),('ley','Law 7/2022, Article 108'),('envi','The Gazette, ENVI committee vote (7 December 2026)')],'The scenario is illustrative. Register figures are PackConforme\u2019s count of MITECO\u2019s public list. General information, not legal advice.'))
+
+R08_ES=('<p><em>Datos: listado público de la sección de envases del Registro de Productores de Producto (RPP) del MITECO, actualizado a 30 de noviembre de 2026, según el recuento de PackConforme del 7 de diciembre de 2026 \u00b7 plazos comprobados en la página del registro del MITECO</em></p>\n'
+'<p>El registro español de productores de envases nunca había crecido tanto como en 2026. PackConforme ha contado el listado público que el Ministerio para la Transición Ecológica y el Reto Demográfico (MITECO) publica para la sección de envases del <em>Registro de Productores de Producto</em> (RPP). A 30 de noviembre de 2026 había <strong>72.909 inscripciones activas</strong>. De ellas, 29.678 son de 2026, ya 2,6 veces las de 2025 y todavía falta diciembre. Y 20.993 de las altas de 2026, el <strong>71 %</strong>, son de entidades extranjeras.</p>\n'
++_ostats([('72.909','inscripciones en el registro de envases a 30 de noviembre de 2026'),('29.678','de ellas dadas de alta en 2026 (hasta el 30 de noviembre)'),('71 %','de las altas de 2026 son entidades extranjeras (20.993)')])+'\n'
++_rchart('Inscripciones activas en el registro de envases por año de alta','2026*','Entidades extranjeras (2026)','Inscripciones activas a 30 de noviembre de 2026 según el año de su número de registro. *2026 hasta el 30 de noviembre; 2023 incluye 9 de 2022. Fuente: listado público del MITECO, recuento de PackConforme.','.')+'\n'
+'<p>El crecimiento no viene de las empresas españolas: PackConforme cuenta 5.942 entidades españolas dadas de alta en 2026, parecido a las 5.447 de 2025. El listado no indica el país de cada empresa y no permite demostrar la causa. Pero el calendario encaja con un cambio concreto: desde el 12 de agosto de 2026, los marketplaces deben comprobar que el vendedor que ofrece productos a consumidores en España está inscrito en el registro antes de dejarle vender.</p>\n'
+'<h2>Por qué el salto: los marketplaces ya consultan el registro</h2>\n'
+'<p><em>Un caso típico</em></p>\n'
+'<p>Una empresa de fuera de España vende artículos para el hogar a clientes españoles a través de un marketplace y de su propia tienda online. El proveedor diseña las cajas; nadie en la empresa se ha visto nunca como \u00abproductor de envases\u00bb. En otoño, el marketplace le pide un número de inscripción de envases en España y una autodeclaración. Hasta que pueda responder, sus ofertas en España quedan en pausa, y la temporada alta no espera.</p>\n'
+'<p>La página del registro del MITECO explica lo que deben hacer ahora las plataformas en virtud del artículo 45, apartados 4 y 6, del Reglamento (UE) 2025/40 relativo a los envases y residuos de envases (PPWR). Antes de permitir que un productor use la plataforma, esta debe obtener:</p>\n'
+'<ul><li>la inscripción del productor en el RPP de España, y</li><li>una autocertificación de que el productor está adherido a un sistema de responsabilidad ampliada del productor y, si está establecido fuera de España y suministra directamente a usuarios finales en España, de que ha designado un representante autorizado.</li></ul>\n'
+'<p>Para comprobar lo primero, la plataforma coteja el NIF, la razón social y el número de inscripción con el listado público de la web del MITECO. Ese listado es hoy la puerta de entrada al mercado español en línea.</p>\n'
+'<h2>Quién es \u00abproductor\u00bb desde el 12 de agosto de 2026</h2>\n'
+'<p>El PPWR se aplica desde el 12 de agosto de 2026, y su definición de \u00abproductor\u00bb prevalece sobre la del Real Decreto 1055/2022. El MITECO enumera los cambios que más afectan a los vendedores:</p>\n'
++_bcards([('truck','Envases de transporte y de servicio','Los fabricantes, importadores o distribuidores que introducen por primera vez en el mercado español envases de transporte, de servicio o de producción primaria son productores, en todas las categorías: doméstico, comercial e industrial.'),
+ ('tag','Marca propia y marca blanca','El productor es quien encarga el diseño o la fabricación con su propia marca. Solo si es una microempresa lo será el fabricante, y siempre que esté situado en España.'),
+ ('globe','Vendedores de fuera de España','Los operadores establecidos en otros países que venden productos envasados directamente a usuarios finales en España son productores y deben designar un representante autorizado en España, salvo que tengan una filial española.'),
+ ('cart','Marketplaces','Las plataformas dejan de ser productores subsidiarios de los envases de sus vendedores. En su lugar, deben comprobar la inscripción y la autocertificación del vendedor.')])+'\n'
+'<h2>Las fechas que aplican ahora</h2>\n'
+'<p>Para quien pasa a ser productor solo por la nueva definición, el MITECO ha ampliado el plazo de inscripción hasta el <strong>31 de enero de 2027</strong>. La ampliación es para los nuevos productores. Un vendedor que ya era productor según el Real Decreto 1055/2022 y nunca se inscribió no tiene más tiempo.</p>\n'
++_rtime([('12 de agosto de 2026','Se aplica el Reglamento (UE) 2025/40; entra en juego la nueva definición de productor.',1),
+ ('1 de octubre \u2013 31 de diciembre de 2026','Plazo ordinario, abierto cada año, para modificar las categorías de envases y los sistemas de RAP de una inscripción existente.',0),
+ ('2 de enero de 2027','Se abre la declaración de los envases de 2026.',1),
+ ('31 de enero de 2027','Fin del plazo de inscripción para quienes pasan a ser productores con la nueva definición.',1),
+ ('31 de marzo de 2027','Cierra la declaración de 2026 (inclusive). No declarar en plazo es una infracción administrativa según el artículo 108 de la Ley 7/2022.',1)])+'\n'
+'<p>La declaración de 2026 es un año partido. Quien es productor con las normas antigua y nueva declara todo 2026. Quien dejó de serlo el 12 de agosto declara del 1 de enero al 11 de agosto. Quien pasa a serlo solo con la nueva definición declara del 12 de agosto al 31 de diciembre. Nuestro artículo sobre <a href="/es/blog/spain-packaging-declaration-2026-split-year-ppwr.html">la declaración en año partido</a> explica cómo dividir los datos. Los productores que ponen en el mercado menos de 15 toneladas de envases al año usan la declaración simplificada (artículo 16.1 del Real Decreto 1055/2022).</p>\n'
+'<h2>Qué debe hacer ahora un vendedor extranjero: seis pasos</h2>\n'
++_osteps([('Compruebe si es productor','\u00bfMarca propia? \u00bfEnvía desde fuera directamente a clientes en España? \u00bfCajas de envío propias? Contrástelo con la lista de cambios del MITECO, no con la respuesta del año pasado.'),
+ ('Busque en el listado público','Consulte su NIF, razón social y número ENV en el listado del MITECO, igual que hará el marketplace.'),
+ ('Tenga lo básico','NIF español, representante autorizado en España si suministra a usuarios finales desde fuera y certificado electrónico para quien presente.'),
+ ('Adhiérase a un SCRAP por categoría','Cada categoría de envase necesita un sistema autorizado. Adjunte el certificado de adhesión de una página en el plazo de un mes.'),
+ ('Inscríbase o corrija','Nuevos productores, antes del 31 de enero de 2027. \u00bfYa inscrito? Los cambios de categoría y sistema van por el plazo del 1 de octubre al 31 de diciembre.'),
+ ('Prepare los datos de 2026','Cantidades puestas en el mercado en el periodo que le toca, listas para el 2 de enero\u201331 de marzo de 2027. Ponga el número ENV en sus facturas.')])+'\n'
+'<p>El segundo paso importa más de lo que parece: un número en un borrador sin firmar no es una inscripción, y la plataforma consulta el listado publicado, no su captura de pantalla. Vea nuestro artículo sobre <a href="/es/blog/spain-packaging-registration-miteco-draft-vs-filed.html">borradores frente a solicitudes presentadas en el MITECO</a>.</p>\n'
+'<h2>\u00bfY la suspensión de los representantes autorizados?</h2>\n'
+'<p>La UE está terminando una propuesta para suspender, para algunos pequeños productores, la obligación de designar un representante autorizado de RAP de envases en otros Estados miembros. El 7 de diciembre de 2026, la comisión de medio ambiente del Parlamento Europeo respaldó el acuerdo provisional. Faltan la votación del pleno del Parlamento y la adopción por el Consejo, y entraría en vigor tres días después de su publicación en el Diario Oficial. Hasta entonces se aplican las normas actuales, y la página del MITECO sigue exigiendo representante a los productores extranjeros que suministran directamente a usuarios finales en España. Nuestro artículo sobre <a href="/es/blog/packaging-omnibus-authorised-representative-exemption.html">el ómnibus de envases</a> explica a quién cubre la propuesta y a quién no.</p>\n'
+'<h2>Preguntas frecuentes</h2>\n'
+'<h3>Solo vendo a través de marketplaces. \u00bfNecesito mi propia inscripción?</h3><p>Si usted es el productor según la nueva definición, sí. Desde el 12 de agosto de 2026 los marketplaces ya no son productores subsidiarios de los envases de sus vendedores; deben comprobar su inscripción en el RPP y su autocertificación antes de dejarle vender a consumidores en España.</p>\n'
+'<h3>\u00bfEl plazo del 31 de enero de 2027 vale para todos?</h3><p>No. El MITECO lo amplió para quienes pasan a ser productores solo por la nueva definición del Reglamento (UE) 2025/40. Si ya era productor según el Real Decreto 1055/2022, la obligación de inscribirse ya le aplicaba.</p>\n'
+'<h3>\u00bfCuándo declaro mis envases de 2026?</h3><p>Entre el 2 de enero y el 31 de marzo de 2027, ambos inclusive, por el periodo que corresponda a su situación: todo el año, del 1 de enero al 11 de agosto o del 12 de agosto al 31 de diciembre. No declarar en plazo es una infracción según el artículo 108 de la Ley 7/2022.</p>\n'
+'<h2>Ponga en orden su inscripción de envases en España</h2>\n'
+'<p>Si su inscripción falta, está en categorías equivocadas o indica otro sistema, el marketplace lo verá antes que usted. Nuestro <a href="/es/services/epr-packaging-spain.html">servicio de EPR de envases en España</a> cubre la comprobación de productor, la representación autorizada, la adhesión al SCRAP, la inscripción o corrección en el RPP y la declaración anual. Si aún necesita NIF español, consulte nuestro <a href="/es/services/spain-nif-vat.html">servicio de NIF e IVA en España</a>.</p>\n'
+'<p>IberTrust Global S.L. trabaja en dos bloques: <strong>cumplimiento fiscal</strong> (NIF español, IVA, OSS, EORI y representación fiscal) y <strong>cumplimiento de producto</strong> (GPSR, etiquetas conformes, registros EPR de envases, RAEE y pilas, CPNP, EPREL, EUDR). Los miembros de nuestro equipo proceden de España y China y trabajan desde 2011 en importación y exportación transfronteriza, comercio electrónico y cumplimiento de producto. Hemos acompañado a más de 400 vendedores de comercio electrónico transfronterizo. En los registros, nuestros honorarios se facturan cuando el registro está completado o en trámite.</p>\n'
+'<p><strong><a href="/es/quote.html?service=epr-packaging-spain">Pídanos que revisemos su inscripción de envases \u2192</a></strong><br>O escriba a <a href="mailto:contact@ibertrust.info">contact@ibertrust.info</a> con el nombre y país de su empresa, cómo vende en España, las marcas que vende y, si lo tiene, su número ENV.</p>\n'
++_rsrc('Fuentes:',[('pc','PackConforme, \u00abRegistro de productores de envases: quién se ha inscrito en 2026\u00bb (7 de diciembre de 2026; listado del MITECO a 30 de noviembre de 2026)'),('mit','MITECO, Registro de Productores de Producto, sección envases (apartados 2, 3 y 4)'),('ppwr','Reglamento (UE) 2025/40 (PPWR), artículos 44 y 45'),('rd','Real Decreto 1055/2022, artículos 15 y 16'),('ley','Ley 7/2022, artículo 108'),('envi','The Gazette, votación de la comisión ENVI (7 de diciembre de 2026)')],'El caso es ilustrativo. Las cifras del registro son el recuento de PackConforme del listado público del MITECO. Información general, no asesoramiento jurídico.'))
+
+R08_ZH=('<p><em>數據：西班牙生態轉型部（MITECO）生產者登記冊（RPP）包裝部分的公開名單，更新至 2026 年 11 月 30 日，由 PackConforme 於 2026 年 12 月 7 日統計 \u00b7 期限已按 MITECO 登記頁面核對</em></p>\n'
+'<p>西班牙的包裝生產者登記冊，從未像 2026 年這樣急速增長。PackConforme 統計了 MITECO 為<em>產品生產者登記冊</em>（Registro de Productores de Producto，RPP）包裝部分公佈的公開名單：截至 2026 年 11 月 30 日，共有 <strong>72,909 條有效登記</strong>。其中 29,678 條在 2026 年登記，12 月還未計入，已是 2025 年的 2.6 倍。2026 年新登記之中有 20,993 條、即 <strong>71%</strong> 屬於西班牙以外的實體。</p>\n'
++_ostats([('72,909','截至 2026 年 11 月 30 日西班牙包裝登記冊的登記數'),('29,678','其中 2026 年登記（至 11 月 30 日）'),('71%','2026 年新登記屬外國實體（20,993 條）')])+'\n'
++_rchart('西班牙包裝登記冊按登記年份劃分的有效登記數','2026*','外國實體（2026 年）','2026 年 11 月 30 日仍有效的登記，按登記編號中的年份劃分。*2026 年截至 11 月 30 日；2023 年含 2022 年的 9 條。來源：MITECO 公開名單，PackConforme 統計。')+'\n'
+'<p>推動增長的並不是西班牙本地公司：PackConforme 計得 2026 年登記的西班牙實體為 5,942 個，與 2025 年的 5,447 個相若。名單沒有列出每間公司的國家，無法證明原因；但時間點與一項具體改變吻合：自 2026 年 8 月 12 日起，網上平台在讓賣家向西班牙消費者銷售之前，必須核實賣家已在登記冊上。</p>\n'
+'<h2>為甚麼急增：平台開始查登記冊</h2>\n'
+'<p><em>一個典型場景</em></p>\n'
+'<p>一間西班牙以外的公司，透過平台和自家網店向西班牙顧客賣家居用品。包裝盒由供應商設計，公司裏從來沒有人覺得自己是「包裝生產者」。到了秋天，平台要求提供西班牙包裝登記編號和一份自我聲明。答覆之前，西班牙的商品一律暫停，而旺季不會等人。</p>\n'
+'<p>MITECO 登記頁面說明了平台現在按《包裝及包裝廢棄物法規》(EU) 2025/40（PPWR）第 45 條第 4、6 款必須做的事。在讓生產者使用平台之前，平台必須取得：</p>\n'
+'<ul><li>該生產者在西班牙 RPP 的登記資料；以及</li><li>一份自我聲明，確認生產者已加入生產者延伸責任（EPR）組織；如在西班牙境外設立並直接供貨給西班牙終端用戶，亦已委任授權代表。</li></ul>\n'
+'<p>第一點，平台會把 NIF、公司名稱和登記編號與 MITECO 網站上的公開名單逐一比對。這份名單，現在就是網上進入西班牙市場的閘門。</p>\n'
+'<h2>2026 年 8 月 12 日起，誰算「生產者」</h2>\n'
+'<p>PPWR 自 2026 年 8 月 12 日起適用，其「生產者」定義優先於第 1055/2022 號皇家法令的定義。MITECO 列出對賣家影響最大的改變：</p>\n'
++_bcards([('truck','運輸及服務包裝','首次把運輸包裝、服務包裝或初級生產包裝投放西班牙市場的製造商、進口商或分銷商，都是生產者，家用、商用、工業三類都包括。'),
+ ('tag','自有品牌及貼牌','以自己品牌委託設計或生產的一方就是生產者。只有該方屬微型企業時，才由製造商擔任生產者，而且製造商須位於西班牙。'),
+ ('globe','西班牙境外賣家','在其他國家設立、直接向西班牙終端用戶銷售包裝產品的經營者，都是生產者，須在西班牙委任授權代表；已有西班牙子公司的除外。'),
+ ('cart','網上平台','平台不再替賣家的包裝充當補充生產者，改為必須核查賣家的登記和自我聲明。')])+'\n'
+'<h2>現在適用的日期</h2>\n'
+'<p>對於純粹因新定義才成為生產者的一方，MITECO 把登記期限延至 <strong>2027 年 1 月 31 日</strong>。延期只適用於新生產者。按第 1055/2022 號皇家法令本來已是生產者、卻一直沒有登記的賣家，不會多得時間。</p>\n'
++_rtime([('2026 年 8 月 12 日','法規 (EU) 2025/40 開始適用，新的生產者定義生效。',1),
+ ('2026 年 10 月 1 日至 12 月 31 日','每年開放的常規修改期：可修改現有登記的包裝類別和 EPR 組織。',0),
+ ('2027 年 1 月 2 日','2026 年包裝數據申報開始。',1),
+ ('2027 年 1 月 31 日','因新定義而成為生產者的一方，登記截止。',1),
+ ('2027 年 3 月 31 日','2026 年申報截止（包括當日）。逾期未申報，按第 7/2022 號法律第 108 條屬行政違法。',1)])+'\n'
+'<p>2026 年的申報要拆成兩段。新舊規則下都是生產者的，申報 2026 全年；8 月 12 日起不再是生產者的，申報 1 月 1 日至 8 月 11 日；只按新定義才成為生產者的，申報 8 月 12 日至 12 月 31 日。我們關於<a href="/zh/blog/spain-packaging-declaration-2026-split-year-ppwr.html">2026 年拆段申報</a>的文章講解了數據怎樣拆。每年投放市場的包裝少於 15 噸的生產者，使用簡化申報（第 1055/2022 號皇家法令第 16.1 條）。</p>\n'
+'<h2>外國賣家現在該做的六步</h2>\n'
++_osteps([('判斷自己是否生產者','自有品牌？從境外直接發貨給西班牙顧客？用自己的運輸箱？按 MITECO 的改變清單重新判斷，不要沿用去年的答案。'),
+ ('查公開名單','用 NIF、公司名稱和 ENV 編號在 MITECO 名單上查，方法和平台一樣。'),
+ ('準備基本條件','西班牙 NIF；如從境外直接供貨給終端用戶，要有西班牙授權代表；提交人要有電子證書。'),
+ ('每個類別加入 SCRAP','每個包裝類別都要有獲授權的組織；加入後一個月內上傳一頁紙的會員證明。'),
+ ('登記或更正','新生產者 2027 年 1 月 31 日前登記。已登記的，類別和組織的修改走 10 月 1 日至 12 月 31 日的修改期。'),
+ ('準備 2026 年數據','按適用期間整理投放市場的包裝數量，在 2027 年 1 月 2 日至 3 月 31 日申報。發票上要印 ENV 編號。')])+'\n'
+'<p>第二步比想像中重要：未簽署草稿上的編號不等於已登記，平台查的是公開名單，不是您的截圖。詳見我們關於 <a href="/zh/blog/spain-packaging-registration-miteco-draft-vs-filed.html">MITECO 草稿與已提交申請</a>的文章。</p>\n'
+'<h2>授權代表暫停的事又怎樣？</h2>\n'
+'<p>歐盟正在敲定一項提案，暫停部分小型生產者在其他成員國為包裝 EPR 委任授權代表的義務。2026 年 12 月 7 日，歐洲議會環境委員會通過了臨時協議；之後仍須議會全體會議和理事會通過，並在歐盟官方公報公佈三天後生效。在此之前現行規則照舊，MITECO 頁面仍要求直接供貨給西班牙終端用戶的外國生產者委任代表。提案涵蓋誰、不涵蓋誰，可看我們關於<a href="/zh/blog/packaging-omnibus-authorised-representative-exemption.html">包裝綜合簡化提案</a>的文章。</p>\n'
+'<h2>常見問題</h2>\n'
+'<h3>我只在平台上賣，還需要自己登記嗎？</h3><p>按新定義您是生產者的話，需要。自 2026 年 8 月 12 日起，平台不再替賣家的包裝充當補充生產者，而是在讓您向西班牙消費者銷售之前，核查您的 RPP 登記和自我聲明。</p>\n'
+'<h3>2027 年 1 月 31 日的期限適用於所有人嗎？</h3><p>不是。MITECO 只為按法規 (EU) 2025/40 新定義才成為生產者的一方延期。按第 1055/2022 號皇家法令本來已是生產者的，登記義務早已適用。</p>\n'
+'<h3>2026 年的包裝甚麼時候申報？</h3><p>2027 年 1 月 2 日至 3 月 31 日（包括首尾兩日），按您的情況申報相應期間：全年、1 月 1 日至 8 月 11 日，或 8 月 12 日至 12 月 31 日。逾期按第 7/2022 號法律第 108 條屬違法。</p>\n'
+'<h2>把西班牙包裝登記整理好</h2>\n'
+'<p>如果您的登記缺失、類別不對或組織填錯，平台會比您先發現。我們的<a href="/zh/services/epr-packaging-spain.html">西班牙包裝 EPR 服務</a>包括生產者判斷、授權代表、加入 SCRAP、RPP 登記或更正，以及年度申報。如果還未有西班牙 NIF，可查看我們的<a href="/zh/services/spain-nif-vat.html">西班牙 NIF 及增值稅服務</a>。</p>\n'
+'<p>IberTrust Global S.L. 的服務分兩大塊：<strong>稅務合規</strong>（西班牙稅號 NIF、增值稅、OSS、EORI、財稅代表）和<strong>產品合規</strong>（GPSR、合規標籤、包裝／WEEE／電池 EPR 登記、CPNP、EPREL、EUDR）。團隊成員來自西班牙和中國，自 2011 年起從事跨境進出口、線上電商貿易和產品合規，曾服務 400 多個跨境電商賣家。登記類服務費於辦理完成或辦理中開票。</p>\n'
+'<p><strong><a href="/zh/quote.html?service=epr-packaging-spain">請我們檢查您的西班牙包裝登記 \u2192</a></strong><br>或發電郵至 <a href="mailto:contact@ibertrust.info">contact@ibertrust.info</a>，附上公司名稱和所在國家、在西班牙的銷售方式、所售品牌，以及（如有）您的 ENV 編號。</p>\n'
++_rsrc('來源：',[('pc','PackConforme《包裝生產者登記冊：2026 年誰登記了》（2026 年 12 月 7 日；MITECO 名單截至 2026 年 11 月 30 日）'),('mit','MITECO：產品生產者登記冊包裝部分（第 2、3、4 節）'),('ppwr','法規 (EU) 2025/40（PPWR）第 44、45 條'),('rd','西班牙第 1055/2022 號皇家法令第 15、16 條'),('ley','西班牙第 7/2022 號法律第 108 條'),('envi','The Gazette：歐洲議會環境委員會表決（2026 年 12 月 7 日）')],'場景僅作說明。登記數字為 PackConforme 對 MITECO 公開名單的統計。一般資訊，不構成法律意見。'))
+
+POSTS.insert(0,(_RSLUG,{'date':'2026-12-08',
+ 'en':('Spain\u2019s packaging register passes 72,909 entries and 71% of 2026 sign-ups are foreign: six steps before the January and March 2027 deadlines',R08_EN),
+ 'es':('El registro de envases de España supera las 72.909 inscripciones y el 71 % de las altas de 2026 son extranjeras: seis pasos antes de los plazos de enero y marzo de 2027',R08_ES),
+ 'zh':('西班牙包裝登記冊已達 72,909 條，2026 年新登記七成屬外國賣家：2027 年 1 月和 3 月截止前的六步',R08_ZH),
+ 'desc':{'en':'Spain\u2019s packaging producer register (RPP) held 72,909 entries on 30 November 2026; 71% of 2026 sign-ups are foreign. Who is a producer under Regulation (EU) 2025/40, the 31 January 2027 deadline for new producers, the 2026 declaration window and six steps.',
+  'es':'El RPP de envases tenía 72.909 inscripciones a 30 de noviembre de 2026; el 71 % de las altas de 2026 son extranjeras. Quién es productor con el Reglamento (UE) 2025/40, el plazo del 31 de enero de 2027, la declaración de 2026 y seis pasos.',
+  'zh':'西班牙包裝生產者登記冊（RPP）截至 2026 年 11 月 30 日有 72,909 條登記，2026 年新登記 71% 屬外國實體。法規 (EU) 2025/40 下誰是生產者、新生產者 2027 年 1 月 31 日登記期限、2026 年申報期，附六步。'},
+ 'faq':{'en':_faq2(R08_EN,'<h2>FAQ</h2>'),'es':_faq2(R08_ES,'<h2>Preguntas frecuentes</h2>'),'zh':_faq2(R08_ZH,'<h2>常見問題</h2>')}}))
+
 # ---- Service pages: extra services, "what it is", per-service process, related links, overview groups (2026-11-02) ----
 def _upd(slug,tup):
   for i,s in enumerate(S):
@@ -2792,10 +2971,10 @@ REL={ # slug: (related services, related blog posts)
 'gpsr-eu-responsible-person':(['eu-compliant-label-design','uk-responsible-person','turkey-authorised-representative','cpnp-cosmetics','eprel-energy-label'],['eu-toy-label-checklist-ce-mark-warnings-squishy-toys-ireland','spain-gpsr-sweep-2026-childcare-gym-equipment-label-listing','spain-consumer-authority-requirement-eu-responsible-person-listing','eu-3-euro-customs-duty-handling-fee-pre-sold-parcels-pallet-bulk-import','marketplace-doc-request-eu-responsible-person-asin-model-test-report','gpsr-responsible-person-guide','do-i-need-eu-responsible-person-gpsr','gpsr-marketplace-sweep-2026-listing-information','marketplace-representative-confirmation-rejected-entity-mismatch','eu-product-liability-directive-2026-non-eu-sellers-responsible-person','eu-customs-product-identifiers-ecommerce-gpsr-label-listing']),
 'uk-responsible-person':(['gpsr-eu-responsible-person','turkey-authorised-representative'],['marketplace-representative-confirmation-rejected-entity-mismatch']),
 'turkey-authorised-representative':(['gpsr-eu-responsible-person','uk-responsible-person'],['marketplace-representative-confirmation-rejected-entity-mismatch']),
-'epr-packaging-spain':(['weee','batteries','epr-europe','spain-nif-vat'],['spain-packaging-registration-miteco-draft-vs-filed','spain-packaging-declaration-2026-split-year-ppwr','spain-packaging-epr-rea-power-of-attorney-bastanteo','packaging-omnibus-authorised-representative-exemption','ppwr-packaging-label-delay-what-applies-now','gpsr-and-epr-one-provider']),
+'epr-packaging-spain':(['weee','batteries','epr-europe','spain-nif-vat'],['spain-packaging-register-rpp-2026-foreign-sellers-deadlines-2027','spain-packaging-registration-miteco-draft-vs-filed','spain-packaging-declaration-2026-split-year-ppwr','spain-packaging-epr-rea-power-of-attorney-bastanteo','packaging-omnibus-authorised-representative-exemption','ppwr-packaging-label-delay-what-applies-now','gpsr-and-epr-one-provider']),
 'weee':(['batteries','epr-packaging-spain','epr-europe','eprel-energy-label'],['weee-spain-authorised-representative-rii-aee','gpsr-and-epr-one-provider']),
 'batteries':(['weee','epr-packaging-spain','epr-europe'],['battery-epr-built-in-batteries-spain','gpsr-and-epr-one-provider']),
-'epr-europe':(['epr-packaging-spain','weee','batteries','gpsr-eu-responsible-person'],['gpsr-and-epr-one-provider','packaging-omnibus-authorised-representative-exemption','weee-spain-authorised-representative-rii-aee','battery-epr-built-in-batteries-spain']),
+'epr-europe':(['epr-packaging-spain','weee','batteries','gpsr-eu-responsible-person'],['spain-packaging-register-rpp-2026-foreign-sellers-deadlines-2027','gpsr-and-epr-one-provider','packaging-omnibus-authorised-representative-exemption','weee-spain-authorised-representative-rii-aee','battery-epr-built-in-batteries-spain']),
 'cpnp-cosmetics':(['cpsr-cosmetic-safety-report','gpsr-eu-responsible-person','uk-responsible-person'],['gpsr-and-epr-one-provider','how-to-get-eu-compliance-quote']),
 'cpsr-cosmetic-safety-report':(['cpnp-cosmetics','gpsr-eu-responsible-person'],['how-to-get-eu-compliance-quote']),
 'eprel-energy-label':(['weee','batteries','gpsr-eu-responsible-person'],['how-to-get-eu-compliance-quote']),
@@ -3143,11 +3322,12 @@ PH={ # file -> (en, es, zh) alt text; stock photographs, described as scenes (ne
 'files-together':('Two colleagues looking at files together in an office (stock photo)', 'Dos colegas mirando juntos unos expedientes en una oficina (foto de archivo)', '兩位同事在辦公室一起查看文件（圖庫照片）'),
 'project-table':('Colleagues gathered around a table with papers and a laptop (stock photo)', 'Compañeros reunidos alrededor de una mesa con papeles y un portátil (foto de archivo)', '同事圍坐桌旁，桌上有文件和手提電腦（圖庫照片）'),
 'warehouse-two':('Two warehouse workers checking a clipboard among parcels (stock photo)', 'Dos operarios de almacén revisando una carpeta entre paquetes (foto de archivo)', '兩名倉庫員工在包裹堆中核對清單（圖庫照片）'),
+'seller-laptop-boxes':('Person at a table checking data on a laptop beside labelled shipping boxes (stock photo)', 'Persona en una mesa revisando datos en un portátil junto a cajas de envío etiquetadas (foto de archivo)', '有人在桌前用手提電腦查看數據，旁邊放着已貼標籤的運輸紙箱（圖庫照片）'),
 'parent-child-wooden-toys':('Woman and a girl playing with wooden toys at a table (stock photo)', 'Mujer y niña jugando con juguetes de madera en una mesa (foto de archivo)', '女士和女孩在桌上玩木製玩具（圖庫照片）'),
 'parent-laptop-baby':('Woman holding a baby while using a laptop at home (stock photo)', 'Mujer con un bebé en brazos usando un portátil en casa (foto de archivo)', '女士抱着嬰兒在家用手提電腦（圖庫照片）'),
 }
 SVC_PH={'spain-nif-vat':'tax-documents','eu-compliant-label-design':'desk-review','gpsr-eu-responsible-person':'meeting-table','mdr-eu-authorised-representative':'handshake-colleagues','reach-only-representative':'review-documents','uk-responsible-person':'team-laptop','turkey-authorised-representative':'planning-office','epr-packaging-spain':'packing-orders','weee':'warehouse-computer','batteries':'warehouse-checking','epr-europe':'team-meeting','cpnp-cosmetics':'parcel-documents','cpsr-cosmetic-safety-report':'accounting-office','eprel-energy-label':'laptops-documents','eudr':'planning-office','eudr-traceability-report':'review-documents'}
-POST_PH={'eu-toy-label-checklist-ce-mark-warnings-squishy-toys-ireland':'parent-child-wooden-toys','spain-gpsr-sweep-2026-childcare-gym-equipment-label-listing':'parent-laptop-baby','oss-10000-threshold-2027-stock-in-another-eu-country':'review-documents','spanish-nif-vs-vat-eori-oss':'accounting-office','how-foreign-company-gets-spanish-nif':'planning-office','spanish-nif-apostille-and-sworn-translation':'tax-documents','spanish-representative-nif-not-always-a-director':'handshake-colleagues','spain-consumer-authority-requirement-eu-responsible-person-listing':'laptops-documents','eu-3-euro-customs-duty-handling-fee-pre-sold-parcels-pallet-bulk-import':'packing-orders','spain-dgt-written-tax-consultation-non-eu-seller-representation':'meeting-table','marketplace-doc-request-eu-responsible-person-asin-model-test-report':'team-laptop','spain-packaging-registration-miteco-draft-vs-filed':'parcel-documents','battery-epr-built-in-batteries-spain':'clipboard-aisle','compliance-support-in-chinese-english-spanish':'talking-colleagues','do-i-need-eu-responsible-person-gpsr':'team-smiling','eu-customs-product-identifiers-ecommerce-gpsr-label-listing':'carton-clipboard','eu-product-liability-directive-2026-non-eu-sellers-responsible-person':'desk-review','eudr-dds-who-files-one-statement-many-shipments':'warehouse-pallets','gpsr-and-epr-one-provider':'conference-room','gpsr-marketplace-sweep-2026-listing-information':'laptop-files','gpsr-responsible-person-guide':'presenting-office','how-to-get-eu-compliance-quote':'colleagues-table','marketplace-representative-confirmation-rejected-entity-mismatch':'checking-forms','packaging-omnibus-authorised-representative-exemption':'desk-handshake','ppwr-packaging-label-delay-what-applies-now':'parcel-manager','spain-cosmetics-importer-declaration-aemps-cosmet2':'paperwork-desk','spain-packaging-declaration-2026-split-year-ppwr':'colleagues-desk','spain-packaging-epr-rea-power-of-attorney-bastanteo':'office-handshake','spanish-nif-translation-english-french-italian-no-sworn-translator':'files-together','spanish-nif-without-apostille-online-sellers':'project-table','weee-spain-authorised-representative-rii-aee':'warehouse-two'}
+POST_PH={'spain-packaging-register-rpp-2026-foreign-sellers-deadlines-2027':'seller-laptop-boxes','eu-toy-label-checklist-ce-mark-warnings-squishy-toys-ireland':'parent-child-wooden-toys','spain-gpsr-sweep-2026-childcare-gym-equipment-label-listing':'parent-laptop-baby','oss-10000-threshold-2027-stock-in-another-eu-country':'review-documents','spanish-nif-vs-vat-eori-oss':'accounting-office','how-foreign-company-gets-spanish-nif':'planning-office','spanish-nif-apostille-and-sworn-translation':'tax-documents','spanish-representative-nif-not-always-a-director':'handshake-colleagues','spain-consumer-authority-requirement-eu-responsible-person-listing':'laptops-documents','eu-3-euro-customs-duty-handling-fee-pre-sold-parcels-pallet-bulk-import':'packing-orders','spain-dgt-written-tax-consultation-non-eu-seller-representation':'meeting-table','marketplace-doc-request-eu-responsible-person-asin-model-test-report':'team-laptop','spain-packaging-registration-miteco-draft-vs-filed':'parcel-documents','battery-epr-built-in-batteries-spain':'clipboard-aisle','compliance-support-in-chinese-english-spanish':'talking-colleagues','do-i-need-eu-responsible-person-gpsr':'team-smiling','eu-customs-product-identifiers-ecommerce-gpsr-label-listing':'carton-clipboard','eu-product-liability-directive-2026-non-eu-sellers-responsible-person':'desk-review','eudr-dds-who-files-one-statement-many-shipments':'warehouse-pallets','gpsr-and-epr-one-provider':'conference-room','gpsr-marketplace-sweep-2026-listing-information':'laptop-files','gpsr-responsible-person-guide':'presenting-office','how-to-get-eu-compliance-quote':'colleagues-table','marketplace-representative-confirmation-rejected-entity-mismatch':'checking-forms','packaging-omnibus-authorised-representative-exemption':'desk-handshake','ppwr-packaging-label-delay-what-applies-now':'parcel-manager','spain-cosmetics-importer-declaration-aemps-cosmet2':'paperwork-desk','spain-packaging-declaration-2026-split-year-ppwr':'colleagues-desk','spain-packaging-epr-rea-power-of-attorney-bastanteo':'office-handshake','spanish-nif-translation-english-french-italian-no-sworn-translator':'files-together','spanish-nif-without-apostille-online-sellers':'project-table','weee-spain-authorised-representative-rii-aee':'warehouse-two'}
 def ph_alt(name,lang): return PH[name][{'en':0,'es':1,'zh':2}[lang]]
 def ph_img(name,lang,cls='',eager=False):
   ld='' if eager else ' loading="lazy"'
