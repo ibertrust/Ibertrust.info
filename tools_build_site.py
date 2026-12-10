@@ -2823,6 +2823,176 @@ POSTS.insert(0,(_RSLUG,{'date':'2026-12-08',
   'zh':'西班牙包裝生產者登記冊（RPP）截至 2026 年 11 月 30 日有 72,909 條登記，2026 年新登記 71% 屬外國實體。法規 (EU) 2025/40 下誰是生產者、新生產者 2027 年 1 月 31 日登記期限、2026 年申報期，附六步。'},
  'faq':{'en':_faq2(R08_EN,'<h2>FAQ</h2>'),'es':_faq2(R08_ES,'<h2>Preguntas frecuentes</h2>'),'zh':_faq2(R08_ZH,'<h2>常見問題</h2>')}}))
 
+# ---- Post 2026-12-10: TikTok Shop EU asks for proof of the EU Responsible Person contract from 21 December 2026 ----
+_BI.update({'doc':_oico('<path d="M6 3h9l4 4v14H6V3z"/><path d="M14 3v5h5M9 12h7M9 16h7"/>'),
+ 'cal':_oico('<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>'),
+ 'link':_oico('<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>')})
+_KSRC_URLS=dict(
+ tt='https://seller.tiktokglobalshop.com/university/new-policies?content_id=4726346463348496',
+ cif='https://www.cifnews.com/news/78d7e6d4ae3c',
+ kjt='https://www.360kjt.com/en/news/tiktok-shop-eu-gpsr-responsible-person-proof-20261221',
+ gpsr='https://eur-lex.europa.eu/eli/reg/2023/988/oj')
+def _ksrc(lab,names,tail):
+  u=_KSRC_URLS
+  return '<p><small>'+lab+' '+'; '.join('<a href="'+u[k]+'">'+n+'</a>' for k,n in names)+'. '+tail+'</small></p>\n'
+def _kflow(items):
+  return '<ol class="lb-flow">'+''.join('<li>'+x+'</li>' for x in items)+'</ol>'
+_KSLUG='tiktok-shop-eu-responsible-person-contract-proof-21-december-2026'
+_KGPSR='https://eur-lex.europa.eu/eli/reg/2023/988/oj/eng'
+
+K10_EN=('<p><em>Platform update · TikTok Shop GPSR Compliance Guide (EU), updated 7 December 2026 · requirement applies from 21 December 2026 in cases the platform specifies</em></p>\n'
+'<p><em>A typical scenario</em></p>\n'
+'<p>A brand selling home accessories on TikTok Shop in Germany and Spain opens Seller Center one morning in late December. A new task sits in the Responsible Person module: upload proof of your contract with the EU Responsible Person. The team uploads last year\u2019s PDF. The review fails. The agreement was signed by the trading company that handles their logistics, not by the company that owns the shop. It names Amazon, not TikTok Shop. And its validity date has already passed.</p>\n'
+'<p>None of these problems is new. What is new is that, from <strong>21 December 2026</strong>, TikTok Shop will look for them.</p>\n'
++_ostats([('21 Dec 2026','proof of the Responsible Person contract required, in cases the platform specifies'),('6','items the contract must show at a minimum'),('3','things the platform verifies: completeness, validity and consistency')])+'\n'
+'<h2>What TikTok Shop changed</h2>\n'
+'<p>TikTok Shop\u2019s <em>General Product Safety Regulation (GPSR) Compliance Guide (EU)</em>, published in its Cross-border Seller University, shows an update date of 7 December 2026. Sellers already had to submit genuine, accurate, complete and verifiable Responsible Person details: name, full EU address with postcode, phone number and email. The update adds one line with real consequences: from 21 December 2026, <strong>in scenarios specified by the platform</strong>, sellers must also submit supporting documents such as an authorisation document or a contract. The platform will verify the completeness, validity and consistency of the information and the documents.</p>\n'
+'<p>Note the wording \u201cin scenarios specified by the platform\u201d: it does not say every EU shop must upload a contract by 21 December, so follow the prompts in your own Seller Center. The form also asks for the document\u2019s <strong>validity period</strong>, so an open-ended or expired agreement will stand out.</p>\n'
+'<p>Submission happens in Seller Center \u2192 Compliance Center \u2192 Compliance Qualifications \u2192 Responsible Person, during shop registration, before the relevant products are listed, or within any deadline the platform sets.</p>\n'
++_kflow(['Seller Center','Compliance Center','Compliance Qualifications','Responsible Person: details, contract and validity date, then check the review status'])+'\n'
+'<h2>Why the law makes a contract the natural proof</h2>\n'
+'<p>Under the GPSR, Regulation (EU) 2023/988, an offer made online is treated as making the product available in the EU if it targets consumers in a Member State (<a href="'+_KGPSR+'">Article 4</a>). A product covered by the GPSR may only be placed on the EU market if an economic operator established in the EU is responsible for it (Article 16). For a manufacturer outside the EU, that is often an authorised representative appointed <strong>by written mandate</strong>, who must give the authorities a copy of that mandate on request (Article 10). Each online offer must then show that person\u2019s name, postal address and email (Article 19).</p>\n'
+'<p>So the paper TikTok Shop now asks for already had to exist. The platform is simply checking that it does, that it is current, and that it belongs to the shop that cites it.</p>\n'
+'<h2>Why entity mismatches get rejected</h2>\n'
+'<p>The guide lists \u201cthe name of the contracting party (the seller or the manufacturer)\u201d as a required item, and says information that is missing, expired, inconsistent or not clearly identifiable may cause the review to fail. In the agreements sellers send us to review, consistency is the point we see missed most often:</p>\n'
++_bcards([('person','The agent signed, not the seller','A trading company, logistics partner or consultant signed in its own name. The platform compares that name with the verified legal entity behind the shop, and they differ.'),
+ ('factory','Neither the seller nor the manufacturer','The contract names a company that is neither the shop\u2019s verified entity nor the manufacturer on the listing and label, such as a former supplier or a sister brand. The guide accepts the seller or the manufacturer.'),
+ ('tag','Two spellings of one company','English name on one side, romanised name or a missing \u201cCo., Ltd\u201d on the other. To a reviewer comparing fields, that is a different company.'),
+ ('link','One contract, many shops','Shops owned by different entities cite the same agreement. A mandate covers the party that gave it, not partners or sub-sellers.')])+'\n'
+'<p>We saw the same pattern when we re-checked marketplace link requests line by line. That story, and the six habits that fix it, are in <a href="/blog/marketplace-representative-confirmation-rejected-entity-mismatch.html">Rejected by your representative? What we learned re-checking 200 marketplace link requests</a>.</p>\n'
+'<h2>What the document must contain, and the gaps we see</h2>\n'
+'<div style="overflow-x:auto"><table>\n'
+'<tr><th>Required by the TikTok Shop guide</th><th>What to check</th><th>Common gap</th></tr>\n'
+'<tr><td>EU Responsible Person\u2019s name and contact details</td><td>Same name, address, phone and email as entered in Seller Center and printed on the product</td><td>Old address or a personal email on the contract, a newer one in Seller Center</td></tr>\n'
+'<tr><td>Name of the contracting party (seller or manufacturer)</td><td>Character for character the legal entity the platform verified, or the manufacturer named on the listing</td><td>Signed by an agent, a holding company or a different group company</td></tr>\n'
+'<tr><td>Product categories covered</td><td>Every category you list on TikTok Shop EU</td><td>Contract covers \u201celectronics\u201d, shop also sells toys or cosmetics</td></tr>\n'
+'<tr><td>Platforms, including TikTok Shop</td><td>TikTok Shop named explicitly among the sales or cooperation platforms</td><td>Only Amazon or \u201cour web shop\u201d listed</td></tr>\n'
+'<tr><td>Signatures or stamps of both parties</td><td>Both sides signed or stamped, on a legible copy</td><td>Only one side signed, or a blurry phone photo</td></tr>\n'
+'<tr><td>Signing date and validity period</td><td>A clear start date and an end date beyond the review</td><td>No end date, or a one-year term that has already expired</td></tr>\n'
+'</table></div>\n'
+'<p>Listings may also be rejected, restricted or deactivated if the Responsible Person no longer provides the service, or if Seller Center does not match the product, packaging, label or documents. The product, its packaging or an accompanying document must carry the Responsible Person\u2019s name, postal address and email.</p>\n'
+'<h2>A six-step check before 21 December</h2>\n'
++_osteps([('Watch Seller Center','Look for a Responsible Person task or prompt in the Compliance Center. The requirement applies in cases the platform specifies.'),
+ ('Copy your verified entity','Note the exact legal name the platform verified for your shop, including the legal form.'),
+ ('Read the contract\u2019s first page','Contracting party = that entity, or the manufacturer on your listing and label. If not, ask for a new agreement or addendum.'),
+ ('Check the scope','All your categories, and TikTok Shop named among the platforms.'),
+ ('Check signatures and dates','Both parties signed or stamped, signing date visible, validity not ending soon. Renew early.'),
+ ('Align the three places','Same Responsible Person details in Seller Center, on the product page and on the label. Upload, watch the review status, keep copies.')])+'\n'
+'<h2>FAQ</h2>\n'
+'<h3>Does every TikTok Shop EU seller have to upload a contract by 21 December 2026?</h3><p>Not necessarily. The guide says sellers must submit proof such as an authorisation document or contract in scenarios specified by the platform, from 21 December 2026. Follow the tasks and prompts in your own Seller Center.</p>\n'
+'<h3>Can I upload the contract I signed for another marketplace?</h3><p>Only if it already names TikTok Shop among the platforms and meets the other items. The guide asks for an agreement whose cooperation or sales platforms include TikTok Shop, so an agreement limited to another marketplace is likely to need an addendum.</p>\n'
+'<h3>Who should sign the agreement with the Responsible Person?</h3><p>The guide names the contracting party as the seller or the manufacturer. Use the exact legal entity the platform verified for your shop, or the manufacturer named on the listing and label, not an agent or logistics partner signing in its own name.</p>\n'
+'<h2>Get an agreement that passes the check</h2>\n'
+'<p>Our <a href="/services/gpsr-eu-responsible-person.html">EU Responsible Person (GPSR) service</a> sets up the written mandate with the exact legal entity behind your shop or the manufacturer, lists the product categories you sell and the platforms you use, including TikTok Shop, and states the signing date and validity period. If your packaging still lacks the Responsible Person block, our <a href="/services/eu-compliant-label-design.html">EU compliant label design</a> service can fix it.</p>\n'
+'<p>IberTrust Global S.L. works in two blocks: <strong>tax compliance</strong> (Spanish NIF, VAT, OSS, EORI and fiscal representation) and <strong>product compliance</strong> (GPSR, compliant labels, packaging EPR, WEEE and batteries, CPNP, EPREL, EUDR). Our team members come from Spain and China and have worked in cross-border import and export, online retail and product compliance since 2011. We have supported more than 400 cross-border e-commerce sellers. For registrations, our service fee is invoiced once the registration is completed or in progress.</p>\n'
+'<p><strong><a href="/quote.html?service=gpsr-eu-responsible-person">Send us your current Responsible Person agreement for a check \u2192</a></strong><br>Or email <a href="mailto:contact@ibertrust.info">contact@ibertrust.info</a> with your shop\u2019s legal entity name, the brand and manufacturer on your labels, the product categories and the platforms you sell on.</p>\n'
++_ksrc('Sources:',[('tt','TikTok Shop Cross-border Seller University, \u201cGeneral Product Safety Regulation (GPSR) Compliance Guide (EU)\u201d (updated 7 December 2026)'),('cif','Cifnews, reproduction of the guide (7 December 2026)'),('kjt','360KJT, summary of the update (8 December 2026)'),('gpsr','Regulation (EU) 2023/988 (GPSR), Articles 4, 10, 16 and 19')],'The scenario is illustrative. General information, not legal advice. The platform\u2019s current wording in Seller Center prevails.'))
+
+K10_ES=('<p><em>Novedad de plataforma \u00b7 Guía de cumplimiento del RSGP (UE) de TikTok Shop, actualizada el 7 de diciembre de 2026 \u00b7 requisito aplicable desde el 21 de diciembre de 2026 en los casos que indique la plataforma</em></p>\n'
+'<p><em>Un escenario típico</em></p>\n'
+'<p>Una marca de accesorios para el hogar que vende en TikTok Shop en Alemania y España abre el Seller Center una mañana de finales de diciembre. En el módulo de Persona Responsable hay una tarea nueva: subir la prueba de su contrato con la Persona Responsable en la UE. El equipo encuentra el PDF del año pasado, lo sube y sigue con su trabajo. Dos días después la revisión falla. El acuerdo lo firmó la empresa comercializadora que gestiona su logística, no la empresa titular de la tienda. Menciona Amazon, no TikTok Shop. Y su fecha de validez ya ha pasado.</p>\n'
+'<p>Ninguno de estos problemas es nuevo. Lo nuevo es que, desde el <strong>21 de diciembre de 2026</strong>, TikTok Shop los va a buscar.</p>\n'
++_ostats([('21 dic. 2026','prueba del contrato con la Persona Responsable, en los casos que indique la plataforma'),('6','datos mínimos que debe mostrar el contrato'),('3','aspectos que verifica la plataforma: integridad, validez y coherencia')])+'\n'
+'<h2>Qué ha cambiado TikTok Shop</h2>\n'
+'<p>La <em>Guía de cumplimiento del Reglamento General de Seguridad de los Productos (RSGP/GPSR) (UE)</em> de TikTok Shop, publicada en su Cross-border Seller University, muestra como fecha de actualización el 7 de diciembre de 2026. Los vendedores ya debían aportar datos de la Persona Responsable auténticos, exactos, completos y verificables: nombre, dirección completa en la UE con código postal, teléfono y correo electrónico. La actualización añade una frase con consecuencias reales: desde el 21 de diciembre de 2026, <strong>en los supuestos que indique la plataforma</strong>, el vendedor deberá aportar además documentos justificativos, como un documento de autorización o un contrato. La plataforma verificará la integridad, la validez y la coherencia de la información y de los documentos.</p>\n'
+'<p>Dos matices. Primero, la guía dice «en los supuestos que indique la plataforma». No dice que todas las tiendas de la UE deban subir un contrato antes del 21 de diciembre, así que siga los avisos de su propio Seller Center. Segundo, el formulario pide también el <strong>período de validez</strong> del documento. Un acuerdo sin fecha de fin o ya vencido llamará la atención.</p>\n'
+'<p>El envío se hace en Seller Center \u2192 Compliance Center \u2192 Compliance Qualifications \u2192 Responsible Person, durante el alta de la tienda, antes de publicar los productos afectados o en el plazo que fije la plataforma.</p>\n'
++_kflow(['Seller Center','Compliance Center (centro de cumplimiento)','Compliance Qualifications (cualificaciones)','Responsible Person: datos, contrato y fecha de validez; después, revisar el estado de la revisión'])+'\n'
+'<h2>Por qué la ley convierte el contrato en la prueba lógica</h2>\n'
+'<p>Según el RSGP, Reglamento (UE) 2023/988, una oferta en línea se considera comercialización en la UE si se dirige a consumidores de un Estado miembro (<a href="https://eur-lex.europa.eu/eli/reg/2023/988/oj/spa">artículo 4</a>). Un producto sujeto al RSGP solo puede introducirse en el mercado de la UE si un operador económico establecido en la UE es responsable de él (artículo 16). Para un fabricante de fuera de la UE, suele ser un representante autorizado designado <strong>mediante mandato escrito</strong>, que debe entregar copia de ese mandato a las autoridades cuando se lo pidan (artículo 10). Cada oferta en línea debe mostrar el nombre, la dirección postal y el correo electrónico de esa persona (artículo 19).</p>\n'
+'<p>Es decir, el documento que ahora pide TikTok Shop ya tenía que existir. La plataforma solo comprueba que existe, que está vigente y que corresponde a la tienda que lo cita.</p>\n'
+'<h2>Por qué se rechazan las discrepancias de entidad</h2>\n'
+'<p>La guía incluye «el nombre de la parte contratante (el vendedor o el fabricante)» entre los datos obligatorios, y advierte que la información que falte, esté vencida, sea incoherente o no se identifique con claridad puede hacer que la revisión no se apruebe. En los acuerdos que los vendedores nos envían para revisar, la coherencia es el punto que más vemos fallar:</p>\n'
++_bcards([('person','Firmó el agente, no el vendedor','Una comercializadora, un socio logístico o un consultor firmó en su propio nombre. La plataforma compara ese nombre con la entidad verificada detrás de la tienda, y no coinciden.'),
+ ('factory','Ni el vendedor ni el fabricante','El contrato nombra a una empresa que no es la entidad verificada de la tienda ni el fabricante de la ficha y la etiqueta, como un antiguo proveedor o una marca hermana. La guía acepta al vendedor o al fabricante.'),
+ ('tag','Dos grafías de una misma empresa','Nombre en inglés en un lado, nombre romanizado o sin «Co., Ltd» en el otro. Para quien compara campos, es otra empresa.'),
+ ('link','Un contrato, muchas tiendas','Tiendas de titulares distintos citan el mismo acuerdo. Un mandato cubre a quien lo otorgó, no a socios ni subvendedores.')])+'\n'
+'<p>Vimos el mismo patrón al revisar una por una las solicitudes de vinculación en un marketplace. Esa historia y los seis hábitos que lo resuelven están en <a href="/es/blog/marketplace-representative-confirmation-rejected-entity-mismatch.html">¿Rechazado por su representante? Lo que aprendimos revisando 200 solicitudes de vinculación en marketplaces</a>.</p>\n'
+'<h2>Qué debe contener el documento y los fallos que vemos</h2>\n'
+'<div style="overflow-x:auto"><table>\n'
+'<tr><th>Exigido por la guía de TikTok Shop</th><th>Qué comprobar</th><th>Fallo habitual</th></tr>\n'
+'<tr><td>Nombre y datos de contacto de la Persona Responsable en la UE</td><td>Mismo nombre, dirección, teléfono y correo que en Seller Center y en el producto</td><td>Dirección antigua o correo personal en el contrato y otro distinto en Seller Center</td></tr>\n'
+'<tr><td>Nombre de la parte contratante (vendedor o fabricante)</td><td>Exactamente la entidad que verificó la plataforma, o el fabricante que figura en la ficha</td><td>Firmado por un agente, una sociedad holding u otra empresa del grupo</td></tr>\n'
+'<tr><td>Categorías de producto cubiertas</td><td>Todas las categorías que publica en TikTok Shop UE</td><td>El contrato cubre «electrónica» y la tienda vende también juguetes o cosméticos</td></tr>\n'
+'<tr><td>Plataformas, incluida TikTok Shop</td><td>TikTok Shop citada expresamente entre las plataformas de venta o colaboración</td><td>Solo figura Amazon o «nuestra tienda online»</td></tr>\n'
+'<tr><td>Firmas o sellos de ambas partes</td><td>Ambas partes firmaron o sellaron, en una copia legible</td><td>Solo firmó una parte, o una foto borrosa del móvil</td></tr>\n'
+'<tr><td>Fecha de firma y período de validez</td><td>Fecha de inicio clara y fecha de fin posterior a la revisión</td><td>Sin fecha de fin, o un plazo de un año ya vencido</td></tr>\n'
+'</table></div>\n'
+'<p>La guía también indica que las publicaciones pueden rechazarse, limitarse o desactivarse si la Persona Responsable ya no presta el servicio, o si los datos de Seller Center no coinciden con el producto, el envase, la etiqueta o los documentos justificativos. El propio producto, su envase o un documento adjunto deben llevar el nombre y los datos de contacto de la Persona Responsable, incluidas la dirección postal y el correo electrónico.</p>\n'
+'<h2>Seis comprobaciones antes del 21 de diciembre</h2>\n'
++_osteps([('Vigile Seller Center','Busque una tarea o aviso de Persona Responsable en el Compliance Center. El requisito se aplica en los casos que indique la plataforma.'),
+ ('Copie su entidad verificada','Anote el nombre legal exacto que la plataforma verificó para su tienda, con la forma jurídica.'),
+ ('Lea la primera página del contrato','Parte contratante = esa entidad, o el fabricante de su ficha y etiqueta. Si no, pida un nuevo acuerdo o una adenda.'),
+ ('Revise el alcance','Todas sus categorías, y TikTok Shop entre las plataformas.'),
+ ('Revise firmas y fechas','Firma o sello de ambas partes, fecha de firma visible, validez que no termine pronto. Renueve con tiempo.'),
+ ('Alinee los tres sitios','Mismos datos de la Persona Responsable en Seller Center, en la ficha y en la etiqueta. Suba, siga el estado de la revisión y guarde copias.')])+'\n'
+'<h2>Preguntas frecuentes</h2>\n'
+'<h3>¿Todos los vendedores de TikTok Shop UE deben subir un contrato antes del 21 de diciembre de 2026?</h3><p>No necesariamente. La guía dice que, desde el 21 de diciembre de 2026, el vendedor debe aportar pruebas como un documento de autorización o un contrato en los supuestos que indique la plataforma. Siga las tareas y avisos de su propio Seller Center.</p>\n'
+'<h3>¿Puedo subir el contrato que firmé para otro marketplace?</h3><p>Solo si ya cita TikTok Shop entre las plataformas y cumple los demás puntos. La guía pide un acuerdo cuyas plataformas de colaboración o venta incluyan TikTok Shop, así que un acuerdo limitado a otro marketplace probablemente necesite una adenda.</p>\n'
+'<h3>¿Quién debe firmar el acuerdo con la Persona Responsable?</h3><p>La guía indica que la parte contratante es el vendedor o el fabricante. Use la entidad legal exacta que la plataforma verificó para su tienda, o el fabricante que figura en la ficha y la etiqueta, no un agente o socio logístico que firme en su propio nombre.</p>\n'
+'<h2>Un acuerdo que supere la revisión</h2>\n'
+'<p>Nuestro <a href="/es/services/gpsr-eu-responsible-person.html">servicio de Persona Responsable en la UE (GPSR)</a> formaliza el mandato escrito con la entidad legal exacta de su tienda o con el fabricante, enumera las categorías de producto que vende y las plataformas que utiliza, incluida TikTok Shop, e indica la fecha de firma y el período de validez. Si su envase aún no lleva el bloque de la Persona Responsable, nuestro servicio de <a href="/es/services/eu-compliant-label-design.html">diseño de etiquetas conformes con la UE</a> puede resolverlo.</p>\n'
+'<p>IberTrust Global S.L. trabaja en dos bloques: <strong>cumplimiento fiscal</strong> (NIF español, IVA, OSS, EORI y representación fiscal) y <strong>cumplimiento de producto</strong> (GPSR, etiquetas conformes, RAP de envases, RAEE y pilas, CPNP, EPREL, EUDR). Los miembros de nuestro equipo vienen de España y China y trabajan desde 2011 en importación y exportación transfronteriza, comercio electrónico y cumplimiento de producto. Hemos acompañado a más de 400 vendedores de comercio electrónico transfronterizo. En los trámites de registro, nuestros honorarios se facturan con el registro completado o en curso.</p>\n'
+'<p><strong><a href="/es/quote.html?service=gpsr-eu-responsible-person">Envíenos su acuerdo actual con la Persona Responsable para revisarlo \u2192</a></strong><br>O escriba a <a href="mailto:contact@ibertrust.info">contact@ibertrust.info</a> con el nombre legal de la entidad de su tienda, la marca y el fabricante de sus etiquetas, las categorías de producto y las plataformas donde vende.</p>\n'
++_ksrc('Fuentes:',[('tt','TikTok Shop Cross-border Seller University, «General Product Safety Regulation (GPSR) Compliance Guide (EU)» (actualizada el 7 de diciembre de 2026)'),('cif','Cifnews, reproducción de la guía (7 de diciembre de 2026)'),('kjt','360KJT, resumen de la actualización (8 de diciembre de 2026)'),('gpsr','Reglamento (UE) 2023/988 (RSGP), artículos 4, 10, 16 y 19')],'El escenario es ilustrativo. Información general, no asesoramiento jurídico. Prevalece el texto vigente de la plataforma en Seller Center.'))
+
+K10_ZH=('<p><em>平台更新 \u00b7 TikTok Shop《通用產品安全法規（GPSR）合規指南（歐盟）》2026 年 12 月 7 日更新 \u00b7 2026 年 12 月 21 日起在平台指定場景適用</em></p>\n'
+'<p><em>典型場景</em></p>\n'
+'<p>一個在 TikTok Shop 德國站和西班牙站賣家居飾品的品牌，12 月下旬某天早上打開商家中心，發現「責任人」模塊多了一項任務：上傳與歐盟負責人的合同證明。團隊找出去年的 PDF，上傳了事。兩天後審核不通過：協議是替他們處理物流的貿易公司簽的，不是店鋪的主體公司；合同寫的是 Amazon，沒有 TikTok Shop；有效期也已經過了。</p>\n'
+'<p>這些問題都不新。新的是：由 <strong>2026 年 12 月 21 日</strong>起，TikTok Shop 會主動查。</p>\n'
++_ostats([('2026.12.21','起在平台指定場景須提交歐盟負責人合同證明'),('6','項合同最少要寫明的內容'),('3','方面平台會核驗：完整性、有效性、一致性')])+'\n'
+'<h2>TikTok Shop 改了甚麼</h2>\n'
+'<p>TikTok Shop 跨境商家學習中心（Cross-border Seller University）的《通用產品安全法規（GPSR）合規指南（歐盟）》顯示更新日期為 2026 年 12 月 7 日。賣家本來就要提交真實、準確、完整、可核驗的責任人資料：名稱、含郵編的歐盟完整地址、電話和電郵。這次更新加了一句影響很大的話：由 2026 年 12 月 21 日起，<strong>在平台指定的場景下</strong>，賣家還要提交授權文件或合同等證明材料；平台會核驗所提交資料及證明材料的完整性、有效性和一致性。</p>\n'
+'<p>有兩點要留意。第一，原文寫的是「平台指定的場景」，並沒有說所有歐盟店鋪都要在 12 月 21 日前上傳合同，請以自己商家中心的提示為準。第二，提交頁面還要求填寫文件的<strong>有效期</strong>，沒有到期日或已過期的協議會很顯眼。</p>\n'
+'<p>提交路徑：商家中心 \u2192 合規中心 \u2192 合規資質 \u2192 責任人；時間為店鋪註冊期間、相關商品上架前，或平台另行規定的時限內。</p>\n'
++_kflow(['商家中心','合規中心','合規資質','責任人：填資料、上傳合同和有效期，再查看審核狀態'])+'\n'
+'<h2>為甚麼法律上合同本來就是最自然的證明</h2>\n'
+'<p>按 GPSR（法規 (EU) 2023/988），網上銷售的商品只要面向某個成員國的消費者，就視為在歐盟市場上提供（<a href="https://eur-lex.europa.eu/eli/reg/2023/988/oj/eng">第 4 條</a>）。屬 GPSR 範圍的商品，必須有一個設立於歐盟的經濟運營者對其負責，才可投放歐盟市場（第 16 條）。製造商在歐盟以外時，通常由其<strong>以書面委託</strong>指定的授權代表擔任，監管機構要求時，授權代表須提供委託書副本（第 10 條）。每個網上商品頁都要顯示此人的名稱、郵寄地址和電郵（第 19 條）。</p>\n'
+'<p>換句話說，TikTok Shop 現在要的文件本來就應該存在。平台只是核實：它確實存在、仍然有效，而且屬於引用它的那家店鋪。</p>\n'
+'<h2>為甚麼主體不一致會被拒</h2>\n'
+'<p>指南把「簽約主體（商家或製造商）的名稱」列為必填項，並說明資料缺失、失效、前後不一致或無法清晰識別，都可能導致審核不通過。在賣家交給我們檢查的協議中，最常見的漏洞就是「一致性」：</p>\n'
++_bcards([('person','簽約的是代理，不是賣家','貿易公司、物流夥伴或顧問以自己名義簽了協議。平台拿這個名稱去對店鋪背後已核驗的法律主體，對不上。'),
+ ('factory','既非賣家，也非製造商','合同上的公司既不是店鋪已核驗的主體，也不是商品頁和標籤上的製造商，例如以前的供應商或姊妹品牌。指南只接受商家或製造商作簽約主體。'),
+ ('tag','同一公司兩種寫法','一邊是英文名，另一邊是拼音名，或少了「Co., Ltd」。對逐欄比對的審核人員來說，就是另一家公司。'),
+ ('link','一份合同，多家店鋪','不同主體的店鋪引用同一份協議。委託只覆蓋給出委託的一方，不包括合作夥伴或下級賣家。')])+'\n'
+'<p>我們逐條複核平台綁定請求時，也見過同樣的規律。那次的經過和六個解決習慣，見<a href="/zh/blog/marketplace-representative-confirmation-rejected-entity-mismatch.html">《店鋪被代表拒絕綁定？我們逐條複核約 200 條平台確認請求後的發現》</a>。</p>\n'
+'<h2>文件必須寫明甚麼，以及常見缺漏</h2>\n'
+'<div style="overflow-x:auto"><table>\n'
+'<tr><th>TikTok Shop 指南要求</th><th>要核對甚麼</th><th>常見缺漏</th></tr>\n'
+'<tr><td>歐盟負責人的名稱和聯絡方式</td><td>名稱、地址、電話、電郵與商家中心所填及產品上所印一致</td><td>合同上是舊地址或個人電郵，商家中心填的是新的</td></tr>\n'
+'<tr><td>簽約主體（商家或製造商）名稱</td><td>與平台核驗的法律主體一字不差，或為商品頁上的製造商</td><td>由代理、控股公司或集團內另一家公司簽署</td></tr>\n'
+'<tr><td>合同適用的商品類目</td><td>覆蓋您在 TikTok Shop 歐盟站上架的全部類目</td><td>合同只寫「電子產品」，店鋪還賣玩具或化妝品</td></tr>\n'
+'<tr><td>合作／銷售平台包含 TikTok Shop</td><td>銷售或合作平台中明確寫有 TikTok Shop</td><td>只寫了 Amazon 或「自家網店」</td></tr>\n'
+'<tr><td>雙方簽字或蓋章</td><td>雙方都已簽字或蓋章，副本清晰可讀</td><td>只有一方簽字，或手機拍得模糊</td></tr>\n'
+'<tr><td>簽署日期及有效期</td><td>有清楚的開始日期，到期日在審核之後</td><td>沒有到期日，或一年期已經屆滿</td></tr>\n'
+'</table></div>\n'
+'<p>指南還寫明：如責任人已不再提供相關服務，或商家中心所填資料與商品、包裝、標籤或支持文件不一致，商品可能被拒絕上架、限制或停用。商品本身、包裝或隨附文件上，必須標註責任人的名稱和聯絡方式，包括郵寄地址和電郵。</p>\n'
+'<h2>12 月 21 日前的六步自查</h2>\n'
++_osteps([('留意商家中心','在合規中心查看有沒有責任人相關任務或提示。要求只在平台指定的場景適用。'),
+ ('抄下已核驗主體','記下平台為店鋪核驗的準確法律名稱，連公司類型一併記下。'),
+ ('看合同第一頁','簽約主體＝該主體，或商品頁和標籤上的製造商；如不是，請要求重簽或補充協議。'),
+ ('核對範圍','覆蓋全部類目，平台中寫明 TikTok Shop。'),
+ ('核對簽章和日期','雙方簽字或蓋章，簽署日期清楚，有效期不會很快到期；提早續簽。'),
+ ('三處一致','商家中心、商品頁、標籤上的責任人資料一致。上傳後跟進審核狀態，並保留副本。')])+'\n'
+'<h2>常見問題</h2>\n'
+'<h3>所有 TikTok Shop 歐盟站賣家都要在 2026 年 12 月 21 日前上傳合同嗎？</h3><p>不一定。指南說，由 2026 年 12 月 21 日起，在平台指定的場景下，賣家須提交授權文件或合同等證明材料。請以自己商家中心的任務和提示為準。</p>\n'
+'<h3>可以上傳為其他平台簽的合同嗎？</h3><p>只有合同已把 TikTok Shop 列入平台、並符合其他各項時才可以。指南要求合作／銷售平台包含 TikTok Shop，只限其他平台的協議很可能需要補充協議。</p>\n'
+'<h3>應由誰和歐盟負責人簽協議？</h3><p>指南寫明簽約主體為商家或製造商。請用平台為店鋪核驗的準確法律主體，或商品頁和標籤上的製造商簽署，而不是由代理或物流夥伴以自己名義簽。</p>\n'
+'<h2>準備一份能通過審核的協議</h2>\n'
+'<p>我們的<a href="/zh/services/gpsr-eu-responsible-person.html">歐盟負責人（GPSR）服務</a>會以店鋪背後的準確法律主體或製造商簽訂書面委託，寫明您銷售的商品類目和使用的平台（包括 TikTok Shop），並註明簽署日期和有效期。如果包裝上還沒有責任人資料欄，我們的<a href="/zh/services/eu-compliant-label-design.html">合規標籤設計</a>服務可以一併處理。</p>\n'
+'<p>IberTrust Global S.L. 的服務分兩大塊：<strong>稅務合規</strong>（西班牙稅號 NIF、增值稅、OSS、EORI、財稅代表）和<strong>產品合規</strong>（GPSR、合規標籤、包裝 EPR、WEEE 及電池、CPNP、EPREL、EUDR）。團隊成員來自西班牙和中國，自 2011 年起從事跨境進出口、線上電商貿易和產品合規，曾服務 400 多個跨境電商賣家。登記類服務費於辦理完成或辦理中開票。</p>\n'
+'<p><strong><a href="/zh/quote.html?service=gpsr-eu-responsible-person">把現有的歐盟負責人協議發給我們檢查 \u2192</a></strong><br>或發電郵至 <a href="mailto:contact@ibertrust.info">contact@ibertrust.info</a>，附上店鋪的法律主體名稱、標籤上的品牌和製造商、商品類目，以及銷售平台。</p>\n'
++_ksrc('來源：',[('tt','TikTok Shop 跨境商家學習中心《通用產品安全法規（GPSR）合規指南（歐盟）》（2026 年 12 月 7 日更新）'),('cif','雨果網（Cifnews）轉載指南全文（2026 年 12 月 7 日）'),('kjt','360KJT 更新摘要（2026 年 12 月 8 日）'),('gpsr','《通用產品安全法規》(EU) 2023/988 第 4、10、16、19 條')],'場景僅作說明。一般資訊，不構成法律意見。以商家中心內平台最新文字為準。'))
+
+POSTS.insert(0,(_KSLUG,{'date':'2026-12-10',
+ 'en':('TikTok Shop EU checks your Responsible Person contract from 21 December: what it must show and why entity mismatches fail',K10_EN),
+ 'es':('TikTok Shop UE revisará su contrato con la Persona Responsable desde el 21 de diciembre: qué debe incluir y por qué fallan las discrepancias de entidad',K10_ES),
+ 'zh':('TikTok Shop 歐盟站 12 月 21 日起核驗歐盟負責人合同：要寫明甚麼、為何主體不一致會被拒',K10_ZH),
+ 'desc':{'en':'From 21 December 2026, in cases TikTok Shop specifies, EU sellers must upload an authorisation or contract with their EU Responsible Person. The six items it must show, why entity mismatches fail, GPSR Articles 4, 10, 16, 19 and a 6-step check.',
+  'es':'Desde el 21 de diciembre de 2026, en los casos que indique TikTok Shop, el vendedor debe subir la autorización o el contrato con su Persona Responsable en la UE. Seis datos obligatorios, por qué fallan las discrepancias de entidad y 6 pasos.',
+  'zh':'2026 年 12 月 21 日起，在 TikTok Shop 指定場景下，歐盟站賣家須上傳與歐盟負責人的授權文件或合同。合同必須寫明的六項內容、主體不一致為何被拒、GPSR 相關條文，附六步自查。'},
+ 'faq':{'en':_faq2(K10_EN,'<h2>FAQ</h2>'),'es':_faq2(K10_ES,'<h2>Preguntas frecuentes</h2>'),'zh':_faq2(K10_ZH,'<h2>常見問題</h2>')}}))
+
 # ---- Service pages: extra services, "what it is", per-service process, related links, overview groups (2026-11-02) ----
 def _upd(slug,tup):
   for i,s in enumerate(S):
@@ -2965,10 +3135,10 @@ SPROC={ # slug: lang: process steps (overrides PROC)
  'zh':['告訴我們公司情況、在西班牙的業務，以及需要辦理的事項（NIF、增值稅、OSS、EORI、代表）','我們確認範圍，並發出書面方案','簽署服務協議和授權委託書','您按上面的清單提供資料，我們審核並指出缺漏','代表人 NIF 與公司 NIF/VAT 一併向西班牙稅務局（AEAT）遞交（通常 3–6 周下達，實際時間以 AEAT 為準）','獲批後按約定辦理 EORI 和 OSS（通常 1–2 周）','後續：按約定做增值稅季度申報、349 表和 OSS 申報']},
 }
 REL={ # slug: (related services, related blog posts)
-'eu-compliant-label-design':(['cpnp-cosmetics','gpsr-eu-responsible-person','cpsr-cosmetic-safety-report','weee'],['eu-toy-label-checklist-ce-mark-warnings-squishy-toys-ireland','spain-gpsr-sweep-2026-childcare-gym-equipment-label-listing','how-to-get-eu-compliance-quote']),
+'eu-compliant-label-design':(['cpnp-cosmetics','gpsr-eu-responsible-person','cpsr-cosmetic-safety-report','weee'],['tiktok-shop-eu-responsible-person-contract-proof-21-december-2026','eu-toy-label-checklist-ce-mark-warnings-squishy-toys-ireland','spain-gpsr-sweep-2026-childcare-gym-equipment-label-listing','how-to-get-eu-compliance-quote']),
 'mdr-eu-authorised-representative':(['gpsr-eu-responsible-person','uk-responsible-person','eprel-energy-label'],['how-to-get-eu-compliance-quote']),
 'reach-only-representative':(['gpsr-eu-responsible-person','mdr-eu-authorised-representative','cpnp-cosmetics'],['how-to-get-eu-compliance-quote']),
-'gpsr-eu-responsible-person':(['eu-compliant-label-design','uk-responsible-person','turkey-authorised-representative','cpnp-cosmetics','eprel-energy-label'],['eu-toy-label-checklist-ce-mark-warnings-squishy-toys-ireland','spain-gpsr-sweep-2026-childcare-gym-equipment-label-listing','spain-consumer-authority-requirement-eu-responsible-person-listing','eu-3-euro-customs-duty-handling-fee-pre-sold-parcels-pallet-bulk-import','marketplace-doc-request-eu-responsible-person-asin-model-test-report','gpsr-responsible-person-guide','do-i-need-eu-responsible-person-gpsr','gpsr-marketplace-sweep-2026-listing-information','marketplace-representative-confirmation-rejected-entity-mismatch','eu-product-liability-directive-2026-non-eu-sellers-responsible-person','eu-customs-product-identifiers-ecommerce-gpsr-label-listing']),
+'gpsr-eu-responsible-person':(['eu-compliant-label-design','uk-responsible-person','turkey-authorised-representative','cpnp-cosmetics','eprel-energy-label'],['tiktok-shop-eu-responsible-person-contract-proof-21-december-2026','eu-toy-label-checklist-ce-mark-warnings-squishy-toys-ireland','spain-gpsr-sweep-2026-childcare-gym-equipment-label-listing','spain-consumer-authority-requirement-eu-responsible-person-listing','eu-3-euro-customs-duty-handling-fee-pre-sold-parcels-pallet-bulk-import','marketplace-doc-request-eu-responsible-person-asin-model-test-report','gpsr-responsible-person-guide','do-i-need-eu-responsible-person-gpsr','gpsr-marketplace-sweep-2026-listing-information','marketplace-representative-confirmation-rejected-entity-mismatch','eu-product-liability-directive-2026-non-eu-sellers-responsible-person','eu-customs-product-identifiers-ecommerce-gpsr-label-listing']),
 'uk-responsible-person':(['gpsr-eu-responsible-person','turkey-authorised-representative'],['marketplace-representative-confirmation-rejected-entity-mismatch']),
 'turkey-authorised-representative':(['gpsr-eu-responsible-person','uk-responsible-person'],['marketplace-representative-confirmation-rejected-entity-mismatch']),
 'epr-packaging-spain':(['weee','batteries','epr-europe','spain-nif-vat'],['spain-packaging-register-rpp-2026-foreign-sellers-deadlines-2027','spain-packaging-registration-miteco-draft-vs-filed','spain-packaging-declaration-2026-split-year-ppwr','spain-packaging-epr-rea-power-of-attorney-bastanteo','packaging-omnibus-authorised-representative-exemption','ppwr-packaging-label-delay-what-applies-now','gpsr-and-epr-one-provider']),
@@ -3322,12 +3492,13 @@ PH={ # file -> (en, es, zh) alt text; stock photographs, described as scenes (ne
 'files-together':('Two colleagues looking at files together in an office (stock photo)', 'Dos colegas mirando juntos unos expedientes en una oficina (foto de archivo)', '兩位同事在辦公室一起查看文件（圖庫照片）'),
 'project-table':('Colleagues gathered around a table with papers and a laptop (stock photo)', 'Compañeros reunidos alrededor de una mesa con papeles y un portátil (foto de archivo)', '同事圍坐桌旁，桌上有文件和手提電腦（圖庫照片）'),
 'warehouse-two':('Two warehouse workers checking a clipboard among parcels (stock photo)', 'Dos operarios de almacén revisando una carpeta entre paquetes (foto de archivo)', '兩名倉庫員工在包裹堆中核對清單（圖庫照片）'),
+'signing-agreement-table':('Two people at a wooden table, one signing a document beside a laptop (stock photo)', 'Dos personas en una mesa de madera, una de ellas firmando un documento junto a un portátil (foto de archivo)', '兩人在木桌旁，其中一人在手提電腦旁簽署文件（圖庫照片）'),
 'seller-laptop-boxes':('Person at a table checking data on a laptop beside labelled shipping boxes (stock photo)', 'Persona en una mesa revisando datos en un portátil junto a cajas de envío etiquetadas (foto de archivo)', '有人在桌前用手提電腦查看數據，旁邊放着已貼標籤的運輸紙箱（圖庫照片）'),
 'parent-child-wooden-toys':('Woman and a girl playing with wooden toys at a table (stock photo)', 'Mujer y niña jugando con juguetes de madera en una mesa (foto de archivo)', '女士和女孩在桌上玩木製玩具（圖庫照片）'),
 'parent-laptop-baby':('Woman holding a baby while using a laptop at home (stock photo)', 'Mujer con un bebé en brazos usando un portátil en casa (foto de archivo)', '女士抱着嬰兒在家用手提電腦（圖庫照片）'),
 }
 SVC_PH={'spain-nif-vat':'tax-documents','eu-compliant-label-design':'desk-review','gpsr-eu-responsible-person':'meeting-table','mdr-eu-authorised-representative':'handshake-colleagues','reach-only-representative':'review-documents','uk-responsible-person':'team-laptop','turkey-authorised-representative':'planning-office','epr-packaging-spain':'packing-orders','weee':'warehouse-computer','batteries':'warehouse-checking','epr-europe':'team-meeting','cpnp-cosmetics':'parcel-documents','cpsr-cosmetic-safety-report':'accounting-office','eprel-energy-label':'laptops-documents','eudr':'planning-office','eudr-traceability-report':'review-documents'}
-POST_PH={'spain-packaging-register-rpp-2026-foreign-sellers-deadlines-2027':'seller-laptop-boxes','eu-toy-label-checklist-ce-mark-warnings-squishy-toys-ireland':'parent-child-wooden-toys','spain-gpsr-sweep-2026-childcare-gym-equipment-label-listing':'parent-laptop-baby','oss-10000-threshold-2027-stock-in-another-eu-country':'review-documents','spanish-nif-vs-vat-eori-oss':'accounting-office','how-foreign-company-gets-spanish-nif':'planning-office','spanish-nif-apostille-and-sworn-translation':'tax-documents','spanish-representative-nif-not-always-a-director':'handshake-colleagues','spain-consumer-authority-requirement-eu-responsible-person-listing':'laptops-documents','eu-3-euro-customs-duty-handling-fee-pre-sold-parcels-pallet-bulk-import':'packing-orders','spain-dgt-written-tax-consultation-non-eu-seller-representation':'meeting-table','marketplace-doc-request-eu-responsible-person-asin-model-test-report':'team-laptop','spain-packaging-registration-miteco-draft-vs-filed':'parcel-documents','battery-epr-built-in-batteries-spain':'clipboard-aisle','compliance-support-in-chinese-english-spanish':'talking-colleagues','do-i-need-eu-responsible-person-gpsr':'team-smiling','eu-customs-product-identifiers-ecommerce-gpsr-label-listing':'carton-clipboard','eu-product-liability-directive-2026-non-eu-sellers-responsible-person':'desk-review','eudr-dds-who-files-one-statement-many-shipments':'warehouse-pallets','gpsr-and-epr-one-provider':'conference-room','gpsr-marketplace-sweep-2026-listing-information':'laptop-files','gpsr-responsible-person-guide':'presenting-office','how-to-get-eu-compliance-quote':'colleagues-table','marketplace-representative-confirmation-rejected-entity-mismatch':'checking-forms','packaging-omnibus-authorised-representative-exemption':'desk-handshake','ppwr-packaging-label-delay-what-applies-now':'parcel-manager','spain-cosmetics-importer-declaration-aemps-cosmet2':'paperwork-desk','spain-packaging-declaration-2026-split-year-ppwr':'colleagues-desk','spain-packaging-epr-rea-power-of-attorney-bastanteo':'office-handshake','spanish-nif-translation-english-french-italian-no-sworn-translator':'files-together','spanish-nif-without-apostille-online-sellers':'project-table','weee-spain-authorised-representative-rii-aee':'warehouse-two'}
+POST_PH={'tiktok-shop-eu-responsible-person-contract-proof-21-december-2026':'signing-agreement-table','spain-packaging-register-rpp-2026-foreign-sellers-deadlines-2027':'seller-laptop-boxes','eu-toy-label-checklist-ce-mark-warnings-squishy-toys-ireland':'parent-child-wooden-toys','spain-gpsr-sweep-2026-childcare-gym-equipment-label-listing':'parent-laptop-baby','oss-10000-threshold-2027-stock-in-another-eu-country':'review-documents','spanish-nif-vs-vat-eori-oss':'accounting-office','how-foreign-company-gets-spanish-nif':'planning-office','spanish-nif-apostille-and-sworn-translation':'tax-documents','spanish-representative-nif-not-always-a-director':'handshake-colleagues','spain-consumer-authority-requirement-eu-responsible-person-listing':'laptops-documents','eu-3-euro-customs-duty-handling-fee-pre-sold-parcels-pallet-bulk-import':'packing-orders','spain-dgt-written-tax-consultation-non-eu-seller-representation':'meeting-table','marketplace-doc-request-eu-responsible-person-asin-model-test-report':'team-laptop','spain-packaging-registration-miteco-draft-vs-filed':'parcel-documents','battery-epr-built-in-batteries-spain':'clipboard-aisle','compliance-support-in-chinese-english-spanish':'talking-colleagues','do-i-need-eu-responsible-person-gpsr':'team-smiling','eu-customs-product-identifiers-ecommerce-gpsr-label-listing':'carton-clipboard','eu-product-liability-directive-2026-non-eu-sellers-responsible-person':'desk-review','eudr-dds-who-files-one-statement-many-shipments':'warehouse-pallets','gpsr-and-epr-one-provider':'conference-room','gpsr-marketplace-sweep-2026-listing-information':'laptop-files','gpsr-responsible-person-guide':'presenting-office','how-to-get-eu-compliance-quote':'colleagues-table','marketplace-representative-confirmation-rejected-entity-mismatch':'checking-forms','packaging-omnibus-authorised-representative-exemption':'desk-handshake','ppwr-packaging-label-delay-what-applies-now':'parcel-manager','spain-cosmetics-importer-declaration-aemps-cosmet2':'paperwork-desk','spain-packaging-declaration-2026-split-year-ppwr':'colleagues-desk','spain-packaging-epr-rea-power-of-attorney-bastanteo':'office-handshake','spanish-nif-translation-english-french-italian-no-sworn-translator':'files-together','spanish-nif-without-apostille-online-sellers':'project-table','weee-spain-authorised-representative-rii-aee':'warehouse-two'}
 def ph_alt(name,lang): return PH[name][{'en':0,'es':1,'zh':2}[lang]]
 def ph_img(name,lang,cls='',eager=False):
   ld='' if eager else ' loading="lazy"'
