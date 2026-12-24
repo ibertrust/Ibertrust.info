@@ -4232,7 +4232,7 @@ for lang in ['en','es','zh']:
   home=f"""<div class="hero hero-split"><div class="wrap"><div class="hero-text"><p class="eyebrow">{t['tag']}</p><h1>{t['h1']}</h1><p>{t['lead']}</p>
 <p><a class="btn" href="{p}/quote.html">{t['quote']}</a> <a class="btn alt" href="{p}/contact.html">{t['contact']}</a></p>
 <p class="hero-core"><a href="#tax">{t['tax_block']}</a> <a href="#product">{t['prod_block']}</a></p></div>
-<figure class="hero-photo"><video class="hero-video" autoplay muted loop playsinline controls preload="metadata" poster="/assets/ibertrust-intro-poster.jpg?v=3" aria-label="{HERO_VIDEO_ARIA[lang]}"><source src="/assets/ibertrust-intro.mp4?v=3" type="video/mp4"></video></figure>
+<figure class="hero-photo"><video class="hero-video" autoplay muted loop playsinline controls preload="metadata" poster="/assets/ibertrust-intro-poster.jpg?v=4" aria-label="{HERO_VIDEO_ARIA[lang]}"><source src="/assets/ibertrust-intro.mp4?v=4" type="video/mp4"></video></figure>
 </div></div>
 {band}
 <section id="overview"><div class="wrap">{gcards}</div></section>
