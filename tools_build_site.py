@@ -27,13 +27,13 @@ S=[ # slug, EN title, EN short, EN body bullets, ES title, ES short, ES bullets
  ['Registration in the Spanish producer register for packaging','Authorised representative for producers not established in Spain','Joining a collective EPR scheme (SCRAP)','Periodic packaging declarations','Guidance on labelling and PPWR changes'],
  'EPR de envases en España (RD 1055/2022)','Registro de productores y representación autorizada para envases puestos en el mercado español.',
  ['Inscripción en el registro de productores de envases','Representante autorizado para productores no establecidos en España','Adhesión a un sistema colectivo (SCRAP)','Declaraciones periódicas de envases','Orientación sobre etiquetado y el nuevo PPWR']),
-('weee','WEEE / Electrical & Electronic Equipment EPR','Registration, authorised representation and reporting for electrical and electronic equipment.',
+('weee','Spain WEEE / Electrical & Electronic Equipment EPR','Registration, authorised representation and reporting for electrical and electronic equipment.',
  ['Producer registration (RII-AEE in Spain)','Authorised representative for non-established producers','Collective scheme membership and reporting','Marking and labelling guidance'],
- 'RAEE / EPR de aparatos eléctricos y electrónicos','Registro, representación autorizada y declaraciones para aparatos eléctricos y electrónicos.',
+ 'RAEE en España / EPR de aparatos eléctricos y electrónicos','Registro, representación autorizada y declaraciones para aparatos eléctricos y electrónicos.',
  ['Inscripción de productor (RII-AEE)','Representante autorizado para productores no establecidos','Adhesión a sistema colectivo y declaraciones','Orientación sobre marcado y etiquetado']),
-('batteries','Batteries EPR (Regulation (EU) 2023/1542)','Producer obligations for batteries placed on the EU and Spanish market.',
+('batteries','Spain Batteries EPR (Regulation (EU) 2023/1542)','Producer obligations for batteries placed on the EU and Spanish market.',
  ['Producer registration for batteries','Authorised representative for non-established producers','Take-back scheme membership and reporting','Labelling and documentation guidance'],
- 'EPR de pilas y baterías (Reglamento (UE) 2023/1542)','Obligaciones de productor para pilas y baterías en la UE y en España.',
+ 'EPR de pilas y baterías en España (Reglamento (UE) 2023/1542)','Obligaciones de productor para pilas y baterías en la UE y en España.',
  ['Registro de productor de pilas y baterías','Representante autorizado','Adhesión a sistema de recogida y declaraciones','Orientación sobre etiquetado y documentación']),
 ('cpnp-cosmetics','Cosmetics Responsible Person & CPNP','Responsible Person services and CPNP notification for cosmetic products (Regulation (EC) 1223/2009).',
  ['EU Responsible Person for cosmetics','CPNP notification','Product Information File (PIF) custody and review','Label review'],
@@ -74,9 +74,9 @@ ZH_S={ # slug: (title, short, bullets)
  ['通過書面委託指定授權代表','提供用於標籤和文件的土耳其名稱和地址','作為土耳其市場監管機構的對接聯絡人','確保符合性聲明和技術文件可隨時提供']),
 'epr-packaging-spain':('西班牙包裝 EPR（皇家法令 1055/2022）','為投放西班牙市場的包裝辦理生產者註冊，並擔任授權代表。',
  ['在西班牙包裝生產者登記系統完成註冊','為未在西班牙設立實體的生產者擔任授權代表','協助加入集體 EPR 回收體系（SCRAP）','定期申報包裝數據','解讀包裝標識要求及歐盟新包裝法規（PPWR）變化']),
-'weee':('WEEE / 電子電氣設備 EPR','為電子電氣設備辦理生產者註冊、授權代表和申報。',
+'weee':('西班牙 WEEE / 電子電氣設備 EPR','為電子電氣設備辦理生產者註冊、授權代表和申報。',
  ['生產者註冊（西班牙 RII-AEE 登記）','為未在當地設立實體的生產者擔任授權代表','加入集體回收體系並按期申報','產品標識與標籤指導']),
-'batteries':('電池 EPR（法規（EU）2023/1542）','協助履行電池投放歐盟及西班牙市場的生產者義務。',
+'batteries':('西班牙電池 EPR（法規（EU）2023/1542）','協助履行電池投放歐盟及西班牙市場的生產者義務。',
  ['電池生產者註冊','為未在當地設立實體的生產者擔任授權代表','加入回收體系並按期申報','標籤和文件要求指導']),
 'cpnp-cosmetics':('化妝品歐盟負責人與 CPNP 通報','依據化妝品法規（EC）1223/2009，提供歐盟負責人服務和 CPNP 通報。',
  ['擔任化妝品歐盟負責人','CPNP 通報','產品信息檔案（PIF）的保管與審核','標籤審核']),
@@ -270,7 +270,7 @@ import faq_groups as _faqg
 CSS+=_faqg.FAQ_CSS
 
 CSS+="""
-.hero-split .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}.hero-photo{margin:0}.hero-photo img{width:100%;aspect-ratio:3/2;height:auto;object-fit:cover;border-radius:16px;display:block;box-shadow:0 18px 40px rgba(0,0,0,.28);border:3px solid rgba(255,255,255,.22);background:#1c4d86}
+.hero-split .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}.hero-photo{margin:0}.hero-photo img{width:100%;aspect-ratio:3/2;height:auto;object-fit:cover;border-radius:16px;display:block;box-shadow:0 18px 40px rgba(0,0,0,.28);border:3px solid rgba(255,255,255,.22);background:#1c4d86}.hero-video{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:16px;display:block;box-shadow:0 18px 40px rgba(0,0,0,.28);border:3px solid rgba(255,255,255,.22);background:#0b2545}.svc-group{margin:0 0 32px}.svc-group:last-child{margin-bottom:0}.svc-group-head{display:flex;align-items:center;gap:12px;margin:0 0 16px;padding-bottom:10px;border-bottom:2px solid #e5e9f0}.svc-group-head h3{margin:0;font-size:21px;line-height:1.25;color:#0b2545}.svc-group-head .gbadge{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:10px;background:#e8f1fa;color:#0b5cad;flex:0 0 34px}.svc-group-head .gbadge svg{width:20px;height:20px}
 .hero-ico{display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:14px;background:rgba(255,255,255,.16);color:#fff;margin:0 0 14px}.hero-ico svg{width:28px;height:28px}
 .expband{padding:44px 0 40px;background:#fff;border-bottom:1px solid #e5e9f0}.expband h2,.about-xcards+h2{margin:0 0 18px}.xcards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:0 0 6px}.xcard{border-radius:14px;padding:20px 18px 18px;border:1px solid transparent;display:flex;flex-direction:column;gap:6px}.xcard .xi{width:44px;height:44px;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;background:#fff;box-shadow:0 2px 8px rgba(11,37,69,.1);margin-bottom:6px}.xcard b{display:block;font-size:38px;line-height:1.1;letter-spacing:-.02em;color:#0b2545}.xcard b small{font-size:15px;font-weight:600;letter-spacing:0;margin:0 6px 0 0}.xcard b small:last-child:not(:first-child){margin:0 0 0 6px}.xcard .xt{font-size:14px;line-height:1.45;color:#33414f}
 .x1{background:#e8f1fa;border-color:#cfe2f5}.x1 .xi{color:#0b5cad}.x2{background:#e6f6f1;border-color:#c5e8dd}.x2 .xi{color:#0f8a6a}.x3{background:#fff4e0;border-color:#f6ddb0}.x3 .xi{color:#c77a00}.x4{background:#efeafb;border-color:#dcd2f4}.x4 .xi{color:#6a45c9}
@@ -3967,15 +3967,45 @@ def xcards_html(lang):
 def exp_band(lang,p):
   x=XT[lang]
   return f'<section class="expband"><div class="wrap"><h2>{x["h"]}</h2>{xcards_html(lang)}<p class="stats-more"><a href="{p}/about.html">{T[lang]["more_about"]}</a></p></div></section>'
+SVC_GROUPS=[
+  ('ar-label',
+   {'en':'Authorised Representatives & Label Compliance','es':'Representantes Autorizados y Etiquetado','zh':'授權代表與合規標籤'},
+   'gpsr-eu-responsible-person',
+   ['eu-compliant-label-design','gpsr-eu-responsible-person','mdr-eu-authorised-representative','reach-only-representative','uk-responsible-person','turkey-authorised-representative']),
+  ('epr',
+   {'en':'European EPR Registrations','es':'Registro EPR en Europa','zh':'歐洲各國 EPR 登記'},
+   'epr-europe',
+   ['epr-packaging-spain','weee','batteries','epr-belgium','epr-sweden','epr-ireland','epr-europe']),
+  ('product-specific',
+   {'en':'Cosmetics & Product-Specific Compliance','es':'Cosméticos y Cumplimiento Sectorial','zh':'化妝品與專項合規'},
+   'cpnp-cosmetics',
+   ['cpnp-cosmetics','cpsr-cosmetic-safety-report','eprel-energy-label','eudr','eudr-traceability-report']),
+]
+TAX_GROUP_TITLE={'en':'Spanish Tax & Company Registrations','es':'Fiscalidad y Registros en España','zh':'西班牙稅務登記'}
+HERO_VIDEO_ARIA={
+  'en':'IberTrust Global S.L. — EU Product Compliance and Spanish Tax Advisory overview video',
+  'es':'IberTrust Global S.L. — Vídeo de presentación de cumplimiento de producto en la UE y fiscalidad en España',
+  'zh':'IberTrust Global S.L. — 歐盟產品合規及西班牙稅務服務介紹影片',
+}
 def pillars_html(lang,p,photos=False):
   t=T[lang]
+  smap={s[0]:s for s in S}
+  grouped_slugs=[sl for _,_,_,sls in SVC_GROUPS for sl in sls]
+  missing=[s[0] for s in S if s[0]!='spain-nif-vat' and s[0] not in grouped_slugs]
+  assert not missing, f"Unassigned services in SVC_GROUPS: {missing}"
+  prod_groups=[]
+  for gid,gtitle,gicon,slugs in SVC_GROUPS:
+    cards=''.join(
+      f'<a class="scard" href="{p}/services/{sl}.html">{ICONS.get(sl,ICONS["prod"])}<h3>{L(smap[sl],lang)[0]}</h3><p>{L(smap[sl],lang)[1]}</p></a>'
+      for sl in slugs if sl in smap
+    )
+    prod_groups.append(f'<div class="svc-group" id="group-{gid}"><div class="svc-group-head"><span class="gbadge">{ICONS.get(gicon,ICONS["prod"])}</span><h3>{gtitle[lang]}</h3></div><div class="scards">{cards}</div></div>')
   tax_cards=''.join(f'<a class="scard" href="{p}/services/spain-nif-vat.html#{k}">{ICONS[k]}<h3>{ti}</h3><p>{bl}</p></a>' for k,ti,bl in TAX_ITEMS[lang])
-  prod_cards=''.join(f'<a class="scard" href="{p}/services/{s[0]}.html">{ICONS.get(s[0],ICONS["prod"])}<h3>{L(s,lang)[0]}</h3><p>{L(s,lang)[1]}</p></a>' for s in S if s[0]!='spain-nif-vat')
   tax_img=ph_img('tax-documents',lang,'pillar-visual') if photos else ''
   prod_img=ph_img('parcel-documents',lang,'pillar-visual') if photos else ''
   return (
-    f'<div class="pillar" id="tax">{tax_img}<div class="pillar-head"><div class="mark">{ICONS["tax"]}</div><div><h2>{t["tax_block"]}</h2><p>{t["tax_blurb"]}</p></div></div><div class="scards">{tax_cards}</div></div>'
-    f'<div class="pillar" id="product">{prod_img}<div class="pillar-head"><div class="mark">{ICONS["prod"]}</div><div><h2>{t["prod_block"]}</h2><p>{t["prod_blurb"]}</p></div></div><div class="scards">{prod_cards}</div></div>'
+    f'<div class="pillar" id="product">{prod_img}<div class="pillar-head"><div class="mark">{ICONS["prod"]}</div><div><h2>{t["prod_block"]}</h2><p>{t["prod_blurb"]}</p></div></div>{"".join(prod_groups)}</div>'
+    f'<div class="pillar" id="tax">{tax_img}<div class="pillar-head"><div class="mark">{ICONS["tax"]}</div><div><h2>{TAX_GROUP_TITLE[lang]}</h2><p>{t["tax_blurb"]}</p></div></div><div class="scards">{tax_cards}</div></div>'
   )
 def home_entries_html(lang,p):
   t=T[lang]
@@ -4011,10 +4041,10 @@ for lang in ['en','es','zh']:
   home=f"""<div class="hero hero-split"><div class="wrap"><div class="hero-text"><p class="eyebrow">{t['tag']}</p><h1>{t['h1']}</h1><p>{t['lead']}</p>
 <p><a class="btn" href="{p}/quote.html">{t['quote']}</a> <a class="btn alt" href="{p}/contact.html">{t['contact']}</a></p>
 <p class="hero-core"><a href="#tax">{t['tax_block']}</a> <a href="#product">{t['prod_block']}</a></p></div>
-<figure class="hero-photo">{ph_img('handshake-table',lang,eager=True)}</figure>
+<figure class="hero-photo"><video class="hero-video" autoplay muted loop playsinline controls preload="metadata" poster="/assets/ibertrust-intro-poster.jpg" aria-label="{HERO_VIDEO_ARIA[lang]}"><source src="/assets/ibertrust-intro.mp4" type="video/mp4"></video></figure>
 </div></div>
 {band}
-<section id="overview"><div class="wrap">{entries}</div></section>
+<section id="overview"><div class="wrap">{gcards}</div></section>
 <section class="muted"><div class="wrap">{flow}</div></section>{cta}"""
   urls.append(page(lang,'',t['home_title'],t.get('home_desc',t['lead']),home,[faqld]))
   urls.append(page(lang,'services/',t['services']+' | IberTrust Global',SVC_DESC[lang],f'<section><div class="wrap"><h1>{t["services"]}</h1><p>{t["svc_intro"]}</p>{pillars_html(lang,p,photos=True)}</div></section>{cta}'))
