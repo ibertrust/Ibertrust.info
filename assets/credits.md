@@ -45,6 +45,7 @@ All files are stored as WebP (1200 × 800, 90 KB or smaller) in `assets/photos/`
 | `signing-agreement-table.webp` | 7641842 | Alena Darmel | https://www.pexels.com/photo/7641842/ |
 | `coffee-harvest.webp` | 7125419 | Michael Burrows | https://www.pexels.com/photo/7125419/ |
 | `reading-cosmetic-label.webp` | 5709637 | Sam Lion | https://www.pexels.com/photo/5709637/ |
+| `pack-orders-team.webp` | 7289732 | Kampus Production | https://www.pexels.com/photo/7289732/ |
 
 Images carry no on-page captions. Alt text describes the scene (for example colleagues at a meeting table, or a warehouse worker checking parcels) and marks it as a stock photo; it never presents the picture as IberTrust staff, premises or clients. Photos were cropped to 3:2 and compressed.
 
