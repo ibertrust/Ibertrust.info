@@ -47,3 +47,7 @@ All files are stored as WebP (1200 × 800, 90 KB or smaller) in `assets/photos/`
 | `reading-cosmetic-label.webp` | 5709637 | Sam Lion | https://www.pexels.com/photo/5709637/ |
 
 Images carry no on-page captions. Alt text describes the scene (for example colleagues at a meeting table, or a warehouse worker checking parcels) and marks it as a stock photo; it never presents the picture as IberTrust staff, premises or clients. Photos were cropped to 3:2 and compressed.
+
+## Homepage brand video
+
+`ibertrust-intro.mp4` (v2, 24 Dec 2026) is made from three Pexels photographs already listed above, used under the Pexels License: shot 1 `team-smiling.webp` (3184338, fauxels), shot 2 `tax-documents.webp` (6964107, Mikhail Nilov), shot 3 `packing-orders.webp` (7857553, Kampus Production). The end card uses the IberTrust logo.
