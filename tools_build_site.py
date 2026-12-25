@@ -378,8 +378,8 @@ def page(lang,path,title,desc,body,extra_ld=None):
        f'<li class="lab">{prodn}</li><li><a href="{p}/services/#product">{prodn}</a></li>'
        f'<li><a href="{p}/services/">{t["all"]}</a></li></ul></li>'
        + ''.join(f'<li><a href="{p}/{h}">{n}</a></li>' for h,n in [('about.html',t['about']),('faq.html',t['faq']),('blog/',t['blog']),('contact.html',t['contact'])]))
-  ft_tax=''.join(f'<a href="{p}/services/{s[0]}.html">{L(s,lang)[0]}</a><br>' for s in S if s[0]=='spain-nif-vat')
-  ft_prod=''.join(f'<a href="{p}/services/{s[0]}.html">{L(s,lang)[0]}</a><br>' for s in S if s[0]!='spain-nif-vat')
+  ft_tax=''.join(f'<a href="{p}/services/{s[0]}.html">{L(s,lang)[0]}</a><br>' for s in S if s[0] in ('spain-nif-vat','spain-company-formation'))
+  ft_prod=''.join(f'<a href="{p}/services/{s[0]}.html">{L(s,lang)[0]}</a><br>' for s in S if s[0] not in ('spain-nif-vat','spain-company-formation'))
   html=f"""<!doctype html><html lang="{HL[lang]}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title}</title><meta name="description" content="{desc}"><link rel="canonical" href="{me}">
 <link rel="alternate" hreflang="en" href="{alt_en}"><link rel="alternate" hreflang="es" href="{alt_es}"><link rel="alternate" hreflang="zh-HK" href="{alt_zh}"><link rel="alternate" hreflang="x-default" href="{alt_en}">
@@ -3607,12 +3607,40 @@ _upd('eu-compliant-label-design',('eu-compliant-label-design','EU Compliant Labe
  'Diseño de etiquetas conformes en la UE','Tener una Persona Responsable en la UE no hace que su producto sea conforme: la etiqueta es lo que la mayoría de vendedores pasa por alto. Preparamos etiquetas conformes a las normas de la UE, con entrega en 2 días laborables.',
  ['Tener una Persona Responsable en la UE no hace por sí solo que el producto sea conforme; la etiqueta es lo que la mayoría de vendedores pasa por alto','La información de la etiqueta es la que la normativa exige que figure en el propio producto, donde cualquiera que lo tenga puede comprobarla','En productos eléctricos y artículos para niños, una etiqueta genérica por categoría: desde 30 € por categoría, 45 € si es compleja, sin superar 60 €','La cosmética se tarifa por producto: 30 € si es sencilla, 45 € si es compleja, sin superar 60 €','Entrega en 2 días laborables, con recomendaciones específicas para los distintos productos de la misma categoría','Solicite presupuesto o escriba a contact@ibertrust.info']))
 
+
+# ---- Spain company formation (S.L.) for foreign companies (2026-12-25). No prices on the website: tailored quote. ----
+_upd('spain-company-formation',('spain-company-formation',
+ 'Spain Company Formation (S.L.) for Foreign Companies',
+ 'Company formation in Spain for foreign companies and non-resident founders who want a Spanish subsidiary or a Spanish limited company (Sociedad Limitada, S.L.). Tailored quote.',
+ ['Company name clearance for the new Spanish S.L.',
+  'Coordination of the preliminary NIF or NIE needed for the shareholders and directors',
+  'Coordination of the notarial deed and the registration in the Commercial Registry',
+  'Company tax number (NIF) and tax start-up registration',
+  'VAT and EORI registration after incorporation, where included in the agreed scope',
+  'Optional connection to a Spanish registered address and to ongoing accounting and tax filings'],
+ 'Constitución de Empresas en España (S.L.) para Empresas Extranjeras',
+ 'Constitución de empresas en España para empresas extranjeras y fundadores no residentes que quieren una filial o una sociedad limitada (S.L.) española. Presupuesto a medida.',
+ ['Reserva de la denominación social de la nueva S.L. española',
+  'Coordinación del NIF o NIE previo de socios y administradores',
+  'Coordinación de la escritura notarial y de la inscripción en el Registro Mercantil',
+  'NIF de la sociedad y alta censal',
+  'Alta en IVA y EORI después de la constitución, cuando esté incluido en el alcance acordado',
+  'Conexión opcional con un domicilio social en España y con la contabilidad y las declaraciones posteriores'],
+))
+ZH_S['spain-company-formation']=('西班牙公司註冊（S.L.）— 外資企業落地西班牙','協助外資企業及非居民創辦人在西班牙設立子公司或西班牙有限公司（Sociedad Limitada, S.L.）。按案報價。',
+ ['為新設西班牙 S.L. 辦理公司名稱核准',
+  '協調股東及董事所需的前置 NIF 或 NIE',
+  '對接公證及商業登記',
+  '辦理公司稅號（NIF）及稅務開業登記',
+  '公司成立後辦理增值稅（VAT）及 EORI 登記（如屬約定範圍）',
+  '可選擇銜接西班牙註冊地址，以及成立後的會計和稅務申報'])
+
 # ---- Country EPR pages: Belgium, Sweden, Ireland (2026-12-24) ----
 _upd('epr-belgium',('epr-belgium', 'Belgium EPR Registration', 'Producer registration, authorised representation and periodic declarations for packaging, WEEE and batteries placed on the Belgian market, for sellers not established in Belgium.', ['Check which EPR streams apply to your products in Belgium (packaging, WEEE, batteries)', 'Producer registration for packaging, electrical and electronic equipment and batteries in Belgium', 'Authorised representative in Belgium for producers not established there', 'Joining the producer responsibility organisation (PRO) or compliance scheme for each stream', 'Periodic declarations of the quantities placed on the market', 'One point of contact for your registrations in Belgium and other EU countries'], 'EPR en Bélgica', 'Registro de productor, representación autorizada y declaraciones periódicas de envases, RAEE y pilas puestos en el mercado de Bélgica, para vendedores no establecidos en Bélgica.', ['Análisis de qué flujos EPR se aplican a sus productos en Bélgica (envases, RAEE, pilas)', 'Inscripción de productor de envases, aparatos eléctricos y electrónicos y pilas en Bélgica', 'Representante autorizado en Bélgica para productores no establecidos allí', 'Adhesión al sistema colectivo o entidad de responsabilidad ampliada (PRO) de cada flujo', 'Declaraciones periódicas de las cantidades puestas en el mercado', 'Un único interlocutor para sus registros en Bélgica y en otros países de la UE']))
 _upd('epr-sweden',('epr-sweden', 'Sweden EPR Registration', 'Producer registration, authorised representation and periodic declarations for packaging, WEEE and batteries placed on the Sweden market, for sellers not established in Sweden.', ['Check which EPR streams apply to your products in Sweden (packaging, WEEE, batteries)', 'Producer registration for packaging, electrical and electronic equipment and batteries in Sweden', 'Authorised representative in Sweden for producers not established there', 'Joining the producer responsibility organisation (PRO) or compliance scheme for each stream', 'Periodic declarations of the quantities placed on the market', 'One point of contact for your registrations in Sweden and other EU countries'], 'EPR en Suecia', 'Registro de productor, representación autorizada y declaraciones periódicas de envases, RAEE y pilas puestos en el mercado de Suecia, para vendedores no establecidos en Suecia.', ['Análisis de qué flujos EPR se aplican a sus productos en Suecia (envases, RAEE, pilas)', 'Inscripción de productor de envases, aparatos eléctricos y electrónicos y pilas en Suecia', 'Representante autorizado en Suecia para productores no establecidos allí', 'Adhesión al sistema colectivo o entidad de responsabilidad ampliada (PRO) de cada flujo', 'Declaraciones periódicas de las cantidades puestas en el mercado', 'Un único interlocutor para sus registros en Suecia y en otros países de la UE']))
 _upd('epr-ireland',('epr-ireland', 'Ireland EPR Registration', 'Producer registration, authorised representation and periodic declarations for packaging, WEEE and batteries placed on the Ireland market, for sellers not established in Ireland.', ['Check which EPR streams apply to your products in Ireland (packaging, WEEE, batteries)', 'Producer registration for packaging, electrical and electronic equipment and batteries in Ireland', 'Authorised representative in Ireland for producers not established there', 'Joining the producer responsibility organisation (PRO) or compliance scheme for each stream', 'Periodic declarations of the quantities placed on the market', 'One point of contact for your registrations in Ireland and other EU countries'], 'EPR en Irlanda', 'Registro de productor, representación autorizada y declaraciones periódicas de envases, RAEE y pilas puestos en el mercado de Irlanda, para vendedores no establecidos en Irlanda.', ['Análisis de qué flujos EPR se aplican a sus productos en Irlanda (envases, RAEE, pilas)', 'Inscripción de productor de envases, aparatos eléctricos y electrónicos y pilas en Irlanda', 'Representante autorizado en Irlanda para productores no establecidos allí', 'Adhesión al sistema colectivo o entidad de responsabilidad ampliada (PRO) de cada flujo', 'Declaraciones periódicas de las cantidades puestas en el mercado', 'Un único interlocutor para sus registros en Irlanda y en otros países de la UE']))
 
-_ORDER=['spain-nif-vat','eu-compliant-label-design','gpsr-eu-responsible-person','mdr-eu-authorised-representative','reach-only-representative','uk-responsible-person','turkey-authorised-representative','epr-packaging-spain','weee','batteries','epr-europe','epr-belgium','epr-sweden','epr-ireland','cpnp-cosmetics','cpsr-cosmetic-safety-report','eprel-energy-label','eudr','eudr-traceability-report']
+_ORDER=['spain-nif-vat','spain-company-formation','eu-compliant-label-design','gpsr-eu-responsible-person','mdr-eu-authorised-representative','reach-only-representative','uk-responsible-person','turkey-authorised-representative','epr-packaging-spain','weee','batteries','epr-europe','epr-belgium','epr-sweden','epr-ireland','cpnp-cosmetics','cpsr-cosmetic-safety-report','eprel-energy-label','eudr','eudr-traceability-report']
 S.sort(key=lambda s:_ORDER.index(s[0]))
 ZH_S.update({
 'eu-compliant-label-design':('合規標籤設計','有歐盟負責人，並不等于產品已經合規。最常被忽略的是標籤。我們按適用的歐盟規則準備合規標籤，2 個工作日交付。',
@@ -3734,7 +3762,8 @@ REL={ # slug: (related services, related blog posts)
 'eprel-energy-label':(['weee','batteries','gpsr-eu-responsible-person'],['how-to-get-eu-compliance-quote']),
 'eudr':(['eudr-traceability-report'],['eudr-30-december-2026-final-two-week-check-information-system-repositories','eudr-dds-who-files-one-statement-many-shipments','how-to-get-eu-compliance-quote']),
 'eudr-traceability-report':(['eudr'],['eudr-30-december-2026-final-two-week-check-information-system-repositories','eudr-dds-who-files-one-statement-many-shipments','how-to-get-eu-compliance-quote']),
-'spain-nif-vat':(['epr-packaging-spain','epr-europe'],['oss-10000-threshold-2027-stock-in-another-eu-country','how-foreign-company-gets-spanish-nif','spanish-nif-vs-vat-eori-oss','spanish-representative-nif-not-always-a-director','spanish-nif-apostille-and-sworn-translation','spain-dgt-written-tax-consultation-non-eu-seller-representation','spanish-nif-without-apostille-online-sellers','spanish-nif-translation-english-french-italian-no-sworn-translator']),
+'spain-company-formation':(['spain-nif-vat','epr-packaging-spain'],[]),
+'spain-nif-vat':(['spain-company-formation','epr-packaging-spain','epr-europe'],['oss-10000-threshold-2027-stock-in-another-eu-country','how-foreign-company-gets-spanish-nif','spanish-nif-vs-vat-eori-oss','spanish-representative-nif-not-always-a-director','spanish-nif-apostille-and-sworn-translation','spain-dgt-written-tax-consultation-non-eu-seller-representation','spanish-nif-without-apostille-online-sellers','spanish-nif-translation-english-french-italian-no-sworn-translator']),
 }
 ZH_S["epr-belgium"]=('比利時 EPR 註冊', '為投放比利時市場的包裝、WEEE 和電池辦理生產者註冊、授權代表和定期申報，適合未在比利時設立實體的賣家。', ['判斷您的產品在比利時適用哪些 EPR 類別（包裝、WEEE、電池）', '在比利時完成包裝、電子電氣設備和電池的生產者註冊', '為未在比利時設立實體的生產者擔任比利時授權代表', '按類別加入當地生產者責任組織（PRO）/ 回收體系', '定期申報投放市場的數量', '比利時及其他歐盟國家的註冊，一個窗口統一對接'])
 ZH_S["epr-sweden"]=('瑞典 EPR 註冊', '為投放瑞典市場的包裝、WEEE 和電池辦理生產者註冊、授權代表和定期申報，適合未在瑞典設立實體的賣家。', ['判斷您的產品在瑞典適用哪些 EPR 類別（包裝、WEEE、電池）', '在瑞典完成包裝、電子電氣設備和電池的生產者註冊', '為未在瑞典設立實體的生產者擔任瑞典授權代表', '按類別加入當地生產者責任組織（PRO）/ 回收體系', '定期申報投放市場的數量', '瑞典及其他歐盟國家的註冊，一個窗口統一對接'])
@@ -3767,6 +3796,39 @@ WHAT.update({
  'es':'Irlanda aplica la responsabilidad ampliada del productor (EPR) a los envases, los aparatos eléctricos y electrónicos (RAEE) y las pilas puestos en su mercado. Los productores establecidos fuera de Irlanda generalmente necesitan un representante autorizado establecido en Irlanda, y cada flujo se registra por separado. Nos encargamos del registro, del representante autorizado cuando sea necesario, de la adhesión al sistema colectivo y de las declaraciones periódicas, y le indicamos los datos de registro que debe usar en etiquetas y anuncios.',
  'zh':'愛爾蘭對投放其市場的包裝、電子電氣設備（WEEE）和電池實行生產者延伸責任（EPR）。在愛爾蘭以外設立的生產者，一般需要指定設在愛爾蘭的授權代表，三類分別註冊。我們負責註冊、在需要時擔任授權代表、加入回收體系和定期申報，並告訴您標籤和 listing 上應使用的註冊資料。'},
 })
+
+DET.update({
+'spain-company-formation':{
+ 'en':('Foreign companies and non-resident founders who want to set up a subsidiary or a limited company (Sociedad Limitada, S.L.) in Spain.',
+  ['Basic details of the parent company','Basic details of the directors and shareholders','Authorisation or signature on the documents we prepare'],
+  ['Directors or shareholders who do not yet have a Spanish NIE or NIF','Uncertainty about which formation scope fits the company','Need to connect VAT, EORI, a registered address or later tax filings after incorporation']),
+ 'es':('Empresas extranjeras y fundadores no residentes que quieren constituir una filial o una sociedad limitada (S.L.) en España.',
+  ['Datos básicos de la sociedad matriz','Datos básicos de los administradores y socios','Autorización o firma de los documentos que preparamos'],
+  ['Administradores o socios que aún no tienen NIE o NIF español','Duda sobre qué alcance de constitución encaja con la empresa','Necesidad de enlazar el IVA, el EORI, un domicilio social o las declaraciones posteriores tras la constitución']),
+ 'zh':('適用於想在西班牙設立子公司或有限公司（Sociedad Limitada, S.L.）的外資企業及非居民創辦人。',
+  ['母公司的基礎資料','董事及股東的基礎資料','配合授權，或在我們準備的文件上簽字'],
+  ['董事或股東尚未持有西班牙 NIE 或 NIF','不確定哪一種設立範圍適合公司','成立後需要銜接增值稅、EORI、註冊地址或後續稅務申報']),
+},
+})
+WHAT.update({
+'spain-company-formation':{
+ 'en':'A Spanish limited company (Sociedad Limitada, S.L.) is the usual form for a foreign company that wants its own subsidiary in Spain. IberTrust Global S.L. handles the formation for foreign companies and non-resident founders and delivers the registered company, its company tax number and the tax start-up registration.',
+ 'es':'La sociedad limitada (S.L.) es la forma habitual para una empresa extranjera que quiere su propia filial en España. IberTrust Global S.L. se encarga de la constitución para empresas extranjeras y fundadores no residentes, y entrega la sociedad inscrita, su NIF y el alta censal.',
+ 'zh':'西班牙有限公司（Sociedad Limitada, S.L.）是外資企業在西班牙設立子公司的常用形式。IberTrust Global S.L. 為外資企業及非居民創辦人辦理設立，並交付已登記的公司、公司稅號及稅務開業登記。',
+},
+})
+SPROC.update({
+'spain-company-formation':{
+ 'en':['Tell us that you want a Spanish S.L., and whether the directors or shareholders already have a Spanish NIE or NIF','We confirm the scope, basic formation or turnkey formation, and send a tailored quote','You provide the basic details of the parent company and of the directors, and authorise or sign the documents we prepare','We coordinate the formation and deliver the registered company, the company NIF and the tax start-up registration','Where included or requested, we complete VAT and EORI registration after incorporation, and can connect a Spanish registered address and ongoing accounting and tax filings'],
+ 'es':['Cuéntenos que quiere una S.L. española y si los administradores o socios ya tienen NIE o NIF español','Confirmamos el alcance, constitución básica o constitución integral, y le enviamos un presupuesto a medida','Nos facilita los datos básicos de la sociedad matriz y de los administradores, y autoriza o firma los documentos que preparamos','Coordinamos la constitución y le entregamos la sociedad inscrita, el NIF de la sociedad y el alta censal','Cuando esté incluido o lo solicite, tramitamos el alta en IVA y EORI después de la constitución, y podemos enlazar un domicilio social en España y la contabilidad y las declaraciones posteriores'],
+ 'zh':['告訴我們您希望設立西班牙 S.L.，以及董事或股東是否已有西班牙 NIE 或 NIF','我們確認範圍（基礎設立或全包設立），並發出按案報價','您提供母公司及董事的基礎資料，並配合授權或在我們準備的文件上簽字','我們協調設立，並交付已登記的公司、公司稅號及稅務開業登記','如屬約定範圍或您有需要，我們在公司成立後辦理增值稅及 EORI 登記，並可銜接西班牙註冊地址以及後續會計和稅務申報'],
+},
+})
+SL_FORM_EXTRA={
+'en':'<h2>Two scopes</h2><div class="grid"><div class="card"><h3>Basic formation</h3><p>For shareholders and directors who already have a Spanish NIE or NIF. We deliver the name clearance, the notarial and Commercial Registry coordination, the company tax number (NIF) and the tax start-up registration.</p></div><div class="card"><h3>Turnkey formation</h3><p>Includes arranging the NIE for one director or shareholder, the NIF of one foreign parent company, the full S.L. formation, and VAT and EORI registration after incorporation.</p></div></div><h2>Fees</h2><p>Tailored quote. <a href="__P__/quote.html?service=spain-company-formation">Request a quote</a>. Third-party notary, commercial registry, name clearance, sworn translation, apostille and registered-address fees are charged at cost on the original invoice.</p>',
+'es':'<h2>Dos alcances</h2><div class="grid"><div class="card"><h3>Constitución básica</h3><p>Para socios y administradores que ya tienen NIE o NIF español. Entregamos la reserva de denominación, la coordinación notarial y del Registro Mercantil, el NIF de la sociedad y el alta censal.</p></div><div class="card"><h3>Constitución integral</h3><p>Incluye la gestión del NIE de un administrador o socio, el NIF de una sociedad matriz extranjera, la constitución completa de la S.L. y el alta en IVA y EORI después de la constitución.</p></div></div><h2>Honorarios</h2><p>Presupuesto a medida. <a href="__P__/quote.html?service=spain-company-formation">Solicitar presupuesto</a>. Los gastos de terceros de notaría, Registro Mercantil, reserva de denominación, traducción jurada, apostilla y domicilio social se cobran al coste, según la factura original.</p>',
+'zh':'<h2>兩種合作範圍</h2><div class="grid"><div class="card"><h3>基礎設立</h3><p>適用於股東及董事已持有西班牙 NIE 或 NIF 的情況。我們交付名稱核准、公證及商業登記對接、公司稅號（NIF）及稅務開業登記。</p></div><div class="card"><h3>全包設立</h3><p>包括為 1 名董事或股東代辦 NIE、1 個外國母公司 NIF、全套 S.L. 設立，以及成立後的增值稅及 EORI 登記。</p></div></div><h2>費用</h2><p>按案報價。<a href="__P__/quote.html?service=spain-company-formation">索取報價</a>。第三方公證、商業登記、名稱核准、宣誓翻譯、海牙認證及註冊地址費用，按原始發票實收。</p>',
+}
 
 EPR_FEES={'en':('<h2>Fees and payment</h2><p>We send a written proposal with our fees for your streams before you commit. Our service fee for a registration is invoiced once the registration is completed or while it is in progress; you do not pay in advance. Recycling scheme (PRO) fees and official fees are not included in our service fees; we forward the scheme\'s original invoice to you for payment at actual cost.</p>',
  '<h2>EPR by country</h2><div class="grid">'),
@@ -4044,6 +4106,7 @@ ICONS={
 'vat':_svg('<path d="M4 19h16M6 16V8l6-3 6 3v8"/>'),
 'oss':_svg('<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>'),
 'eori':_svg('<path d="M3 7h13l5 5v8H3V7z"/><path d="M16 7v5h5"/>'),
+'spain-company-formation':_svg('<path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/><path d="M8 11h2M14 11h2"/>'),
 'fiscal':_svg('<path d="M12 12a4 4 0 1 0-4-4 4 4 0 0 0 4 4z"/><path d="M4 21a8 8 0 0 1 16 0"/>'),
 'eu-compliant-label-design':_svg('<rect x="3" y="5" width="14" height="16" rx="2"/><path d="M17 8l4 3v10H8"/><path d="M7 10h6M7 14h4"/>'),
 'gpsr-eu-responsible-person':_svg('<path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/>'),
@@ -4130,7 +4193,7 @@ PH={ # file -> (en, es, zh) alt text; stock photographs, described as scenes (ne
 'parent-child-wooden-toys':('Woman and a girl playing with wooden toys at a table (stock photo)', 'Mujer y niña jugando con juguetes de madera en una mesa (foto de archivo)', '女士和女孩在桌上玩木製玩具（圖庫照片）'),
 'parent-laptop-baby':('Woman holding a baby while using a laptop at home (stock photo)', 'Mujer con un bebé en brazos usando un portátil en casa (foto de archivo)', '女士抱着嬰兒在家用手提電腦（圖庫照片）'),
 }
-SVC_PH={'spain-nif-vat':'tax-documents','eu-compliant-label-design':'desk-review','gpsr-eu-responsible-person':'meeting-table','mdr-eu-authorised-representative':'handshake-colleagues','reach-only-representative':'review-documents','uk-responsible-person':'team-laptop','turkey-authorised-representative':'planning-office','epr-packaging-spain':'packing-orders','weee':'warehouse-computer','batteries':'warehouse-checking','epr-europe':'team-meeting','epr-belgium':'packing-orders','epr-sweden':'warehouse-computer','epr-ireland':'warehouse-checking','cpnp-cosmetics':'parcel-documents','cpsr-cosmetic-safety-report':'accounting-office','eprel-energy-label':'laptops-documents','eudr':'planning-office','eudr-traceability-report':'review-documents'}
+SVC_PH={'spain-nif-vat':'tax-documents','spain-company-formation':'tax-documents','eu-compliant-label-design':'desk-review','gpsr-eu-responsible-person':'meeting-table','mdr-eu-authorised-representative':'handshake-colleagues','reach-only-representative':'review-documents','uk-responsible-person':'team-laptop','turkey-authorised-representative':'planning-office','epr-packaging-spain':'packing-orders','weee':'warehouse-computer','batteries':'warehouse-checking','epr-europe':'team-meeting','epr-belgium':'packing-orders','epr-sweden':'warehouse-computer','epr-ireland':'warehouse-checking','cpnp-cosmetics':'parcel-documents','cpsr-cosmetic-safety-report':'accounting-office','eprel-energy-label':'laptops-documents','eudr':'planning-office','eudr-traceability-report':'review-documents'}
 POST_PH={'eu-packaging-authorised-representative-suspension-2026-2859':'pack-orders-team','eu-cosmetics-label-checklist-article-19-fragrance-allergens-spain':'reading-cosmetic-label','eudr-30-december-2026-final-two-week-check-information-system-repositories':'coffee-harvest','tiktok-shop-eu-responsible-person-contract-proof-21-december-2026':'signing-agreement-table','spain-packaging-register-rpp-2026-foreign-sellers-deadlines-2027':'seller-laptop-boxes','eu-toy-label-checklist-ce-mark-warnings-squishy-toys-ireland':'parent-child-wooden-toys','spain-gpsr-sweep-2026-childcare-gym-equipment-label-listing':'parent-laptop-baby','oss-10000-threshold-2027-stock-in-another-eu-country':'review-documents','spanish-nif-vs-vat-eori-oss':'accounting-office','how-foreign-company-gets-spanish-nif':'planning-office','spanish-nif-apostille-and-sworn-translation':'tax-documents','spanish-representative-nif-not-always-a-director':'handshake-colleagues','spain-consumer-authority-requirement-eu-responsible-person-listing':'laptops-documents','eu-3-euro-customs-duty-handling-fee-pre-sold-parcels-pallet-bulk-import':'packing-orders','spain-dgt-written-tax-consultation-non-eu-seller-representation':'meeting-table','marketplace-doc-request-eu-responsible-person-asin-model-test-report':'team-laptop','spain-packaging-registration-miteco-draft-vs-filed':'parcel-documents','battery-epr-built-in-batteries-spain':'clipboard-aisle','compliance-support-in-chinese-english-spanish':'talking-colleagues','do-i-need-eu-responsible-person-gpsr':'team-smiling','eu-customs-product-identifiers-ecommerce-gpsr-label-listing':'carton-clipboard','eu-product-liability-directive-2026-non-eu-sellers-responsible-person':'desk-review','eudr-dds-who-files-one-statement-many-shipments':'warehouse-pallets','gpsr-and-epr-one-provider':'conference-room','gpsr-marketplace-sweep-2026-listing-information':'laptop-files','gpsr-responsible-person-guide':'presenting-office','how-to-get-eu-compliance-quote':'colleagues-table','marketplace-representative-confirmation-rejected-entity-mismatch':'checking-forms','packaging-omnibus-authorised-representative-exemption':'desk-handshake','ppwr-packaging-label-delay-what-applies-now':'parcel-manager','spain-cosmetics-importer-declaration-aemps-cosmet2':'paperwork-desk','spain-packaging-declaration-2026-split-year-ppwr':'colleagues-desk','spain-packaging-epr-rea-power-of-attorney-bastanteo':'office-handshake','spanish-nif-translation-english-french-italian-no-sworn-translator':'files-together','spanish-nif-without-apostille-online-sellers':'project-table','weee-spain-authorised-representative-rii-aee':'warehouse-two'}
 def ph_alt(name,lang): return PH[name][{'en':0,'es':1,'zh':2}[lang]]
 def ph_img(name,lang,cls='',eager=False):
@@ -4182,7 +4245,7 @@ def pillars_html(lang,p,photos=False):
   t=T[lang]
   smap={s[0]:s for s in S}
   grouped_slugs=[sl for _,_,_,sls in SVC_GROUPS for sl in sls]
-  missing=[s[0] for s in S if s[0]!='spain-nif-vat' and s[0] not in grouped_slugs]
+  missing=[s[0] for s in S if s[0] not in ('spain-nif-vat','spain-company-formation') and s[0] not in grouped_slugs]
   assert not missing, f"Unassigned services in SVC_GROUPS: {missing}"
   prod_groups=[]
   for gid,gtitle,gicon,slugs in SVC_GROUPS:
@@ -4192,6 +4255,8 @@ def pillars_html(lang,p,photos=False):
     )
     prod_groups.append(f'<div class="svc-group" id="group-{gid}"><div class="svc-group-head"><span class="gbadge">{ICONS.get(gicon,ICONS["prod"])}</span><h3>{gtitle[lang]}</h3></div><div class="scards">{cards}</div></div>')
   tax_cards=''.join(f'<a class="scard" href="{p}/services/spain-nif-vat.html#{k}">{ICONS[k]}<h3>{ti}</h3><p>{bl}</p></a>' for k,ti,bl in TAX_ITEMS[lang])
+  _sl={'en':('Spain Company Formation (S.L.)','Set up a Spanish limited company for a foreign company or non-resident founder. Tailored quote.'),'es':('Constitución de empresa en España (S.L.)','Constitución de una sociedad limitada española para una empresa extranjera o un fundador no residente. Presupuesto a medida.'),'zh':('西班牙公司註冊（S.L.）','協助外資企業或非居民創辦人在西班牙設立有限公司。按案報價。')}[lang]
+  tax_cards+=f'<a class="scard" href="{p}/services/spain-company-formation.html">{ICONS["spain-company-formation"]}<h3>{_sl[0]}</h3><p>{_sl[1]}</p></a>'
   tax_img=ph_img('tax-documents',lang,'pillar-visual') if photos else ''
   prod_img=ph_img('parcel-documents',lang,'pillar-visual') if photos else ''
   return (
@@ -4252,6 +4317,7 @@ for lang in ['en','es','zh']:
       what+=f'<section class="muted"><div class="wrap">{NIF_EASE[lang].format(p=p)}<h2>{t["faq"]}</h2>'+''.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q,a in NIF_FAQ[lang])+'</div></section>'
       extra_sld=[{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in NIF_FAQ[lang]]}]
     if s[0] in EPR_CTRY: what+=f'<section><div class="wrap">{EPR_FEES[lang][0]}</div></section>'
+    if s[0]=='spain-company-formation': what+=f'<section><div class="wrap">{SL_FORM_EXTRA[lang].replace("__P__", p)}</div></section>'
     det=f'<section class="muted"><div class="wrap"><h2>{h[0]}</h2><p>{sc}</p><div class="grid"><div class="card"><h3>{h[1]}</h3><ul>'+''.join(f'<li>{d}</li>' for d in docs)+f'</ul></div><div class="card"><h3>{h[3]}</h3><ul>'+''.join(f'<li>{d}</li>' for d in probs)+f'</ul></div></div><h2>{h[2]}</h2><ol>'+''.join(f'<li>{d}</li>' for d in pr)+'</ol></div></section>'
     SD2={x[0]:x for x in S}; rs,ra=REL.get(s[0],([],[])); BT={sl2:P[lang][0] for sl2,P in POSTS}; BT.update({sl2:ti2 for _,sl2,ti2 in _extra_posts(lang)})
     if s[0]=='epr-europe': rel+=epr_country_cards(lang,p)
@@ -4268,7 +4334,7 @@ for lang in ['en','es','zh']:
       for k,j in bid.items():
         if s[0]=='spain-nif-vat' and i==j: return f'<li id="{k}">{b}</li>'
       return f'<li>{b}</li>'
-    _ph=SVC_PH.get(s[0]); _ic=ICONS['tax'] if s[0]=='spain-nif-vat' else ICONS.get(s[0],ICONS['prod'])
+    _ph=SVC_PH.get(s[0]); _ic=ICONS['tax'] if s[0] in ('spain-nif-vat','spain-company-formation') else ICONS.get(s[0],ICONS['prod'])
     _hf=f'<figure class="hero-photo">{ph_img(_ph,lang,eager=True)}</figure>' if _ph else ''
     body=f'<div class="hero{" hero-split" if _ph else ""}"><div class="wrap"><div class="hero-text"><span class="hero-ico">{_ic}</span><h1>{title}</h1><p>{short}</p><a class="btn" href="{p}/quote.html?service={s[0]}">{t["quote"]}</a></div>{_hf}</div></div>{what}<section><div class="wrap"><h2>{sl["do"]}</h2><ul>'+''.join(_li(i,b) for i,b in enumerate(bul))+f'</ul></div></section>{det}<section><div class="wrap">{rel}{ask}<p><a href="{p}/faq.html">{t["faq"]}</a> · <a href="{p}/services/">{t["all"]}</a></p></div></section>{cta}'
     urls.append(page(lang,f'services/{s[0]}.html',title+' | IberTrust Global',short,body,[sld]+extra_sld))
